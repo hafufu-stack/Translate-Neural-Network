@@ -2,10 +2,12 @@
 
 **Liquid-Metal Morphological Computing from Physical Particle Dynamics to Differentiable 3D Neural Architectures**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25128516.svg)](https://doi.org/10.5281/zenodo.25128516)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--2517--0177-A6CE39.svg)](https://orcid.org/0009-0004-2517-0177)
 [![Sponsor](https://img.shields.io/badge/GitHub-Sponsors-ea4aaa.svg)](https://github.com/sponsors/hafufu-stack)
 
+- **Paper (Zenodo, latest version):** [https://doi.org/10.5281/zenodo.25128516](https://doi.org/10.5281/zenodo.25128516)
 - **Author:** Hiroto Funasaki (Independent Researcher, Japan)
 - **ORCID:** [0009-0004-2517-0177](https://orcid.org/0009-0004-2517-0177)
 - **Email:** `hifunsk@gmail.com`
@@ -157,9 +159,9 @@ If you build upon this code or monograph, please cite:
   author       = {Funasaki, Hiroto},
   title        = {Spatiotemporal Elements (SET) and Translate Neural Networks (TNN): Liquid-Metal Morphological Computing from Physical Particle Dynamics to Differentiable 3D Neural Architectures},
   year         = {2026},
-  version      = {v1},
-  howpublished = {Preprint (Version 1), Zenodo / GitHub},
-  url          = {https://github.com/hafufu-stack/Translate-Neural-Network}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25128516},
+  url          = {https://doi.org/10.5281/zenodo.25128516}
 }
 ```
 
