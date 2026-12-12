@@ -1,0 +1,29 @@
+Exp 06: Liquid-Metal Fluid Dynamics, Self-Healing & Bottleneck Summary
+====================================================================
+
+Part A: Severing & Self-Healing Lifecycle:
+  Step   0 [Intact  ]: cross_edges=153, Acc= 83.3%, r=0.851
+  Step  18 [Severed ]: cross_edges= 42, Acc= 33.3%, r=0.400
+  Step  35 [Severed ]: cross_edges=  0, Acc= 33.3%, r=0.040
+  Step  55 [Severed ]: cross_edges=  0, Acc= 33.3%, r=0.031
+  Step  72 [Merging ]: cross_edges=  0, Acc= 33.3%, r=0.029
+  Step  88 [Merging ]: cross_edges= 17, Acc= 33.3%, r=0.281
+  Step 105 [Healed  ]: cross_edges= 99, Acc= 62.5%, r=0.557
+  Step 122 [Healed  ]: cross_edges=131, Acc= 66.7%, r=0.548
+  Step 140 [Healed  ]: cross_edges=146, Acc= 66.7%, r=0.501
+  Isolated Left Fragment : Acc=33.3%, r=0.036
+  Isolated Right Fragment: Acc=33.3%, r=0.008
+
+Holographic Survival Sweep:
+  Frac=100%: SET_Acc=100.0% (r=0.972), LocalRAM=100.0%
+  Frac= 80%: SET_Acc= 81.9% (r=0.795), LocalRAM=100.0%
+  Frac= 60%: SET_Acc= 72.2% (r=0.622), LocalRAM= 72.2%
+  Frac= 40%: SET_Acc= 45.8% (r=0.184), LocalRAM= 45.8%
+  Frac= 20%: SET_Acc= 52.8% (r=0.090), LocalRAM= 36.1%
+
+Part B: Bottleneck Traversal Checkpoints:
+  Step   0 (cx= 3.0, AR=0.97): Acc=100.0%, r=0.785
+  Step  60 (cx= 6.3, AR=1.51): Acc= 66.7%, r=0.303
+  Step 116 (cx= 9.4, AR=2.20): Acc= 77.8%, r=0.349
+  Step 165 (cx=12.3, AR=1.31): Acc= 83.3%, r=0.381
+  Step 209 (cx=12.6, AR=1.20): Acc= 83.3%, r=0.328

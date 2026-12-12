@@ -1,0 +1,27 @@
+Exp 01 (v2): Baseline Dynamics Summary
+============================================================
+
+Stability Sweep:
+  ref=0.2ms: firings=1870, signals=4577, capped=False
+  ref=0.5ms: firings=901, signals=2141, capped=False
+  ref=1.0ms: firings=530, signals=1277, capped=False
+  ref=1.5ms: firings=317, signals=766, capped=False
+  ref=2.5ms: firings=62, signals=181, capped=False
+  ref=4.0ms: firings=13, signals=36, capped=False
+  ref=6.0ms: firings=12, signals=35, capped=False
+
+Temporal Sensitivity:
+  simultaneous  : div=0.0000, temporal_H=1.5000
+  seq_fast      : div=1.0815, temporal_H=1.3710
+  seq_slow      : div=3.6423, temporal_H=0.0000
+  reverse       : div=2.6678, temporal_H=0.0000
+  alternating   : div=1.0705, temporal_H=1.3710
+  burst_pair    : div=2.0297, temporal_H=0.8113
+
+Multi-Seed Scaling:
+  N= 5: EffDim=2.65+/-0.38, TempH=0.18, Routes=3.8
+  N=10: EffDim=6.59+/-0.87, TempH=0.76, Routes=10.8
+  N=20: EffDim=4.65+/-1.86, TempH=1.61, Routes=44.8
+  N=30: EffDim=3.83+/-1.35, TempH=0.99, Routes=72.8
+  N=50: EffDim=8.08+/-1.53, TempH=0.40, Routes=278.6
+  N=80: EffDim=10.92+/-0.69, TempH=0.82, Routes=723.8

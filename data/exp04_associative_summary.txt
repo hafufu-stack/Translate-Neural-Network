@@ -1,0 +1,13 @@
+Exp 04 (v2): Rigorous Associative Memory Summary
+==============================================================
+
+  missing   : Trained Acc=90.6% (r=0.935), Untrained Acc=25.0% (r=0.116)
+  jitter    : Trained Acc=100.0% (r=0.950), Untrained Acc=100.0% (r=0.992)
+  swapped   : Trained Acc=81.2% (r=0.941), Untrained Acc=100.0% (r=0.991)
+  composite : Trained Acc=78.1% (r=0.921), Untrained Acc=25.0% (r=0.167)
+
+Shielding: Correct=81.2% (r=0.932), Wrong=37.5% (r=-0.072)
+
+  N= 24: P=2:100%(un:25%), P=4:69%(un:44%), P=6:79%(un:38%), P=8:78%(un:34%)
+  N= 50: P=2:88%(un:100%), P=4:69%(un:50%), P=6:67%(un:58%), P=8:75%(un:25%)
+  N=100: P=2:75%(un:62%), P=4:94%(un:75%), P=6:75%(un:62%), P=8:66%(un:38%)

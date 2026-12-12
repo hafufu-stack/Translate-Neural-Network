@@ -1,0 +1,145 @@
+{
+  "device": "cuda",
+  "partial_update_verification": {
+    "max_err_vs_exact_full": 0.0,
+    "max_inactive_submatrix_drift": 0.0,
+    "exact_equivalence_passed": true
+  },
+  "test_acc_mean_pct": 73.73046875,
+  "test_acc_std_pct": 0.6526672413985489,
+  "gate_fire_rate_mean_pct": 21.731771280368168,
+  "gate_fire_rate_std_pct": 3.3965036884685516,
+  "min_pairwise_dist_mean": 0.3575203816095988,
+  "max_abs_coord_max": 2.6080673933029175,
+  "s_template_probs_mean": [
+    0.004535177838988602,
+    0.10911616217345,
+    0.2599593636890252,
+    0.17508625239133835,
+    0.45130548377831775
+  ],
+  "m_template_probs_mean": [
+    0.10179367785652478,
+    0.19101321200529733,
+    0.2700219179193179,
+    0.19156067818403244,
+    0.24560602257649103
+  ],
+  "checks": {
+    "1_no_collapse": true,
+    "2_no_boundary_divergence": true,
+    "3_1_4_8_cell_differentiation": true,
+    "4_sparse_surprise_gate_5_to_25pct": true,
+    "5_true_partial_adj_exact": true
+  },
+  "seeds": [
+    {
+      "seed": 42,
+      "test_acc": 0.7392578125,
+      "final_val_acc": 0.73828125,
+      "final_gate_rate": 0.20175781846046448,
+      "final_min_dist": 0.37300197780132294,
+      "final_mean_dist": 3.13273286819458,
+      "final_max_coord": 2.5584769248962402,
+      "final_s_template_probs": [
+        0.004168550483882427,
+        0.07964448258280754,
+        0.11513852700591087,
+        0.1356295496225357,
+        0.6654227375984192
+      ],
+      "final_m_template_probs": [
+        0.09852739796042442,
+        0.21679093688726425,
+        0.23446207493543625,
+        0.19399771094322205,
+        0.25621554255485535
+      ],
+      "grad_tensors_alive": "44/45",
+      "profile": {
+        "params": 12869,
+        "static_macs": 766246.0,
+        "partial_coord_macs": 179979.81290626526,
+        "total_macs": 946225.8129062653,
+        "total_flops": 1892451.6258125305,
+        "k_active": 12.0,
+        "n_geom_updates": 5.0,
+        "ms_per_batch": 33.64201999999447,
+        "ms_per_sample": 0.1314141406249784,
+        "batch_size": 256
+      }
+    },
+    {
+      "seed": 137,
+      "test_acc": 0.744140625,
+      "final_val_acc": 0.740234375,
+      "final_gate_rate": 0.18574219197034836,
+      "final_min_dist": 0.3620155155658722,
+      "final_mean_dist": 2.954276204109192,
+      "final_max_coord": 2.6080673933029175,
+      "final_s_template_probs": [
+        0.0022023861529305577,
+        0.016489450819790363,
+        0.37636740505695343,
+        0.2958769053220749,
+        0.3090663403272629
+      ],
+      "final_m_template_probs": [
+        0.14257493615150452,
+        0.12814531475305557,
+        0.30268679559230804,
+        0.2172175794839859,
+        0.20937366038560867
+      ],
+      "grad_tensors_alive": "44/45",
+      "profile": {
+        "params": 12869,
+        "static_macs": 766246.0,
+        "partial_coord_macs": 178888.18780469894,
+        "total_macs": 945134.187804699,
+        "total_flops": 1890268.375609398,
+        "k_active": 12.0,
+        "n_geom_updates": 5.0,
+        "ms_per_batch": 26.015583333355607,
+        "ms_per_sample": 0.10162337239592034,
+        "batch_size": 256
+      }
+    },
+    {
+      "seed": 2026,
+      "test_acc": 0.728515625,
+      "final_val_acc": 0.728515625,
+      "final_gate_rate": 0.26445312798023224,
+      "final_min_dist": 0.33754365146160126,
+      "final_mean_dist": 2.9437447786331177,
+      "final_max_coord": 2.5919601917266846,
+      "final_s_template_probs": [
+        0.0072345968801528215,
+        0.23121455311775208,
+        0.2883721590042114,
+        0.09375230222940445,
+        0.37942737340927124
+      ],
+      "final_m_template_probs": [
+        0.06427869945764542,
+        0.2281033843755722,
+        0.27291688323020935,
+        0.16346674412488937,
+        0.2712288647890091
+      ],
+      "grad_tensors_alive": "44/45",
+      "profile": {
+        "params": 12869,
+        "static_macs": 766246.0,
+        "partial_coord_macs": 184253.12520313263,
+        "total_macs": 950499.1252031326,
+        "total_flops": 1900998.2504062653,
+        "k_active": 12.0,
+        "n_geom_updates": 5.0,
+        "ms_per_batch": 32.772213333313026,
+        "ms_per_sample": 0.128016458333254,
+        "batch_size": 256
+      }
+    }
+  ]
+}

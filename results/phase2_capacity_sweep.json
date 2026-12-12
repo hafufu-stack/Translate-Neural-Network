@@ -1,0 +1,1122 @@
+{
+  "device": "cuda",
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "budgets": [
+    "2K",
+    "8K",
+    "32K",
+    "128K"
+  ],
+  "results": {
+    "Static-MLP": {
+      "2K": {
+        "arch": "Static-MLP",
+        "budget": "2K",
+        "params": 2003,
+        "test_acc_mean": 31.34765625,
+        "test_acc_std": 0.48990615049779984,
+        "static_macs": 1806.0,
+        "partial_coord_macs": 0.0,
+        "total_macs": 1806.0,
+        "total_flops": 3612.0,
+        "ms_per_batch_mean": 0.6148833333200957,
+        "ms_per_batch_std": 0.028495177896258106,
+        "gate_fire_rate_mean": 0.0,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.31982421875,
+            "test_acc": 0.31591796875,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 2003,
+              "static_macs": 1806.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 1806.0,
+              "total_flops": 3612.0,
+              "ms_per_batch": 0.6441599999864897,
+              "ms_per_sample": 0.002516249999947225,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.314453125,
+            "test_acc": 0.31787109375,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 2003,
+              "static_macs": 1806.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 1806.0,
+              "total_flops": 3612.0,
+              "ms_per_batch": 0.6242266666655875,
+              "ms_per_sample": 0.002438385416662451,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.314453125,
+            "test_acc": 0.306640625,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 2003,
+              "static_macs": 1806.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 1806.0,
+              "total_flops": 3612.0,
+              "ms_per_batch": 0.5762633333082098,
+              "ms_per_sample": 0.0022510286457351945,
+              "batch_size": 256
+            }
+          }
+        ]
+      },
+      "8K": {
+        "arch": "Static-MLP",
+        "budget": "8K",
+        "params": 7913,
+        "test_acc_mean": 59.912109375,
+        "test_acc_std": 6.368031202089682,
+        "static_macs": 7446.0,
+        "partial_coord_macs": 0.0,
+        "total_macs": 7446.0,
+        "total_flops": 14892.0,
+        "ms_per_batch_mean": 0.3343277777781219,
+        "ms_per_batch_std": 0.022935827596760036,
+        "gate_fire_rate_mean": 0.0,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.66015625,
+            "test_acc": 0.66162109375,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 7913,
+              "static_macs": 7446.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 7446.0,
+              "total_flops": 14892.0,
+              "ms_per_batch": 0.3423099999963597,
+              "ms_per_sample": 0.00133714843748578,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.52001953125,
+            "test_acc": 0.51171875,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 7913,
+              "static_macs": 7446.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 7446.0,
+              "total_flops": 14892.0,
+              "ms_per_batch": 0.35756333333362517,
+              "ms_per_sample": 0.0013967317708344733,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.64501953125,
+            "test_acc": 0.6240234375,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 7913,
+              "static_macs": 7446.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 7446.0,
+              "total_flops": 14892.0,
+              "ms_per_batch": 0.3031100000043807,
+              "ms_per_sample": 0.0011840234375171121,
+              "batch_size": 256
+            }
+          }
+        ]
+      },
+      "32K": {
+        "arch": "Static-MLP",
+        "budget": "32K",
+        "params": 32403,
+        "test_acc_mean": 55.826822916666664,
+        "test_acc_std": 1.3236735424054336,
+        "static_macs": 31255.0,
+        "partial_coord_macs": 0.0,
+        "total_macs": 31255.0,
+        "total_flops": 62510.0,
+        "ms_per_batch_mean": 0.3716911111142609,
+        "ms_per_batch_std": 0.007738711889929419,
+        "gate_fire_rate_mean": 0.0,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.5556640625,
+            "test_acc": 0.56787109375,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 32403,
+              "static_macs": 31255.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 31255.0,
+              "total_flops": 62510.0,
+              "ms_per_batch": 0.3764500000215776,
+              "ms_per_sample": 0.0014705078125842874,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.56689453125,
+            "test_acc": 0.53955078125,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 32403,
+              "static_macs": 31255.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 31255.0,
+              "total_flops": 62510.0,
+              "ms_per_batch": 0.3778466666517488,
+              "ms_per_sample": 0.0014759635416083938,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.58447265625,
+            "test_acc": 0.5673828125,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 32403,
+              "static_macs": 31255.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 31255.0,
+              "total_flops": 62510.0,
+              "ms_per_batch": 0.36077666666945635,
+              "ms_per_sample": 0.0014092838541775639,
+              "batch_size": 256
+            }
+          }
+        ]
+      },
+      "128K": {
+        "arch": "Static-MLP",
+        "budget": "128K",
+        "params": 127467,
+        "test_acc_mean": 61.295572916666664,
+        "test_acc_std": 1.1975893319757263,
+        "static_macs": 125095.0,
+        "partial_coord_macs": 0.0,
+        "total_macs": 125095.0,
+        "total_flops": 250190.0,
+        "ms_per_batch_mean": 0.5594511111060759,
+        "ms_per_batch_std": 0.055182544035947946,
+        "gate_fire_rate_mean": 0.0,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.60546875,
+            "test_acc": 0.60400390625,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 127467,
+              "static_macs": 125095.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 125095.0,
+              "total_flops": 250190.0,
+              "ms_per_batch": 0.6342733333440265,
+              "ms_per_sample": 0.0024776302083751034,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.63818359375,
+            "test_acc": 0.6298828125,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 127467,
+              "static_macs": 125095.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 125095.0,
+              "total_flops": 250190.0,
+              "ms_per_batch": 0.5412466666408969,
+              "ms_per_sample": 0.0021142447915660036,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.60595703125,
+            "test_acc": 0.60498046875,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 127467,
+              "static_macs": 125095.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 125095.0,
+              "total_flops": 250190.0,
+              "ms_per_batch": 0.5028333333333043,
+              "ms_per_sample": 0.00196419270833322,
+              "batch_size": 256
+            }
+          }
+        ]
+      }
+    },
+    "Static-GRU": {
+      "2K": {
+        "arch": "Static-GRU",
+        "budget": "2K",
+        "params": 1926,
+        "test_acc_mean": 25.78125,
+        "test_acc_std": 1.1766126023390506,
+        "static_macs": 7672.0,
+        "partial_coord_macs": 0.0,
+        "total_macs": 7672.0,
+        "total_flops": 15344.0,
+        "ms_per_batch_mean": 1.2760966666569906,
+        "ms_per_batch_std": 0.29026532802940225,
+        "gate_fire_rate_mean": 0.0,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.24755859375,
+            "test_acc": 0.24365234375,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 1926,
+              "static_macs": 7672.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 7672.0,
+              "total_flops": 15344.0,
+              "ms_per_batch": 1.4306166666756326,
+              "ms_per_sample": 0.00558834635420169,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.24462890625,
+            "test_acc": 0.25732421875,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 1926,
+              "static_macs": 7672.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 7672.0,
+              "total_flops": 15344.0,
+              "ms_per_batch": 1.5281899999839272,
+              "ms_per_sample": 0.005969492187437216,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.2763671875,
+            "test_acc": 0.2724609375,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 1926,
+              "static_macs": 7672.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 7672.0,
+              "total_flops": 15344.0,
+              "ms_per_batch": 0.8694833333114124,
+              "ms_per_sample": 0.0033964192707477046,
+              "batch_size": 256
+            }
+          }
+        ]
+      },
+      "8K": {
+        "arch": "Static-GRU",
+        "budget": "8K",
+        "params": 7848,
+        "test_acc_mean": 39.55078125,
+        "test_acc_std": 0.5363690447032579,
+        "static_macs": 38272.0,
+        "partial_coord_macs": 0.0,
+        "total_macs": 38272.0,
+        "total_flops": 76544.0,
+        "ms_per_batch_mean": 0.6640300000071875,
+        "ms_per_batch_std": 0.012943643943654852,
+        "gate_fire_rate_mean": 0.0,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.3955078125,
+            "test_acc": 0.40087890625,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 7848,
+              "static_macs": 38272.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 38272.0,
+              "total_flops": 76544.0,
+              "ms_per_batch": 0.6697400000120979,
+              "ms_per_sample": 0.0026161718750472573,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.3935546875,
+            "test_acc": 0.38818359375,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 7848,
+              "static_macs": 38272.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 38272.0,
+              "total_flops": 76544.0,
+              "ms_per_batch": 0.6762366666710781,
+              "ms_per_sample": 0.0026415494791838987,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.39404296875,
+            "test_acc": 0.3974609375,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 7848,
+              "static_macs": 38272.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 38272.0,
+              "total_flops": 76544.0,
+              "ms_per_batch": 0.6461133333383865,
+              "ms_per_sample": 0.0025238802083530723,
+              "batch_size": 256
+            }
+          }
+        ]
+      },
+      "32K": {
+        "arch": "Static-GRU",
+        "budget": "32K",
+        "params": 32231,
+        "test_acc_mean": 70.03580729166667,
+        "test_acc_std": 0.7023258141403457,
+        "static_macs": 174432.0,
+        "partial_coord_macs": 0.0,
+        "total_macs": 174432.0,
+        "total_flops": 348864.0,
+        "ms_per_batch_mean": 1.1337522222068703,
+        "ms_per_batch_std": 0.5191265267357779,
+        "gate_fire_rate_mean": 0.0,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.7021484375,
+            "test_acc": 0.7099609375,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 32231,
+              "static_macs": 174432.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 174432.0,
+              "total_flops": 348864.0,
+              "ms_per_batch": 0.7605133333224027,
+              "ms_per_sample": 0.0029707552082906354,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.7158203125,
+            "test_acc": 0.69775390625,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 32231,
+              "static_macs": 174432.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 174432.0,
+              "total_flops": 348864.0,
+              "ms_per_batch": 1.8678733333217679,
+              "ms_per_sample": 0.007296380208288156,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.68505859375,
+            "test_acc": 0.693359375,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 32231,
+              "static_macs": 174432.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 174432.0,
+              "total_flops": 348864.0,
+              "ms_per_batch": 0.7728699999764407,
+              "ms_per_sample": 0.0030190234374079714,
+              "batch_size": 256
+            }
+          }
+        ]
+      },
+      "128K": {
+        "arch": "Static-GRU",
+        "budget": "128K",
+        "params": 128379,
+        "test_acc_mean": 74.05598958333333,
+        "test_acc_std": 0.9833207986323709,
+        "static_macs": 738916.0,
+        "partial_coord_macs": 0.0,
+        "total_macs": 738916.0,
+        "total_flops": 1477832.0,
+        "ms_per_batch_mean": 1.3127633333472961,
+        "ms_per_batch_std": 0.16574121075463666,
+        "gate_fire_rate_mean": 0.0,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.75,
+            "test_acc": 0.73486328125,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 128379,
+              "static_macs": 738916.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 738916.0,
+              "total_flops": 1477832.0,
+              "ms_per_batch": 1.3605166666820878,
+              "ms_per_sample": 0.0053145182292269055,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.74755859375,
+            "test_acc": 0.732421875,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 128379,
+              "static_macs": 738916.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 738916.0,
+              "total_flops": 1477832.0,
+              "ms_per_batch": 1.4876200000192814,
+              "ms_per_sample": 0.005811015625075318,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.7470703125,
+            "test_acc": 0.75439453125,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 128379,
+              "static_macs": 738916.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 738916.0,
+              "total_flops": 1477832.0,
+              "ms_per_batch": 1.0901533333405193,
+              "ms_per_sample": 0.004258411458361404,
+              "batch_size": 256
+            }
+          }
+        ]
+      }
+    },
+    "Mini-Transformer": {
+      "2K": {
+        "arch": "Mini-Transformer",
+        "budget": "2K",
+        "params": 2068,
+        "test_acc_mean": 38.0859375,
+        "test_acc_std": 0.5182839625029512,
+        "static_macs": 18080.0,
+        "partial_coord_macs": 0.0,
+        "total_macs": 18080.0,
+        "total_flops": 36160.0,
+        "ms_per_batch_mean": 0.9990055555641043,
+        "ms_per_batch_std": 0.008100806698192966,
+        "gate_fire_rate_mean": 0.0,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.38134765625,
+            "test_acc": 0.37353515625,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 2068,
+              "static_macs": 18080.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 18080.0,
+              "total_flops": 36160.0,
+              "ms_per_batch": 0.9887166666885605,
+              "ms_per_sample": 0.0038621744792521895,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.38232421875,
+            "test_acc": 0.38427734375,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 2068,
+              "static_macs": 18080.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 18080.0,
+              "total_flops": 36160.0,
+              "ms_per_batch": 0.9997866666405267,
+              "ms_per_sample": 0.0039054166665645576,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.392578125,
+            "test_acc": 0.384765625,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 2068,
+              "static_macs": 18080.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 18080.0,
+              "total_flops": 36160.0,
+              "ms_per_batch": 1.0085133333632257,
+              "ms_per_sample": 0.0039395052084501,
+              "batch_size": 256
+            }
+          }
+        ]
+      },
+      "8K": {
+        "arch": "Mini-Transformer",
+        "budget": "8K",
+        "params": 8030,
+        "test_acc_mean": 44.596354166666664,
+        "test_acc_std": 1.2055263142670054,
+        "static_macs": 71232.0,
+        "partial_coord_macs": 0.0,
+        "total_macs": 71232.0,
+        "total_flops": 142464.0,
+        "ms_per_batch_mean": 0.9553644444470896,
+        "ms_per_batch_std": 0.00977892000146941,
+        "gate_fire_rate_mean": 0.0,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.4287109375,
+            "test_acc": 0.45166015625,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 8030,
+              "static_macs": 71232.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 71232.0,
+              "total_flops": 142464.0,
+              "ms_per_batch": 0.9530766666709193,
+              "ms_per_sample": 0.0037229557291832784,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.44140625,
+            "test_acc": 0.45703125,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 8030,
+              "static_macs": 71232.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 71232.0,
+              "total_flops": 142464.0,
+              "ms_per_batch": 0.9446966666776765,
+              "ms_per_sample": 0.003690221354209674,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.43212890625,
+            "test_acc": 0.42919921875,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 8030,
+              "static_macs": 71232.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 71232.0,
+              "total_flops": 142464.0,
+              "ms_per_batch": 0.9683199999926728,
+              "ms_per_sample": 0.003782499999971378,
+              "batch_size": 256
+            }
+          }
+        ]
+      },
+      "32K": {
+        "arch": "Mini-Transformer",
+        "budget": "32K",
+        "params": 33164,
+        "test_acc_mean": 42.659505208333336,
+        "test_acc_std": 0.9181188005319306,
+        "static_macs": 299016.0,
+        "partial_coord_macs": 0.0,
+        "total_macs": 299016.0,
+        "total_flops": 598032.0,
+        "ms_per_batch_mean": 2.0657411111036104,
+        "ms_per_batch_std": 0.6641523267342985,
+        "gate_fire_rate_mean": 0.0,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.439453125,
+            "test_acc": 0.4150390625,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 33164,
+              "static_macs": 299016.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 299016.0,
+              "total_flops": 598032.0,
+              "ms_per_batch": 1.303643333327879,
+              "ms_per_sample": 0.005092356770812027,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.43310546875,
+            "test_acc": 0.4375,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 33164,
+              "static_macs": 299016.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 299016.0,
+              "total_flops": 598032.0,
+              "ms_per_batch": 2.922239999982897,
+              "ms_per_sample": 0.011414999999933192,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.43017578125,
+            "test_acc": 0.42724609375,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 33164,
+              "static_macs": 299016.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 299016.0,
+              "total_flops": 598032.0,
+              "ms_per_batch": 1.9713400000000547,
+              "ms_per_sample": 0.007700546875000214,
+              "batch_size": 256
+            }
+          }
+        ]
+      },
+      "128K": {
+        "arch": "Mini-Transformer",
+        "budget": "128K",
+        "params": 127232,
+        "test_acc_mean": 44.059244791666664,
+        "test_acc_std": 1.094979699970974,
+        "static_macs": 1149976.0,
+        "partial_coord_macs": 0.0,
+        "total_macs": 1149976.0,
+        "total_flops": 2299952.0,
+        "ms_per_batch_mean": 2.3089433333350624,
+        "ms_per_batch_std": 0.8107981814211175,
+        "gate_fire_rate_mean": 0.0,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.43994140625,
+            "test_acc": 0.4296875,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 127232,
+              "static_macs": 1149976.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 1149976.0,
+              "total_flops": 2299952.0,
+              "ms_per_batch": 3.442400000009608,
+              "ms_per_sample": 0.013446875000037531,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.42919921875,
+            "test_acc": 0.4365234375,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 127232,
+              "static_macs": 1149976.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 1149976.0,
+              "total_flops": 2299952.0,
+              "ms_per_batch": 1.592056666656087,
+              "ms_per_sample": 0.0062189713541253395,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.45263671875,
+            "test_acc": 0.45556640625,
+            "gate_fire_rate": 0.0,
+            "profile": {
+              "params": 127232,
+              "static_macs": 1149976.0,
+              "partial_coord_macs": 0.0,
+              "total_macs": 1149976.0,
+              "total_flops": 2299952.0,
+              "ms_per_batch": 1.892373333339492,
+              "ms_per_sample": 0.007392083333357391,
+              "batch_size": 256
+            }
+          }
+        ]
+      }
+    },
+    "TNN": {
+      "2K": {
+        "arch": "TNN",
+        "budget": "2K",
+        "params": 2131,
+        "test_acc_mean": 34.130859375,
+        "test_acc_std": 5.107306727709327,
+        "static_macs": 32940.0,
+        "partial_coord_macs": 16139.980484575033,
+        "total_macs": 49079.98048457503,
+        "total_flops": 98159.96096915007,
+        "ms_per_batch_mean": 46.60927333333246,
+        "ms_per_batch_std": 9.747710942927329,
+        "gate_fire_rate_mean": 15.924479315678278,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.33447265625,
+            "test_acc": 0.33837890625,
+            "gate_fire_rate": 0.14726562798023224,
+            "profile": {
+              "params": 2131,
+              "static_macs": 32940.0,
+              "partial_coord_macs": 16139.980484575033,
+              "total_macs": 49079.98048457503,
+              "total_flops": 98159.96096915007,
+              "k_active": 4.0,
+              "n_geom_updates": 5.0,
+              "ms_per_batch": 39.250556666653814,
+              "ms_per_sample": 0.15332248697911646,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.4140625,
+            "test_acc": 0.4052734375,
+            "gate_fire_rate": 0.16162109375,
+            "profile": {
+              "params": 2131,
+              "static_macs": 32940.0,
+              "partial_coord_macs": 16216.2080078125,
+              "total_macs": 49156.2080078125,
+              "total_flops": 98312.416015625,
+              "k_active": 4.0,
+              "n_geom_updates": 5.0,
+              "ms_per_batch": 40.193396666685054,
+              "ms_per_sample": 0.1570054557292385,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.29931640625,
+            "test_acc": 0.2802734375,
+            "gate_fire_rate": 0.16884765774011612,
+            "profile": {
+              "params": 2131,
+              "static_macs": 32940.0,
+              "partial_coord_macs": 16254.581062600017,
+              "total_macs": 49194.58106260002,
+              "total_flops": 98389.16212520003,
+              "k_active": 4.0,
+              "n_geom_updates": 5.0,
+              "ms_per_batch": 60.38386666665853,
+              "ms_per_sample": 0.23587447916663487,
+              "batch_size": 256
+            }
+          }
+        ]
+      },
+      "8K": {
+        "arch": "TNN",
+        "budget": "8K",
+        "params": 8077,
+        "test_acc_mean": 64.82747395833333,
+        "test_acc_std": 9.027820163203453,
+        "static_macs": 282344.0,
+        "partial_coord_macs": 79414.32132966816,
+        "total_macs": 361758.32132966816,
+        "total_flops": 723516.6426593363,
+        "ms_per_batch_mean": 49.51391888888693,
+        "ms_per_batch_std": 22.587415588561665,
+        "gate_fire_rate_mean": 17.06705739100774,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.53076171875,
+            "test_acc": 0.52685546875,
+            "gate_fire_rate": 0.17080078274011612,
+            "profile": {
+              "params": 8077,
+              "static_macs": 282344.0,
+              "partial_coord_macs": 79414.32132966816,
+              "total_macs": 361758.32132966816,
+              "total_flops": 723516.6426593363,
+              "k_active": 8.0,
+              "n_geom_updates": 5.0,
+              "ms_per_batch": 25.99315333333531,
+              "ms_per_sample": 0.10153575520834106,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.75,
+            "test_acc": 0.7431640625,
+            "gate_fire_rate": 0.1728515625,
+            "profile": {
+              "params": 8077,
+              "static_macs": 282344.0,
+              "partial_coord_macs": 79470.205078125,
+              "total_macs": 361814.205078125,
+              "total_flops": 723628.41015625,
+              "k_active": 8.0,
+              "n_geom_updates": 5.0,
+              "ms_per_batch": 42.55620333333354,
+              "ms_per_sample": 0.16623516927083415,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.68212890625,
+            "test_acc": 0.6748046875,
+            "gate_fire_rate": 0.16835937649011612,
+            "profile": {
+              "params": 8077,
+              "static_macs": 282344.0,
+              "partial_coord_macs": 79347.79300935566,
+              "total_macs": 361691.79300935566,
+              "total_flops": 723383.5860187113,
+              "k_active": 8.0,
+              "n_geom_updates": 5.0,
+              "ms_per_batch": 79.9923999999919,
+              "ms_per_sample": 0.3124703124999684,
+              "batch_size": 256
+            }
+          }
+        ]
+      },
+      "32K": {
+        "arch": "TNN",
+        "budget": "32K",
+        "params": 31413,
+        "test_acc_mean": 80.322265625,
+        "test_acc_std": 1.9015822665279822,
+        "static_macs": 2558436.0,
+        "partial_coord_macs": 486191.61189585924,
+        "total_macs": 3044627.6118958592,
+        "total_flops": 6089255.2237917185,
+        "ms_per_batch_mean": 38.084523333327525,
+        "ms_per_batch_std": 12.390731520242511,
+        "gate_fire_rate_mean": 33.5709643860658,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.8212890625,
+            "test_acc": 0.82763671875,
+            "gate_fire_rate": 0.41142578423023224,
+            "profile": {
+              "params": 31413,
+              "static_macs": 2558436.0,
+              "partial_coord_macs": 486191.61189585924,
+              "total_macs": 3044627.6118958592,
+              "total_flops": 6089255.2237917185,
+              "k_active": 15.0,
+              "n_geom_updates": 5.0,
+              "ms_per_batch": 55.008570000003,
+              "ms_per_sample": 0.2148772265625117,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.8046875,
+            "test_acc": 0.80078125,
+            "gate_fire_rate": 0.3452148586511612,
+            "profile": {
+              "params": 31413,
+              "static_macs": 2558436.0,
+              "partial_coord_macs": 473578.4305730462,
+              "total_macs": 3032014.430573046,
+              "total_flops": 6064028.861146092,
+              "k_active": 15.0,
+              "n_geom_updates": 5.0,
+              "ms_per_batch": 33.55668666666437,
+              "ms_per_sample": 0.1310808072916577,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.77783203125,
+            "test_acc": 0.78125,
+            "gate_fire_rate": 0.2504882887005806,
+            "profile": {
+              "params": 31413,
+              "static_macs": 2558436.0,
+              "partial_coord_macs": 455533.0189974606,
+              "total_macs": 3013969.0189974606,
+              "total_flops": 6027938.037994921,
+              "k_active": 15.0,
+              "n_geom_updates": 5.0,
+              "ms_per_batch": 25.68831333331521,
+              "ms_per_sample": 0.10034497395826254,
+              "batch_size": 256
+            }
+          }
+        ]
+      },
+      "128K": {
+        "arch": "TNN",
+        "budget": "128K",
+        "params": 127695,
+        "test_acc_mean": 87.38606770833333,
+        "test_acc_std": 0.8451012360512481,
+        "static_macs": 17842932.0,
+        "partial_coord_macs": 2373416.21875,
+        "total_macs": 20216348.21875,
+        "total_flops": 40432696.4375,
+        "ms_per_batch_mean": 41.3872877777774,
+        "ms_per_batch_std": 7.841260859637641,
+        "gate_fire_rate_mean": 24.41080758968989,
+        "seeds": [
+          {
+            "seed": 42,
+            "val_acc": 0.87109375,
+            "test_acc": 0.88330078125,
+            "gate_fire_rate": 0.2060546875,
+            "profile": {
+              "params": 127695,
+              "static_macs": 17842932.0,
+              "partial_coord_macs": 2373416.21875,
+              "total_macs": 20216348.21875,
+              "total_flops": 40432696.4375,
+              "k_active": 24.0,
+              "n_geom_updates": 5.0,
+              "ms_per_batch": 36.163829999986774,
+              "ms_per_sample": 0.14126496093744834,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 137,
+            "val_acc": 0.87841796875,
+            "test_acc": 0.87548828125,
+            "gate_fire_rate": 0.20595704019069672,
+            "profile": {
+              "params": 127695,
+              "static_macs": 17842932.0,
+              "partial_coord_macs": 2373302.838506222,
+              "total_macs": 20216234.83850622,
+              "total_flops": 40432469.67701244,
+              "k_active": 24.0,
+              "n_geom_updates": 5.0,
+              "ms_per_batch": 52.470420000008744,
+              "ms_per_sample": 0.20496257812503416,
+              "batch_size": 256
+            }
+          },
+          {
+            "seed": 2026,
+            "val_acc": 0.8681640625,
+            "test_acc": 0.86279296875,
+            "gate_fire_rate": 0.3203125,
+            "profile": {
+              "params": 127695,
+              "static_macs": 17842932.0,
+              "partial_coord_macs": 2506083.25,
+              "total_macs": 20349015.25,
+              "total_flops": 40698030.5,
+              "k_active": 24.0,
+              "n_geom_updates": 5.0,
+              "ms_per_batch": 35.52761333333668,
+              "ms_per_sample": 0.1387797395833464,
+              "batch_size": 256
+            }
+          }
+        ]
+      }
+    }
+  },
+  "compression_analysis": {
+    "vs_Static-MLP_32K": {
+      "baseline_arch": "Static-MLP",
+      "baseline_budget": "32K",
+      "baseline_params": 32403,
+      "baseline_acc_pct": 55.826822916666664,
+      "tnn_iso_acc_params_est": 5464.839568162232,
+      "compression_ratio_x": 5.929359791049966
+    },
+    "vs_Static-MLP_128K": {
+      "baseline_arch": "Static-MLP",
+      "baseline_budget": "128K",
+      "baseline_params": 127467,
+      "baseline_acc_pct": 61.295572916666664,
+      "tnn_iso_acc_params_est": 6928.985773188096,
+      "compression_ratio_x": 18.39619883377985
+    },
+    "vs_Static-GRU_32K": {
+      "baseline_arch": "Static-GRU",
+      "baseline_budget": "32K",
+      "baseline_params": 32231,
+      "baseline_acc_pct": 70.03580729166667,
+      "tnn_iso_acc_params_est": 12750.350606073587,
+      "compression_ratio_x": 2.5278520564483045
+    },
+    "vs_Static-GRU_128K": {
+      "baseline_arch": "Static-GRU",
+      "baseline_budget": "128K",
+      "baseline_params": 128379,
+      "baseline_acc_pct": 74.05598958333333,
+      "tnn_iso_acc_params_est": 18136.91264078376,
+      "compression_ratio_x": 7.07832708590762
+    },
+    "vs_Mini-Transformer_32K": {
+      "baseline_arch": "Mini-Transformer",
+      "baseline_budget": "32K",
+      "baseline_params": 33164,
+      "baseline_acc_pct": 42.659505208333336,
+      "tnn_iso_acc_params_est": 3085.73248458196,
+      "compression_ratio_x": 10.747529206016996
+    },
+    "vs_Mini-Transformer_128K": {
+      "baseline_arch": "Mini-Transformer",
+      "baseline_budget": "128K",
+      "baseline_params": 127232,
+      "baseline_acc_pct": 44.059244791666664,
+      "tnn_iso_acc_params_est": 3279.0269043377652,
+      "compression_ratio_x": 38.80175543289599
+    }
+  }
+}

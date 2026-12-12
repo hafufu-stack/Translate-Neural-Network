@@ -1,0 +1,13 @@
+Exp 05 (v2): Cheat-Free Single-Node Polymorphic Logic Summary
+================================================================
+
+  OR   [droplet     ]: scores=[0.0, 8.975, 8.593, 9.377], margin=+8.593, NoisyAcc=100.0%
+  AND  [blade       ]: scores=[0.0, 0.0, 0.0, 8.991], margin=+8.991, NoisyAcc=100.0%
+  XOR  [dual_cluster]: scores=[0.0, 1.323, 1.323, 0.439], margin=+0.884, NoisyAcc=100.0%
+
+1-Bit Adder (Dual Cluster):
+  Sum   clean=[0.0, 1.323, 1.323, 0.439], margin=+0.884, Acc=100.0%
+  Carry clean=[0.0, 1.839, 1.841, 3.357], margin=+1.516, Acc=98.8%
+  Joint Accuracy: 98.8%
+
+Empirically Realized Boolean Gates: 16/16

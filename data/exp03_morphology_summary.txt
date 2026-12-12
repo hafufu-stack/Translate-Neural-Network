@@ -1,0 +1,18 @@
+Exp 03 (v2): Confound-Free Morphological Computing Summary
+==============================================================
+
+Matched Degree Stats:
+  droplet      : avg_deg=7.33, total_w=97.46
+  blade        : avg_deg=6.50, total_w=96.44
+  grid         : avg_deg=7.17, total_w=97.55
+  dual_cluster : avg_deg=7.33, total_w=98.79
+
+Intra-shape centered cos dist: 0.3269
+Cross-shape centered cos dist: 0.4499
+60-Class Joint Decoding: ShapeAcc=100.00%, JointAcc=86.67%
+
+Fair Addressable Information Expansion (3 seeds):
+  N=12: StaticMI=1.795b, MorphMI=4.465b, StateGain=6.56x
+  N=20: StaticMI=2.533b, MorphMI=4.711b, StateGain=4.54x
+  N=40: StaticMI=2.660b, MorphMI=5.205b, StateGain=8.14x
+  N=80: StaticMI=3.351b, MorphMI=4.840b, StateGain=2.86x

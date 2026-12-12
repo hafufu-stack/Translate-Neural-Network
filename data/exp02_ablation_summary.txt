@@ -1,0 +1,23 @@
+Exp 02 (v2): Disentangled 3-Mechanism Ablation Summary
+================================================================
+
+Ablation (N=20, M=60, Same k=5 input elements):
+  State_Only   : ST_Acc=83.89%, MI=4.322 bits, Dist=1.768 (FinalState_Acc=86.67%)
+  Time_Only    : ST_Acc=71.67%, MI=3.380 bits, Dist=2.011 (FinalState_Acc=53.33%)
+  Order_Only   : ST_Acc=78.33%, MI=3.878 bits, Dist=3.049 (FinalState_Acc=48.89%)
+  Time+State   : ST_Acc=76.67%, MI=3.750 bits, Dist=2.342 (FinalState_Acc=91.67%)
+  Order+State  : ST_Acc=85.00%, MI=4.415 bits, Dist=3.128 (FinalState_Acc=75.00%)
+  Time+Order   : ST_Acc=84.44%, MI=4.368 bits, Dist=3.250 (FinalState_Acc=75.56%)
+  Full_SET     : ST_Acc=93.33%, MI=5.161 bits, Dist=3.287 (FinalState_Acc=85.00%)
+
+Uncapped Capacity Curve (MI bits):
+  State_Only  : M=8:2.11b(88%), M=16:2.57b(81%), M=32:3.60b(84%), M=64:3.93b(78%), M=120:4.16b(72%)
+  Time_Only   : M=8:1.49b(75%), M=16:3.18b(91%), M=32:3.16b(78%), M=64:3.40b(71%), M=120:3.18b(60%)
+  Order_Only  : M=8:3.00b(100%), M=16:3.68b(97%), M=32:4.09b(91%), M=64:4.51b(85%), M=120:4.70b(79%)
+  Full_SET    : M=8:3.00b(100%), M=16:3.68b(97%), M=32:4.35b(94%), M=64:5.29b(94%), M=120:6.01b(92%)
+
+Scaling Across N (M=40, 3 seeds):
+  State_Only  : N=10:4.63+/-0.54b, N=20:2.76+/-0.33b, N=50:1.63+/-0.34b, N=100:1.90+/-0.39b
+  Time_Only   : N=10:3.53+/-0.48b, N=20:3.32+/-0.71b, N=50:1.59+/-0.89b, N=100:3.08+/-0.66b
+  Order_Only  : N=10:4.55+/-0.55b, N=20:3.61+/-0.24b, N=50:4.18+/-0.77b, N=100:4.41+/-0.34b
+  Full_SET    : N=10:4.78+/-0.20b, N=20:3.79+/-0.54b, N=50:4.48+/-0.27b, N=100:4.66+/-0.16b
