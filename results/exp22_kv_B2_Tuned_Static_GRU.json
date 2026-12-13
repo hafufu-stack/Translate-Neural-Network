@@ -1,0 +1,493 @@
+{
+  "model": "B2_Tuned_Static_GRU",
+  "lr": 0.03,
+  "sweep": {
+    "3e-04": -33.26416015625,
+    "1e-03": -19.03076171875,
+    "3e-03": -3.02734375,
+    "1e-02": -0.146484375,
+    "3e-02": -0.08544921875
+  },
+  "per_M": {
+    "16": {
+      "seeds": [
+        {
+          "bit_error": 0.0,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 4.0,
+          "stored_bits": 127.99999999471285,
+          "bits_per_param": 0.016006002250182925,
+          "bits_per_1k_macs": 3.2563345882444503,
+          "seed": 42
+        },
+        {
+          "bit_error": 0.0,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 4.0,
+          "stored_bits": 127.99999999471285,
+          "bits_per_param": 0.016006002250182925,
+          "bits_per_1k_macs": 3.2563345882444503,
+          "seed": 137
+        },
+        {
+          "bit_error": 0.0,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 4.0,
+          "stored_bits": 127.99999999471285,
+          "bits_per_param": 0.016006002250182925,
+          "bits_per_1k_macs": 3.2563345882444503,
+          "seed": 256
+        },
+        {
+          "bit_error": 0.0,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 4.0,
+          "stored_bits": 127.99999999471285,
+          "bits_per_param": 0.016006002250182925,
+          "bits_per_1k_macs": 3.2563345882444503,
+          "seed": 512
+        },
+        {
+          "bit_error": 0.0,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 4.0,
+          "stored_bits": 127.99999999471285,
+          "bits_per_param": 0.016006002250182925,
+          "bits_per_1k_macs": 3.2563345882444503,
+          "seed": 777
+        },
+        {
+          "bit_error": 6.103515625e-05,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 4.0,
+          "stored_bits": 127.87935428896536,
+          "bits_per_param": 0.01599091587957551,
+          "bits_per_1k_macs": 3.2532653477400366,
+          "seed": 1024
+        },
+        {
+          "bit_error": 0.0,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 4.0,
+          "stored_bits": 127.99999999471285,
+          "bits_per_param": 0.016006002250182925,
+          "bits_per_1k_macs": 3.2563345882444503,
+          "seed": 1337
+        },
+        {
+          "bit_error": 6.103515625e-05,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 4.0,
+          "stored_bits": 127.87935428896536,
+          "bits_per_param": 0.01599091587957551,
+          "bits_per_1k_macs": 3.2532653477400366,
+          "seed": 2026
+        },
+        {
+          "bit_error": 0.0,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 4.0,
+          "stored_bits": 127.99999999471285,
+          "bits_per_param": 0.016006002250182925,
+          "bits_per_1k_macs": 3.2563345882444503,
+          "seed": 4096
+        },
+        {
+          "bit_error": 0.0,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 4.0,
+          "stored_bits": 127.99999999471285,
+          "bits_per_param": 0.016006002250182925,
+          "bits_per_1k_macs": 3.2563345882444503,
+          "seed": 8192
+        }
+      ],
+      "params": 7997,
+      "macs": 39308.0
+    },
+    "32": {
+      "seeds": [
+        {
+          "bit_error": 6.103515625e-05,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 5.0,
+          "stored_bits": 255.75870857793072,
+          "bits_per_param": 0.03198183175915102,
+          "bits_per_1k_macs": 6.506530695480073,
+          "seed": 42
+        },
+        {
+          "bit_error": 0.0,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 5.0,
+          "stored_bits": 255.9999999894257,
+          "bits_per_param": 0.03201200450036585,
+          "bits_per_1k_macs": 6.512669176488901,
+          "seed": 137
+        },
+        {
+          "bit_error": 0.0001220703125,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 5.0,
+          "stored_bits": 255.5486685318066,
+          "bits_per_param": 0.03195556690406485,
+          "bits_per_1k_macs": 6.5011872527680525,
+          "seed": 256
+        },
+        {
+          "bit_error": 0.000244140625,
+          "retrieval_acc": 99.90234375,
+          "fano_mi_bits": 4.983988098944419,
+          "stored_bits": 255.15984256772995,
+          "bits_per_param": 0.03190694542550081,
+          "bits_per_1k_macs": 6.4912954759267825,
+          "seed": 512
+        },
+        {
+          "bit_error": 6.103515625e-05,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 5.0,
+          "stored_bits": 255.75870857793072,
+          "bits_per_param": 0.03198183175915102,
+          "bits_per_1k_macs": 6.506530695480073,
+          "seed": 777
+        },
+        {
+          "bit_error": 0.0001220703125,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 5.0,
+          "stored_bits": 255.5486685318066,
+          "bits_per_param": 0.03195556690406485,
+          "bits_per_1k_macs": 6.5011872527680525,
+          "seed": 1024
+        },
+        {
+          "bit_error": 0.00018310546875,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 5.0,
+          "stored_bits": 255.35042497893298,
+          "bits_per_param": 0.03193077716380305,
+          "bits_per_1k_macs": 6.4961439141887904,
+          "seed": 1337
+        },
+        {
+          "bit_error": 0.0001220703125,
+          "retrieval_acc": 99.951171875,
+          "fano_mi_bits": 4.991505596155534,
+          "stored_bits": 255.5486685318066,
+          "bits_per_param": 0.03195556690406485,
+          "bits_per_1k_macs": 6.5011872527680525,
+          "seed": 2026
+        },
+        {
+          "bit_error": 6.103515625e-05,
+          "retrieval_acc": 100.0,
+          "fano_mi_bits": 5.0,
+          "stored_bits": 255.75870857793072,
+          "bits_per_param": 0.03198183175915102,
+          "bits_per_1k_macs": 6.506530695480073,
+          "seed": 4096
+        },
+        {
+          "bit_error": 0.0001220703125,
+          "retrieval_acc": 99.951171875,
+          "fano_mi_bits": 4.991505596155534,
+          "stored_bits": 255.5486685318066,
+          "bits_per_param": 0.03195556690406485,
+          "bits_per_1k_macs": 6.5011872527680525,
+          "seed": 8192
+        }
+      ],
+      "params": 7997,
+      "macs": 39308.0
+    },
+    "64": {
+      "seeds": [
+        {
+          "bit_error": 0.0006103515625,
+          "retrieval_acc": 99.8046875,
+          "fano_mi_bits": 5.96793248991333,
+          "stored_bits": 508.2123979434957,
+          "bits_per_param": 0.06355038113586291,
+          "bits_per_1k_macs": 12.928981325518869,
+          "seed": 42
+        },
+        {
+          "bit_error": 0.00067138671875,
+          "retrieval_acc": 99.658203125,
+          "fano_mi_bits": 5.946644989357267,
+          "stored_bits": 507.88091971507686,
+          "bits_per_param": 0.06350893081343964,
+          "bits_per_1k_macs": 12.920548481608753,
+          "seed": 137
+        },
+        {
+          "bit_error": 0.0009765625,
+          "retrieval_acc": 99.70703125,
+          "fano_mi_bits": 5.953614559353417,
+          "stored_bits": 506.27900481473563,
+          "bits_per_param": 0.06330861633296682,
+          "bits_per_1k_macs": 12.87979558397109,
+          "seed": 256
+        },
+        {
+          "bit_error": 0.0009765625,
+          "retrieval_acc": 99.609375,
+          "fano_mi_bits": 5.9397767440449565,
+          "stored_bits": 506.27900481473563,
+          "bits_per_param": 0.06330861633296682,
+          "bits_per_1k_macs": 12.87979558397109,
+          "seed": 512
+        },
+        {
+          "bit_error": 0.000732421875,
+          "retrieval_acc": 99.755859375,
+          "fano_mi_bits": 5.960702430829552,
+          "stored_bits": 507.5535484698387,
+          "bits_per_param": 0.06346799405650103,
+          "bits_per_1k_macs": 12.912220119818834,
+          "seed": 777
+        },
+        {
+          "bit_error": 0.0013427734375,
+          "retrieval_acc": 99.51171875,
+          "fano_mi_bits": 5.926296294345607,
+          "stored_bits": 504.44967261228487,
+          "bits_per_param": 0.06307986402554519,
+          "bits_per_1k_macs": 12.833257164248623,
+          "seed": 1024
+        },
+        {
+          "bit_error": 0.0010986328125,
+          "retrieval_acc": 99.609375,
+          "fano_mi_bits": 5.9397767440449565,
+          "stored_bits": 505.6595127951812,
+          "bits_per_param": 0.06323115078094049,
+          "bits_per_1k_macs": 12.86403563638906,
+          "seed": 1337
+        },
+        {
+          "bit_error": 0.0006103515625,
+          "retrieval_acc": 99.853515625,
+          "fano_mi_bits": 5.97534088581162,
+          "stored_bits": 508.2123979434957,
+          "bits_per_param": 0.06355038113586291,
+          "bits_per_1k_macs": 12.928981325518869,
+          "seed": 2026
+        },
+        {
+          "bit_error": 0.00067138671875,
+          "retrieval_acc": 99.755859375,
+          "fano_mi_bits": 5.960702430829552,
+          "stored_bits": 507.88091971507686,
+          "bits_per_param": 0.06350893081343964,
+          "bits_per_1k_macs": 12.920548481608753,
+          "seed": 4096
+        },
+        {
+          "bit_error": 0.00067138671875,
+          "retrieval_acc": 99.8046875,
+          "fano_mi_bits": 5.96793248991333,
+          "stored_bits": 507.88091971507686,
+          "bits_per_param": 0.06350893081343964,
+          "bits_per_1k_macs": 12.920548481608753,
+          "seed": 8192
+        }
+      ],
+      "params": 7997,
+      "macs": 39308.0
+    },
+    "128": {
+      "seeds": [
+        {
+          "bit_error": 0.00885009765625,
+          "retrieval_acc": 96.19140625,
+          "fano_mi_bits": 6.500383007207124,
+          "stored_bits": 949.1765287172558,
+          "bits_per_param": 0.1186915754304434,
+          "bits_per_1k_macs": 24.14715906983962,
+          "seed": 42
+        },
+        {
+          "bit_error": 0.00848388671875,
+          "retrieval_acc": 96.044921875,
+          "fano_mi_bits": 6.48336332722997,
+          "stored_bits": 951.7407044228892,
+          "bits_per_param": 0.11901221763447407,
+          "bits_per_1k_macs": 24.212391992034426,
+          "seed": 137
+        },
+        {
+          "bit_error": 0.00701904296875,
+          "retrieval_acc": 96.58203125,
+          "fano_mi_bits": 6.54619097509454,
+          "stored_bits": 962.2440661083454,
+          "bits_per_param": 0.12032563037493377,
+          "bits_per_1k_macs": 24.479598710398527,
+          "seed": 256
+        },
+        {
+          "bit_error": 0.00665283203125,
+          "retrieval_acc": 97.021484375,
+          "fano_mi_bits": 6.598527654371742,
+          "stored_bits": 964.9376617034404,
+          "bits_per_param": 0.1206624561339803,
+          "bits_per_1k_macs": 24.548124089331445,
+          "seed": 512
+        },
+        {
+          "bit_error": 0.006103515625,
+          "retrieval_acc": 96.97265625,
+          "fano_mi_bits": 6.592667205573957,
+          "stored_bits": 969.0348305600875,
+          "bits_per_param": 0.1211747943678989,
+          "bits_per_1k_macs": 24.65235653200589,
+          "seed": 777
+        },
+        {
+          "bit_error": 0.00927734375,
+          "retrieval_acc": 95.60546875,
+          "fano_mi_bits": 6.432782384757916,
+          "stored_bits": 946.2134818058446,
+          "bits_per_param": 0.11832105562158866,
+          "bits_per_1k_macs": 24.071778818709795,
+          "seed": 1024
+        },
+        {
+          "bit_error": 0.0091552734375,
+          "retrieval_acc": 95.99609375,
+          "fano_mi_bits": 6.477708356508274,
+          "stored_bits": 947.0570127848644,
+          "bits_per_param": 0.11842653654931404,
+          "bits_per_1k_macs": 24.093238342954727,
+          "seed": 1337
+        },
+        {
+          "bit_error": 0.00799560546875,
+          "retrieval_acc": 95.849609375,
+          "fano_mi_bits": 6.460796729102619,
+          "stored_bits": 955.1964338487132,
+          "bits_per_param": 0.11944434586078695,
+          "bits_per_1k_macs": 24.300306142482782,
+          "seed": 2026
+        },
+        {
+          "bit_error": 0.00909423828125,
+          "retrieval_acc": 95.60546875,
+          "fano_mi_bits": 6.432782384757916,
+          "stored_bits": 947.4796863065519,
+          "bits_per_param": 0.11847939055977891,
+          "bits_per_1k_macs": 24.103991205519282,
+          "seed": 4096
+        },
+        {
+          "bit_error": 0.0079345703125,
+          "retrieval_acc": 96.58203125,
+          "fano_mi_bits": 6.54619097509454,
+          "stored_bits": 955.6314688694321,
+          "bits_per_param": 0.11949874563829337,
+          "bits_per_1k_macs": 24.311373482991556,
+          "seed": 8192
+        }
+      ],
+      "params": 7997,
+      "macs": 39308.0
+    },
+    "256": {
+      "seeds": [
+        {
+          "bit_error": 0.02191162109375,
+          "retrieval_acc": 87.5,
+          "fano_mi_bits": 6.457141377193047,
+          "stored_bits": 1736.6154091059705,
+          "bits_per_param": 0.2171583605234426,
+          "bits_per_1k_macs": 44.17969393268471,
+          "seed": 42
+        },
+        {
+          "bit_error": 0.0179443359375,
+          "retrieval_acc": 88.916015625,
+          "fano_mi_bits": 6.61146311931294,
+          "stored_bits": 1782.2974828324752,
+          "bits_per_param": 0.22287076188976807,
+          "bits_per_1k_macs": 45.34185109475107,
+          "seed": 137
+        },
+        {
+          "bit_error": 0.02056884765625,
+          "retrieval_acc": 87.841796875,
+          "fano_mi_bits": 6.4941389375432195,
+          "stored_bits": 1751.8127984776706,
+          "bits_per_param": 0.21905874683977375,
+          "bits_per_1k_macs": 44.566317250373224,
+          "seed": 256
+        },
+        {
+          "bit_error": 0.0211181640625,
+          "retrieval_acc": 86.572265625,
+          "fano_mi_bits": 6.357486257632077,
+          "stored_bits": 1745.564648232837,
+          "bits_per_param": 0.21827743506725486,
+          "bits_per_1k_macs": 44.40736359603228,
+          "seed": 512
+        },
+        {
+          "bit_error": 0.0242919921875,
+          "retrieval_acc": 86.474609375,
+          "fano_mi_bits": 6.347059504752618,
+          "stored_bits": 1710.2769102622024,
+          "bits_per_param": 0.21386481308768318,
+          "bits_per_1k_macs": 43.509639520255476,
+          "seed": 777
+        },
+        {
+          "bit_error": 0.02069091796875,
+          "retrieval_acc": 88.134765625,
+          "fano_mi_bits": 6.5259766054797534,
+          "stored_bits": 1750.4205362903188,
+          "bits_per_param": 0.2188846487795822,
+          "bits_per_1k_macs": 44.53089794164849,
+          "seed": 1024
+        },
+        {
+          "bit_error": 0.021728515625,
+          "retrieval_acc": 86.865234375,
+          "fano_mi_bits": 6.388837825094226,
+          "stored_bits": 1738.6728003201083,
+          "bits_per_param": 0.21741563090160163,
+          "bits_per_1k_macs": 44.23203419965677,
+          "seed": 1337
+        },
+        {
+          "bit_error": 0.017822265625,
+          "retrieval_acc": 88.818359375,
+          "fano_mi_bits": 6.600729534634558,
+          "stored_bits": 1783.7422859105757,
+          "bits_per_param": 0.22305143002508138,
+          "bits_per_1k_macs": 45.37860704972463,
+          "seed": 2026
+        },
+        {
+          "bit_error": 0.0181884765625,
+          "retrieval_acc": 88.720703125,
+          "fano_mi_bits": 6.590009803831104,
+          "stored_bits": 1779.4153553452152,
+          "bits_per_param": 0.22251036080345318,
+          "bits_per_1k_macs": 45.26852944299418,
+          "seed": 4096
+        },
+        {
+          "bit_error": 0.02130126953125,
+          "retrieval_acc": 86.81640625,
+          "fano_mi_bits": 6.3836050819097485,
+          "stored_bits": 1743.4915706097288,
+          "bits_per_param": 0.21801820315239825,
+          "bits_per_1k_macs": 44.35462426502821,
+          "seed": 8192
+        }
+      ],
+      "params": 7997,
+      "macs": 39308.0
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "B1_Tuned_ResMLP": {
+    "eager_ms": 0.31154561042785645,
+    "graph_ms": 0.03777759969234466,
+    "graph_diff": 0.0,
+    "macs": 7762.0,
+    "params": 8013
+  },
+  "B2_Tuned_Static_GRU": {
+    "eager_ms": 1.7470975875854493,
+    "graph_ms": 0.16641360521316528,
+    "graph_diff": 0.0,
+    "macs": 130880.0,
+    "params": 7987
+  },
+  "B3_Looped_GRU_IsoMAC": {
+    "eager_ms": 23.383502197265624,
+    "graph_ms": 2.012451934814453,
+    "graph_diff": 0.0,
+    "macs": 1482560.0,
+    "params": 7984
+  },
+  "B4_Looped_Transformer": {
+    "eager_ms": 2.637308883666992,
+    "graph_ms": 1.1385736465454102,
+    "graph_diff": 0.0,
+    "macs": 645060.0,
+    "params": 7985
+  },
+  "B5_Best_TNN_IV": {
+    "eager_ms": 41.34683532714844,
+    "graph_ms": 6.739228820800781,
+    "graph_diff": 0.0,
+    "macs": 2061964.0,
+    "params": 8007
+  }
+}
