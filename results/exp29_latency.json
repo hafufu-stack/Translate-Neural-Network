@@ -1,0 +1,241 @@
+{
+  "cuda_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "batch_size": 256,
+  "T": 20,
+  "n_warmup": 20,
+  "n_iters": 100,
+  "scales": {
+    "s1_8K": {
+      "M1_Pure_Static_GRU": {
+        "params": 7985,
+        "macs": 153240.0,
+        "eager_ms": 3.9830340576171874,
+        "cudagraph_ms": 0.4473369598388672,
+        "speedup": 8.903878765241966,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M2_MultiTap_Delay_GRU_Ctrl": {
+        "params": 8014,
+        "macs": 154460.0,
+        "eager_ms": 6.313682250976562,
+        "cudagraph_ms": 0.6638070678710938,
+        "speedup": 9.511321220524621,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M3_IsoMAC_Dilated_TCN": {
+        "params": 7989,
+        "macs": 406240.0,
+        "eager_ms": 2.1976441955566406,
+        "cudagraph_ms": 0.42659584045410154,
+        "speedup": 5.151583740754009,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M4_IsoMAC_Causal_Transformer": {
+        "params": 8003,
+        "macs": 411400.0,
+        "eager_ms": 1.3554812622070314,
+        "cudagraph_ms": 0.6857244873046875,
+        "speedup": 1.9767140991783647,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M5_Pure_TNN_VI_StochasticWave": {
+        "params": 7982,
+        "macs": 2141760.0,
+        "eager_ms": 54.69763671875,
+        "cudagraph_ms": 8.554086303710937,
+        "speedup": 6.3943283685390275,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M6_Hybrid_TX_V_Stochastic": {
+        "params": 7992,
+        "macs": 382240.0,
+        "eager_ms": 49.74158203125,
+        "cudagraph_ms": 4.9405755615234375,
+        "speedup": 10.067973136294281,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M7_Hybrid_TX_VI_StochasticWave": {
+        "params": 7999,
+        "macs": 395760.0,
+        "eager_ms": 61.2259375,
+        "cudagraph_ms": 5.797599487304687,
+        "speedup": 10.560566943968741,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M8_Hybrid_Rev9_VI_Predicated": {
+        "params": 7999,
+        "macs": 251544.2548751831,
+        "eager_ms": 76.3589990234375,
+        "cudagraph_ms": 6.880302734375,
+        "speedup": 11.09820337438595,
+        "max_abs_diff": 0.0,
+        "bit_exact": true,
+        "rev9_wake_rate": 0.38066408038139343,
+        "rev9_active_macs": 251544.2548751831,
+        "rev9_dense_macs": 420400.0
+      }
+    },
+    "s3_24K": {
+      "M1_Pure_Static_GRU": {
+        "params": 23969,
+        "macs": 468120.0,
+        "eager_ms": 4.320442199707031,
+        "cudagraph_ms": 0.6792156982421875,
+        "speedup": 6.360928068783378,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M2_MultiTap_Delay_GRU_Ctrl": {
+        "params": 23992,
+        "macs": 469920.0,
+        "eager_ms": 6.870330810546875,
+        "cudagraph_ms": 0.7402252960205078,
+        "speedup": 9.281405063407254,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M3_IsoMAC_Dilated_TCN": {
+        "params": 23989,
+        "macs": 1706400.0,
+        "eager_ms": 3.2914898681640623,
+        "cudagraph_ms": 0.8241673278808593,
+        "speedup": 3.9937155439385195,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M4_IsoMAC_Causal_Transformer": {
+        "params": 24000,
+        "macs": 1689280.0,
+        "eager_ms": 1.9348268127441406,
+        "cudagraph_ms": 0.39229598999023435,
+        "speedup": 4.932058603995175,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M5_Pure_TNN_VI_StochasticWave": {
+        "params": 24027,
+        "macs": 7706720.0,
+        "eager_ms": 55.8133251953125,
+        "cudagraph_ms": 12.973079833984375,
+        "speedup": 4.3022417120338305,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M6_Hybrid_TX_V_Stochastic": {
+        "params": 23974,
+        "macs": 1492940.0,
+        "eager_ms": 49.4577099609375,
+        "cudagraph_ms": 6.293901977539062,
+        "speedup": 7.858036260722897,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M7_Hybrid_TX_VI_StochasticWave": {
+        "params": 23974,
+        "macs": 1523600.0,
+        "eager_ms": 61.5707861328125,
+        "cudagraph_ms": 7.288179931640625,
+        "speedup": 8.448033214096629,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M8_Hybrid_Rev9_VI_Predicated": {
+        "params": 23974,
+        "macs": 871609.0828418732,
+        "eager_ms": 76.3217578125,
+        "cudagraph_ms": 8.618921508789063,
+        "speedup": 8.85514013959538,
+        "max_abs_diff": 0.0,
+        "bit_exact": true,
+        "rev9_wake_rate": 0.38652345538139343,
+        "rev9_active_macs": 871609.0828418732,
+        "rev9_dense_macs": 1569500.0
+      }
+    },
+    "s4_64K": {
+      "M1_Pure_Static_GRU": {
+        "params": 63992,
+        "macs": 1261360.0,
+        "eager_ms": 3.5459695434570313,
+        "cudagraph_ms": 0.49322368621826174,
+        "speedup": 7.1893739950839795,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M2_MultiTap_Delay_GRU_Ctrl": {
+        "params": 64002,
+        "macs": 1263900.0,
+        "eager_ms": 5.97113525390625,
+        "cudagraph_ms": 0.7325942230224609,
+        "speedup": 8.150672044984415,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M3_IsoMAC_Dilated_TCN": {
+        "params": 64031,
+        "macs": 4824000.0,
+        "eager_ms": 3.49948974609375,
+        "cudagraph_ms": 2.088937530517578,
+        "speedup": 1.675248634757727,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M4_IsoMAC_Causal_Transformer": {
+        "params": 63993,
+        "macs": 4848480.0,
+        "eager_ms": 1.7314154052734374,
+        "cudagraph_ms": 0.6800265502929688,
+        "speedup": 2.5460997140883834,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M5_Pure_TNN_VI_StochasticWave": {
+        "params": 64000,
+        "macs": 27248800.0,
+        "eager_ms": 62.4243017578125,
+        "cudagraph_ms": 33.0979833984375,
+        "speedup": 1.8860454731136111,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M6_Hybrid_TX_V_Stochastic": {
+        "params": 63950,
+        "macs": 4444520.0,
+        "eager_ms": 49.0508984375,
+        "cudagraph_ms": 7.162332763671875,
+        "speedup": 6.848452879247869,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M7_Hybrid_TX_VI_StochasticWave": {
+        "params": 64018,
+        "macs": 4500840.0,
+        "eager_ms": 56.668671875,
+        "cudagraph_ms": 8.362765502929687,
+        "speedup": 6.776307652671541,
+        "max_abs_diff": 0.0,
+        "bit_exact": true
+      },
+      "M8_Hybrid_Rev9_VI_Predicated": {
+        "params": 64018,
+        "macs": 2570937.0204162598,
+        "eager_ms": 71.1735205078125,
+        "cudagraph_ms": 10.267281494140626,
+        "speedup": 6.932070631201657,
+        "max_abs_diff": 0.0,
+        "bit_exact": true,
+        "rev9_wake_rate": 0.4126953184604645,
+        "rev9_active_macs": 2570937.0204162598,
+        "rev9_dense_macs": 4582620.0
+      }
+    }
+  }
+}
