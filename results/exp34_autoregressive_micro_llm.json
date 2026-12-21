@@ -1,0 +1,3622 @@
+{
+  "experiment": "exp34_autoregressive_micro_llm",
+  "protocol_tag": "exp34_lite_64k_train_256k_idle_5seed_20ep",
+  "trained_scales": [
+    "64K"
+  ],
+  "idle_scaling_scales": [
+    "64K",
+    "256K"
+  ],
+  "epochs": 20,
+  "max_steps_per_epoch": 12,
+  "lma_batch_size": 160,
+  "lmb_batch_size": 192,
+  "fixed_sigma0": 0.35,
+  "lr_grid": [
+    0.001,
+    0.003,
+    0.01
+  ],
+  "val_seeds": [
+    101
+  ],
+  "test_seeds": [
+    42,
+    137,
+    256,
+    512,
+    777
+  ],
+  "n_test_seeds": 5,
+  "T_train": 128,
+  "extrap_Ts": [
+    128,
+    256,
+    512
+  ],
+  "mem_Ts": [
+    64,
+    128,
+    256,
+    512
+  ],
+  "lesion_step": 32,
+  "lesion_frac": 0.3,
+  "models": [
+    "LM1_Pure_GRU_LM",
+    "LM2_MultiTap_Delay_GRU_LM",
+    "LM3_IsoMAC_Causal_GPT_RoPE",
+    "LM4_Windowed_GPT_RoPE",
+    "LM5_Pure_TNN_VII_LM",
+    "LM6_ExoCortex_WindowGPT_TNN_VII_LM"
+  ],
+  "vram_probes": null,
+  "idle_gpu": {
+    "cuda_available": true,
+    "batch_size": 32,
+    "prompt_len": 32,
+    "new_tokens": 48,
+    "prefill_T": 128,
+    "scales": {
+      "64K": {
+        "LM1_Pure_GRU_LM": {
+          "params": 63865,
+          "macs_per_token_128": 62787.0,
+          "prefill_ms_per_32x128": 37.009,
+          "gen_ms_per_batch": 19.496,
+          "gen_ms_per_step": 0.406,
+          "tokens_per_sec": 78787.36,
+          "peak_gen_vram_mb": 26.941,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 0.43359375,
+              "measured_kb": 0.43359375,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 0.43359375,
+              "measured_kb": 0.43359375,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 0.43359375,
+              "measured_kb": 0.43359375,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 0.43359375,
+              "measured_kb": 0.43359375,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        },
+        "LM2_MultiTap_Delay_GRU_LM": {
+          "params": 63954,
+          "macs_per_token_128": 63040.0,
+          "prefill_ms_per_32x128": 39.582,
+          "gen_ms_per_batch": 37.56,
+          "gen_ms_per_step": 0.782,
+          "tokens_per_sec": 40894.69,
+          "peak_gen_vram_mb": 27.444,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 9.0234375,
+              "measured_kb": 9.0234375,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 9.0234375,
+              "measured_kb": 9.0234375,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 9.0234375,
+              "measured_kb": 9.0234375,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 9.0234375,
+              "measured_kb": 9.0234375,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        },
+        "LM3_IsoMAC_Causal_GPT_RoPE": {
+          "params": 64094,
+          "macs_per_token_128": 156992.0,
+          "prefill_ms_per_32x128": 2.989,
+          "gen_ms_per_batch": 156.569,
+          "gen_ms_per_step": 3.262,
+          "tokens_per_sec": 9810.38,
+          "peak_gen_vram_mb": 41.209,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 64.0,
+              "measured_kb": 64.0,
+              "is_constant_o1": false
+            },
+            "128": {
+              "theoretical_kb": 128.0,
+              "measured_kb": 128.0,
+              "is_constant_o1": false
+            },
+            "256": {
+              "theoretical_kb": 256.0,
+              "measured_kb": 256.0,
+              "is_constant_o1": false
+            },
+            "512": {
+              "theoretical_kb": 512.0,
+              "measured_kb": 512.0,
+              "is_constant_o1": false
+            }
+          },
+          "is_constant_o1_memory": false,
+          "vocab_size": 94
+        },
+        "LM4_Windowed_GPT_RoPE": {
+          "params": 64094,
+          "macs_per_token_128": 128320.0,
+          "prefill_ms_per_32x128": 3.151,
+          "gen_ms_per_batch": 179.945,
+          "gen_ms_per_step": 3.749,
+          "tokens_per_sec": 8535.94,
+          "peak_gen_vram_mb": 38.083,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 16.0,
+              "measured_kb": 16.0,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 16.0,
+              "measured_kb": 16.0,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 16.0,
+              "measured_kb": 16.0,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 16.0,
+              "measured_kb": 16.0,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        },
+        "LM5_Pure_TNN_VII_LM": {
+          "params": 64074,
+          "macs_per_token_128": 657532.0,
+          "prefill_ms_per_32x128": 702.04,
+          "gen_ms_per_batch": 404.636,
+          "gen_ms_per_step": 8.43,
+          "tokens_per_sec": 3796.0,
+          "peak_gen_vram_mb": 72.973,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 135.859375,
+              "measured_kb": 135.859375,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 135.859375,
+              "measured_kb": 135.859375,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 135.859375,
+              "measured_kb": 135.859375,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 135.859375,
+              "measured_kb": 135.859375,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        },
+        "LM6_ExoCortex_WindowGPT_TNN_VII_LM": {
+          "params": 63993,
+          "macs_per_token_128": 126560.0,
+          "prefill_ms_per_32x128": 651.949,
+          "gen_ms_per_batch": 499.137,
+          "gen_ms_per_step": 10.399,
+          "tokens_per_sec": 3077.31,
+          "peak_gen_vram_mb": 41.117,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 39.515625,
+              "measured_kb": 39.515625,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 39.515625,
+              "measured_kb": 39.515625,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 39.515625,
+              "measured_kb": 39.515625,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 39.515625,
+              "measured_kb": 39.515625,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        }
+      },
+      "256K": {
+        "LM1_Pure_GRU_LM": {
+          "params": 256245,
+          "macs_per_token_128": 253929.0,
+          "prefill_ms_per_32x128": 27.21,
+          "gen_ms_per_batch": 23.388,
+          "gen_ms_per_step": 0.487,
+          "tokens_per_sec": 65673.92,
+          "peak_gen_vram_mb": 28.04,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 1.1328125,
+              "measured_kb": 1.1328125,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 1.1328125,
+              "measured_kb": 1.1328125,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 1.1328125,
+              "measured_kb": 1.1328125,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 1.1328125,
+              "measured_kb": 1.1328125,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        },
+        "LM2_MultiTap_Delay_GRU_LM": {
+          "params": 255798,
+          "macs_per_token_128": 254026.0,
+          "prefill_ms_per_32x128": 32.313,
+          "gen_ms_per_batch": 31.664,
+          "gen_ms_per_step": 0.66,
+          "tokens_per_sec": 48510.07,
+          "peak_gen_vram_mb": 29.111,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 18.69140625,
+              "measured_kb": 18.69140625,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 18.69140625,
+              "measured_kb": 18.69140625,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 18.69140625,
+              "measured_kb": 18.69140625,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 18.69140625,
+              "measured_kb": 18.69140625,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        },
+        "LM3_IsoMAC_Causal_GPT_RoPE": {
+          "params": 256094,
+          "macs_per_token_128": 584480.0,
+          "prefill_ms_per_32x128": 3.341,
+          "gen_ms_per_batch": 152.475,
+          "gen_ms_per_step": 3.177,
+          "tokens_per_sec": 10073.77,
+          "peak_gen_vram_mb": 50.498,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 160.0,
+              "measured_kb": 160.0,
+              "is_constant_o1": false
+            },
+            "128": {
+              "theoretical_kb": 320.0,
+              "measured_kb": 320.0,
+              "is_constant_o1": false
+            },
+            "256": {
+              "theoretical_kb": 640.0,
+              "measured_kb": 640.0,
+              "is_constant_o1": false
+            },
+            "512": {
+              "theoretical_kb": 1280.0,
+              "measured_kb": 1280.0,
+              "is_constant_o1": false
+            }
+          },
+          "is_constant_o1_memory": false,
+          "vocab_size": 94
+        },
+        "LM4_Windowed_GPT_RoPE": {
+          "params": 256094,
+          "macs_per_token_128": 512800.0,
+          "prefill_ms_per_32x128": 3.277,
+          "gen_ms_per_batch": 168.846,
+          "gen_ms_per_step": 3.518,
+          "tokens_per_sec": 9097.07,
+          "peak_gen_vram_mb": 44.329,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 40.0,
+              "measured_kb": 40.0,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 40.0,
+              "measured_kb": 40.0,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 40.0,
+              "measured_kb": 40.0,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 40.0,
+              "measured_kb": 40.0,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        },
+        "LM5_Pure_TNN_VII_LM": {
+          "params": 255734,
+          "macs_per_token_128": 4150636.0,
+          "prefill_ms_per_32x128": 573.321,
+          "gen_ms_per_batch": 368.012,
+          "gen_ms_per_step": 7.667,
+          "tokens_per_sec": 4173.78,
+          "peak_gen_vram_mb": 134.859,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 442.203125,
+              "measured_kb": 442.203125,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 442.203125,
+              "measured_kb": 442.203125,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 442.203125,
+              "measured_kb": 442.203125,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 442.203125,
+              "measured_kb": 442.203125,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        },
+        "LM6_ExoCortex_WindowGPT_TNN_VII_LM": {
+          "params": 255845,
+          "macs_per_token_128": 498720.0,
+          "prefill_ms_per_32x128": 553.502,
+          "gen_ms_per_batch": 443.626,
+          "gen_ms_per_step": 9.242,
+          "tokens_per_sec": 3462.38,
+          "peak_gen_vram_mb": 55.785,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 96.6875,
+              "measured_kb": 96.6875,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 96.6875,
+              "measured_kb": 96.6875,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 96.6875,
+              "measured_kb": 96.6875,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 96.6875,
+              "measured_kb": 96.6875,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        }
+      }
+    }
+  },
+  "scales": {
+    "64K": {
+      "mode": "trained_5seed",
+      "budget_target": 64000,
+      "tasks": {
+        "LMA": {
+          "hparams": {
+            "LM1_Pure_GRU_LM": {
+              "best_lr": 0.01,
+              "best_sigma0": 0.0,
+              "params": 63865,
+              "macs_per_token_128": 62787.0,
+              "state_memory_kb": {
+                "64": {
+                  "theoretical_kb": 0.43359375,
+                  "measured_kb": 0.43359375,
+                  "is_constant_o1": true
+                },
+                "128": {
+                  "theoretical_kb": 0.43359375,
+                  "measured_kb": 0.43359375,
+                  "is_constant_o1": true
+                },
+                "256": {
+                  "theoretical_kb": 0.43359375,
+                  "measured_kb": 0.43359375,
+                  "is_constant_o1": true
+                },
+                "512": {
+                  "theoretical_kb": 0.43359375,
+                  "measured_kb": 0.43359375,
+                  "is_constant_o1": true
+                }
+              }
+            },
+            "LM2_MultiTap_Delay_GRU_LM": {
+              "best_lr": 0.003,
+              "best_sigma0": 0.0,
+              "params": 63954,
+              "macs_per_token_128": 63040.0,
+              "state_memory_kb": {
+                "64": {
+                  "theoretical_kb": 9.0234375,
+                  "measured_kb": 9.0234375,
+                  "is_constant_o1": true
+                },
+                "128": {
+                  "theoretical_kb": 9.0234375,
+                  "measured_kb": 9.0234375,
+                  "is_constant_o1": true
+                },
+                "256": {
+                  "theoretical_kb": 9.0234375,
+                  "measured_kb": 9.0234375,
+                  "is_constant_o1": true
+                },
+                "512": {
+                  "theoretical_kb": 9.0234375,
+                  "measured_kb": 9.0234375,
+                  "is_constant_o1": true
+                }
+              }
+            },
+            "LM3_IsoMAC_Causal_GPT_RoPE": {
+              "best_lr": 0.01,
+              "best_sigma0": 0.0,
+              "params": 64094,
+              "macs_per_token_128": 156992.0,
+              "state_memory_kb": {
+                "64": {
+                  "theoretical_kb": 64.0,
+                  "measured_kb": 64.0,
+                  "is_constant_o1": false
+                },
+                "128": {
+                  "theoretical_kb": 128.0,
+                  "measured_kb": 128.0,
+                  "is_constant_o1": false
+                },
+                "256": {
+                  "theoretical_kb": 256.0,
+                  "measured_kb": 256.0,
+                  "is_constant_o1": false
+                },
+                "512": {
+                  "theoretical_kb": 512.0,
+                  "measured_kb": 512.0,
+                  "is_constant_o1": false
+                }
+              }
+            },
+            "LM4_Windowed_GPT_RoPE": {
+              "best_lr": 0.01,
+              "best_sigma0": 0.0,
+              "params": 64094,
+              "macs_per_token_128": 128320.0,
+              "state_memory_kb": {
+                "64": {
+                  "theoretical_kb": 16.0,
+                  "measured_kb": 16.0,
+                  "is_constant_o1": true
+                },
+                "128": {
+                  "theoretical_kb": 16.0,
+                  "measured_kb": 16.0,
+                  "is_constant_o1": true
+                },
+                "256": {
+                  "theoretical_kb": 16.0,
+                  "measured_kb": 16.0,
+                  "is_constant_o1": true
+                },
+                "512": {
+                  "theoretical_kb": 16.0,
+                  "measured_kb": 16.0,
+                  "is_constant_o1": true
+                }
+              }
+            },
+            "LM5_Pure_TNN_VII_LM": {
+              "best_lr": 0.01,
+              "best_sigma0": 0.0,
+              "params": 64074,
+              "macs_per_token_128": 657532.0,
+              "state_memory_kb": {
+                "64": {
+                  "theoretical_kb": 135.859375,
+                  "measured_kb": 135.859375,
+                  "is_constant_o1": true
+                },
+                "128": {
+                  "theoretical_kb": 135.859375,
+                  "measured_kb": 135.859375,
+                  "is_constant_o1": true
+                },
+                "256": {
+                  "theoretical_kb": 135.859375,
+                  "measured_kb": 135.859375,
+                  "is_constant_o1": true
+                },
+                "512": {
+                  "theoretical_kb": 135.859375,
+                  "measured_kb": 135.859375,
+                  "is_constant_o1": true
+                }
+              }
+            },
+            "LM6_ExoCortex_WindowGPT_TNN_VII_LM": {
+              "best_lr": 0.01,
+              "best_sigma0": 0.0,
+              "params": 63993,
+              "macs_per_token_128": 126560.0,
+              "state_memory_kb": {
+                "64": {
+                  "theoretical_kb": 39.515625,
+                  "measured_kb": 39.515625,
+                  "is_constant_o1": true
+                },
+                "128": {
+                  "theoretical_kb": 39.515625,
+                  "measured_kb": 39.515625,
+                  "is_constant_o1": true
+                },
+                "256": {
+                  "theoretical_kb": 39.515625,
+                  "measured_kb": 39.515625,
+                  "is_constant_o1": true
+                },
+                "512": {
+                  "theoretical_kb": 39.515625,
+                  "measured_kb": 39.515625,
+                  "is_constant_o1": true
+                }
+              }
+            }
+          },
+          "per_seed": {
+            "LM1_Pure_GRU_LM": {
+              "test_bpb_128": [
+                2.904881198351792,
+                2.8885160384400095,
+                2.8744409904155224,
+                2.8274615973385164,
+                2.9546522198786653
+              ],
+              "test_ppl_128": [
+                7.489561210978747,
+                7.405083679395072,
+                7.3331903604102395,
+                7.098241194935758,
+                7.752449482948974
+              ],
+              "test_bpb_256": [
+                2.8797671683648116,
+                2.864745199138015,
+                2.8494993419831434,
+                2.8007960468961164,
+                2.932940819149508
+              ],
+              "test_bpb_512": [
+                2.867650218755129,
+                2.8540844238066714,
+                2.8359727834306088,
+                2.7877784782825255,
+                2.923794544784096
+              ],
+              "extrap_delta_512_128": [
+                -0.037230979596662994,
+                -0.0344316146333381,
+                -0.0384682069849136,
+                -0.03968311905599098,
+                -0.03085767509456927
+              ],
+              "lesion30_bpb": [
+                5.639421302480979,
+                5.417403340824515,
+                5.143824625530493,
+                5.241591041239644,
+                5.482034051293941
+              ],
+              "lesion30_full_bpb": [
+                4.959468371969358,
+                4.77884880389925,
+                4.581329764965493,
+                4.644643689384683,
+                4.848122595402987
+              ]
+            },
+            "LM2_MultiTap_Delay_GRU_LM": {
+              "test_bpb_128": [
+                3.2469333377944296,
+                3.245150706555291,
+                3.231497896394758,
+                3.2199795500343256,
+                3.2507547165333186
+              ],
+              "test_ppl_128": [
+                9.493455709669245,
+                9.481732594881347,
+                9.392426338719385,
+                9.317736613422703,
+                9.518635097917375
+              ],
+              "test_bpb_256": [
+                3.2308481807372704,
+                3.2254218328402984,
+                3.2142340600515413,
+                3.2031865520513105,
+                3.234575230461852
+              ],
+              "test_bpb_512": [
+                3.221696160716319,
+                3.215631167964692,
+                3.2051086305922025,
+                3.193959535853669,
+                3.224819119966486
+              ],
+              "extrap_delta_512_128": [
+                -0.025237177078110573,
+                -0.02951953859059886,
+                -0.026389265802555517,
+                -0.02602001418065658,
+                -0.02593559656683242
+              ],
+              "lesion30_bpb": [
+                6.060832491374854,
+                5.953867893287767,
+                6.311579480228013,
+                6.052794908198841,
+                6.136745657036497
+              ],
+              "lesion30_full_bpb": [
+                5.35747575631608,
+                5.279293221070212,
+                5.544265324469863,
+                5.344245830532844,
+                5.416207711374654
+              ]
+            },
+            "LM3_IsoMAC_Causal_GPT_RoPE": {
+              "test_bpb_128": [
+                3.250800635143466,
+                3.3880639193961604,
+                3.2537816111885043,
+                3.2760278928597226,
+                3.3316248562322537
+              ],
+              "test_ppl_128": [
+                9.518938065237352,
+                10.469088400076437,
+                9.538626954079787,
+                9.686851954005158,
+                10.067439212994511
+              ],
+              "test_bpb_256": [
+                3.253519110322568,
+                3.424835016409359,
+                3.253264247253693,
+                3.2672249282836887,
+                3.3347522937245655
+              ],
+              "test_bpb_512": [
+                4.207385831051162,
+                4.111508009228058,
+                4.308302498855044,
+                4.220246398855282,
+                4.189656286987415
+              ],
+              "extrap_delta_512_128": [
+                0.9565851959076954,
+                0.7234440898318977,
+                1.0545208876665395,
+                0.944218505995559,
+                0.8580314307551618
+              ],
+              "lesion30_bpb": [
+                8.045652330590668,
+                8.182637775734444,
+                7.756272505950487,
+                6.68443626717806,
+                6.685404830366829
+              ],
+              "lesion30_full_bpb": [
+                6.854574280784576,
+                6.992767283549383,
+                6.636639126312244,
+                5.839518173289868,
+                5.848837501492955
+              ]
+            },
+            "LM4_Windowed_GPT_RoPE": {
+              "test_bpb_128": [
+                3.072189654725684,
+                3.3130796048412274,
+                3.201643381058248,
+                3.1557130366935358,
+                3.160001068763006
+              ],
+              "test_ppl_128": [
+                8.410488831442395,
+                9.938854643987863,
+                9.200060708092549,
+                8.911776408348727,
+                8.938303726160663
+              ],
+              "test_bpb_256": [
+                3.052319498821855,
+                3.2950163018990355,
+                3.18094406321069,
+                3.1368295209397044,
+                3.140333121063674
+              ],
+              "test_bpb_512": [
+                3.0435068033975723,
+                3.286071429001879,
+                3.170811260702338,
+                3.127731326487713,
+                3.1303580912211912
+              ],
+              "extrap_delta_512_128": [
+                -0.02868285132811188,
+                -0.027008175839348336,
+                -0.030832120355909876,
+                -0.02798171020582263,
+                -0.029642977541814552
+              ],
+              "lesion30_bpb": [
+                8.63570581369808,
+                8.655699863776258,
+                8.214125884821826,
+                6.913426185618621,
+                7.001654158977705
+              ],
+              "lesion30_full_bpb": [
+                7.250078494771999,
+                7.3205567244698875,
+                6.964677507195258,
+                5.980721859387796,
+                6.04665383958724
+              ]
+            },
+            "LM5_Pure_TNN_VII_LM": {
+              "test_bpb_128": [
+                3.1687655107271024,
+                3.379870429527615,
+                3.293728135149332,
+                3.174431537497505,
+                3.214118454025672
+              ],
+              "test_ppl_128": [
+                8.992769626425371,
+                10.409799882770539,
+                9.806430759394745,
+                9.028157189155491,
+                9.279959145775942
+              ],
+              "test_bpb_256": [
+                3.144207107894847,
+                3.372311843581455,
+                3.2738971002398665,
+                3.145844601894793,
+                3.1890896485860685
+              ],
+              "test_bpb_512": [
+                3.1292843789629043,
+                3.3611733534975534,
+                3.262971554682291,
+                3.13492654008291,
+                3.173549568469376
+              ],
+              "extrap_delta_512_128": [
+                -0.039481131764198096,
+                -0.018697076030061766,
+                -0.030756580467040884,
+                -0.0395049974145949,
+                -0.04056888555629623
+              ],
+              "lesion30_bpb": [
+                3.3225585464133442,
+                3.567683929350338,
+                3.380709512256727,
+                3.2940316839388353,
+                3.3766401202244505
+              ],
+              "lesion30_full_bpb": [
+                3.2943826490943953,
+                3.523508222197037,
+                3.368910266624221,
+                3.2762978606686963,
+                3.341888611125994
+              ]
+            },
+            "LM6_ExoCortex_WindowGPT_TNN_VII_LM": {
+              "test_bpb_128": [
+                3.201852996846704,
+                3.194024431434305,
+                3.1397462583033717,
+                3.0986503144338347,
+                3.2088528452939165
+              ],
+              "test_ppl_128": [
+                9.201397524280313,
+                9.151602762865554,
+                8.813690635764155,
+                8.56617003505571,
+                9.246150498193025
+              ],
+              "test_bpb_256": [
+                3.175815631880183,
+                3.1744906166591216,
+                3.1218447608443083,
+                3.0757062171561027,
+                3.185403801643117
+              ],
+              "test_bpb_512": [
+                3.1642173967303577,
+                3.175858460126159,
+                3.112203602596113,
+                3.0652809863064103,
+                3.1685428095374575
+              ],
+              "extrap_delta_512_128": [
+                -0.03763560011634626,
+                -0.018165971308146123,
+                -0.027542655707258668,
+                -0.033369328127424325,
+                -0.04031003575645897
+              ],
+              "lesion30_bpb": [
+                5.925959291522642,
+                5.245627913650795,
+                5.7856697752909385,
+                5.73759640082434,
+                5.887988873306292
+              ],
+              "lesion30_full_bpb": [
+                5.249587129034294,
+                4.7370095151513985,
+                5.1260948699068,
+                5.090350246275395,
+                5.2210041923025505
+              ]
+            }
+          },
+          "desc": {
+            "LM1_Pure_GRU_LM": {
+              "test_bpb_128": {
+                "n": 5,
+                "mean": 2.889990408884901,
+                "sd": 0.04625120503372985,
+                "median": 2.8885160384400095,
+                "iqr": 0.03044020793626956,
+                "min": 2.8274615973385164,
+                "max": 2.9546522198786653
+              },
+              "test_ppl_128": {
+                "n": 5,
+                "mean": 7.415705185733758,
+                "sd": 0.23798967016470693,
+                "median": 7.405083679395072,
+                "iqr": 0.15637085056850708,
+                "min": 7.098241194935758,
+                "max": 7.752449482948974
+              },
+              "test_bpb_256": {
+                "n": 5,
+                "mean": 2.8655497151063187,
+                "sd": 0.04794527127707899,
+                "median": 2.864745199138015,
+                "iqr": 0.03026782638166825,
+                "min": 2.8007960468961164,
+                "max": 2.932940819149508
+              },
+              "test_bpb_512": {
+                "n": 5,
+                "mean": 2.8538560898118064,
+                "sd": 0.04941604245123125,
+                "median": 2.8540844238066714,
+                "iqr": 0.031677435324520165,
+                "min": 2.7877784782825255,
+                "max": 2.923794544784096
+              },
+              "extrap_delta_512_128": {
+                "n": 5,
+                "mean": -0.036134319073094986,
+                "sd": 0.003535033680630483,
+                "median": -0.037230979596662994,
+                "iqr": 0.0040365923515754965,
+                "min": -0.03968311905599098,
+                "max": -0.03085767509456927
+              },
+              "lesion30_bpb": {
+                "n": 5,
+                "mean": 5.384854872273914,
+                "sd": 0.19616789247744837,
+                "median": 5.417403340824515,
+                "iqr": 0.2404430100542969,
+                "min": 5.143824625530493,
+                "max": 5.639421302480979
+              },
+              "lesion30_full_bpb": {
+                "n": 5,
+                "mean": 4.762482645124354,
+                "sd": 0.15256786547065962,
+                "median": 4.77884880389925,
+                "iqr": 0.20347890601830443,
+                "min": 4.581329764965493,
+                "max": 4.959468371969358
+              }
+            },
+            "LM2_MultiTap_Delay_GRU_LM": {
+              "test_bpb_128": {
+                "n": 5,
+                "mean": 3.2388632414624245,
+                "sd": 0.012815107894405412,
+                "median": 3.245150706555291,
+                "iqr": 0.015435441399671568,
+                "min": 3.2199795500343256,
+                "max": 3.2507547165333186
+              },
+              "test_ppl_128": {
+                "n": 5,
+                "mean": 9.440797270922012,
+                "sd": 0.08365257278862569,
+                "median": 9.481732594881347,
+                "iqr": 0.10102937094985975,
+                "min": 9.317736613422703,
+                "max": 9.518635097917375
+              },
+              "test_bpb_256": {
+                "n": 5,
+                "mean": 3.221653171228455,
+                "sd": 0.012862638332903253,
+                "median": 3.2254218328402984,
+                "iqr": 0.016614120685729095,
+                "min": 3.2031865520513105,
+                "max": 3.234575230461852
+              },
+              "test_bpb_512": {
+                "n": 5,
+                "mean": 3.2122429230186738,
+                "sd": 0.012690400024274578,
+                "median": 3.215631167964692,
+                "iqr": 0.016587530124116512,
+                "min": 3.193959535853669,
+                "max": 3.224819119966486
+              },
+              "extrap_delta_512_128": {
+                "n": 5,
+                "mean": -0.02662031844375079,
+                "sd": 0.0016734061130862581,
+                "median": -0.02602001418065658,
+                "iqr": 0.0004536692357230976,
+                "min": -0.02951953859059886,
+                "max": -0.025237177078110573
+              },
+              "lesion30_bpb": {
+                "n": 5,
+                "mean": 6.103164086025194,
+                "sd": 0.1334007773578718,
+                "median": 6.060832491374854,
+                "iqr": 0.08395074883765563,
+                "min": 5.953867893287767,
+                "max": 6.311579480228013
+              },
+              "lesion30_full_bpb": {
+                "n": 5,
+                "mean": 5.388297568752731,
+                "sd": 0.09984663797592287,
+                "median": 5.35747575631608,
+                "iqr": 0.0719618808418101,
+                "min": 5.279293221070212,
+                "max": 5.544265324469863
+              }
+            },
+            "LM3_IsoMAC_Causal_GPT_RoPE": {
+              "test_bpb_128": {
+                "n": 5,
+                "mean": 3.3000597829640212,
+                "sd": 0.05892102012115895,
+                "median": 3.2760278928597226,
+                "iqr": 0.0778432450437494,
+                "min": 3.250800635143466,
+                "max": 3.3880639193961604
+              },
+              "test_ppl_128": {
+                "n": 5,
+                "mean": 9.856188917278649,
+                "sd": 0.4072871248449364,
+                "median": 9.686851954005158,
+                "iqr": 0.5288122589147246,
+                "min": 9.518938065237352,
+                "max": 10.469088400076437
+              },
+              "test_bpb_256": {
+                "n": 5,
+                "mean": 3.3067191191987746,
+                "sd": 0.07413615758013366,
+                "median": 3.2672249282836887,
+                "iqr": 0.0812331834019977,
+                "min": 3.253264247253693,
+                "max": 3.424835016409359
+              },
+              "test_bpb_512": {
+                "n": 5,
+                "mean": 4.207419804995392,
+                "sd": 0.07045646834036987,
+                "median": 4.207385831051162,
+                "iqr": 0.0305901118678662,
+                "min": 4.111508009228058,
+                "max": 4.308302498855044
+              },
+              "extrap_delta_512_128": {
+                "n": 5,
+                "mean": 0.9073600220313708,
+                "sd": 0.12419376593843326,
+                "median": 0.944218505995559,
+                "iqr": 0.09855376515253367,
+                "min": 0.7234440898318977,
+                "max": 1.0545208876665395
+              },
+              "lesion30_bpb": {
+                "n": 5,
+                "mean": 7.4708807419640975,
+                "sd": 0.7338045095231739,
+                "median": 7.756272505950487,
+                "iqr": 1.3602475002238394,
+                "min": 6.68443626717806,
+                "max": 8.182637775734444
+              },
+              "lesion30_full_bpb": {
+                "n": 5,
+                "mean": 6.434467273085805,
+                "sd": 0.5536219194003587,
+                "median": 6.636639126312244,
+                "iqr": 1.0057367792916212,
+                "min": 5.839518173289868,
+                "max": 6.992767283549383
+              }
+            },
+            "LM4_Windowed_GPT_RoPE": {
+              "test_bpb_128": {
+                "n": 5,
+                "mean": 3.1805253492163397,
+                "sd": 0.08773557088600521,
+                "median": 3.160001068763006,
+                "iqr": 0.045930344364712106,
+                "min": 3.072189654725684,
+                "max": 3.3130796048412274
+              },
+              "test_ppl_128": {
+                "n": 5,
+                "mean": 9.07989686360644,
+                "sd": 0.5587190786909377,
+                "median": 8.938303726160663,
+                "iqr": 0.28828429974382175,
+                "min": 8.410488831442395,
+                "max": 9.938854643987863
+              },
+              "test_bpb_256": {
+                "n": 5,
+                "mean": 3.161088501186992,
+                "sd": 0.08829054160702976,
+                "median": 3.140333121063674,
+                "iqr": 0.044114542270985435,
+                "min": 3.052319498821855,
+                "max": 3.2950163018990355
+              },
+              "test_bpb_512": {
+                "n": 5,
+                "mean": 3.1516957821621387,
+                "sd": 0.08825625091176567,
+                "median": 3.1303580912211912,
+                "iqr": 0.04307993421462486,
+                "min": 3.0435068033975723,
+                "max": 3.286071429001879
+              },
+              "extrap_delta_512_128": {
+                "n": 5,
+                "mean": -0.028829567054201456,
+                "sd": 0.0014773040517029033,
+                "median": -0.02868285132811188,
+                "iqr": 0.0016612673359919228,
+                "min": -0.030832120355909876,
+                "max": -0.027008175839348336
+              },
+              "lesion30_bpb": {
+                "n": 5,
+                "mean": 7.884122381378498,
+                "sd": 0.8645971673813376,
+                "median": 8.214125884821826,
+                "iqr": 1.6340516547203743,
+                "min": 6.913426185618621,
+                "max": 8.655699863776258
+              },
+              "lesion30_full_bpb": {
+                "n": 5,
+                "mean": 6.712537685082435,
+                "sd": 0.6521440528485699,
+                "median": 6.964677507195258,
+                "iqr": 1.203424655184759,
+                "min": 5.980721859387796,
+                "max": 7.3205567244698875
+              }
+            },
+            "LM5_Pure_TNN_VII_LM": {
+              "test_bpb_128": {
+                "n": 5,
+                "mean": 3.2461828133854453,
+                "sd": 0.08986482044576889,
+                "median": 3.214118454025672,
+                "iqr": 0.11929659765182699,
+                "min": 3.1687655107271024,
+                "max": 3.379870429527615
+              },
+              "test_ppl_128": {
+                "n": 5,
+                "mean": 9.503423320704417,
+                "sd": 0.6020617304145932,
+                "median": 9.279959145775942,
+                "iqr": 0.7782735702392536,
+                "min": 8.992769626425371,
+                "max": 10.409799882770539
+              },
+              "test_bpb_256": {
+                "n": 5,
+                "mean": 3.225070060439406,
+                "sd": 0.09769122648873026,
+                "median": 3.1890896485860685,
+                "iqr": 0.12805249834507348,
+                "min": 3.144207107894847,
+                "max": 3.372311843581455
+              },
+              "test_bpb_512": {
+                "n": 5,
+                "mean": 3.212381079139007,
+                "sd": 0.0988821148463156,
+                "median": 3.173549568469376,
+                "iqr": 0.128045014599381,
+                "min": 3.1292843789629043,
+                "max": 3.3611733534975534
+              },
+              "extrap_delta_512_128": {
+                "n": 5,
+                "mean": -0.03380173424643838,
+                "sd": 0.009327389307226182,
+                "median": -0.039481131764198096,
+                "iqr": 0.008748416947554016,
+                "min": -0.04056888555629623,
+                "max": -0.018697076030061766
+              },
+              "lesion30_bpb": {
+                "n": 5,
+                "mean": 3.388324758436739,
+                "sd": 0.10674808368013132,
+                "median": 3.3766401202244505,
+                "iqr": 0.05815096584338253,
+                "min": 3.2940316839388353,
+                "max": 3.567683929350338
+              },
+              "lesion30_full_bpb": {
+                "n": 5,
+                "mean": 3.360997521942069,
+                "sd": 0.09804216389222223,
+                "median": 3.341888611125994,
+                "iqr": 0.07452761752982573,
+                "min": 3.2762978606686963,
+                "max": 3.523508222197037
+              }
+            },
+            "LM6_ExoCortex_WindowGPT_TNN_VII_LM": {
+              "test_bpb_128": {
+                "n": 5,
+                "mean": 3.1686253692624264,
+                "sd": 0.04769158408462733,
+                "median": 3.194024431434305,
+                "iqr": 0.06210673854333226,
+                "min": 3.0986503144338347,
+                "max": 3.2088528452939165
+              },
+              "test_ppl_128": {
+                "n": 5,
+                "mean": 8.995802291231751,
+                "sd": 0.2945190749961689,
+                "median": 9.151602762865554,
+                "iqr": 0.3877068885161581,
+                "min": 8.56617003505571,
+                "max": 9.246150498193025
+              },
+              "test_bpb_256": {
+                "n": 5,
+                "mean": 3.1466522056365664,
+                "sd": 0.0468399171385196,
+                "median": 3.1744906166591216,
+                "iqr": 0.05397087103587461,
+                "min": 3.0757062171561027,
+                "max": 3.185403801643117
+              },
+              "test_bpb_512": {
+                "n": 5,
+                "mean": 3.1372206510592995,
+                "sd": 0.04744457360071124,
+                "median": 3.1642173967303577,
+                "iqr": 0.05633920694134442,
+                "min": 3.0652809863064103,
+                "max": 3.175858460126159
+              },
+              "extrap_delta_512_128": {
+                "n": 5,
+                "mean": -0.03140471820312687,
+                "sd": 0.008834141276436714,
+                "median": -0.033369328127424325,
+                "iqr": 0.01009294440908759,
+                "min": -0.04031003575645897,
+                "max": -0.018165971308146123
+              },
+              "lesion30_bpb": {
+                "n": 5,
+                "mean": 5.716568450919001,
+                "sd": 0.2739669882895477,
+                "median": 5.7856697752909385,
+                "iqr": 0.1503924724819523,
+                "min": 5.245627913650795,
+                "max": 5.925959291522642
+              },
+              "lesion30_full_bpb": {
+                "n": 5,
+                "mean": 5.084809190534088,
+                "sd": 0.2051832548841329,
+                "median": 5.1260948699068,
+                "iqr": 0.13065394602715585,
+                "min": 4.7370095151513985,
+                "max": 5.249587129034294
+              }
+            }
+          },
+          "tests": {
+            "test_bpb_128": {
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM3_IsoMAC_Causal_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 3.1686253692624264,
+                "sd_a": 0.04769158408462733,
+                "median_a": 3.194024431434305,
+                "iqr_a": 0.06210673854333226,
+                "mean_b": 3.3000597829640212,
+                "sd_b": 0.05892102012115895,
+                "median_b": 3.2760278928597226,
+                "iqr_b": 0.0778432450437494,
+                "mean_diff": -0.1314344137015951,
+                "sd_diff": 0.05747173732286033,
+                "ci95": [
+                  -0.2027950008496145,
+                  -0.060073826553575696
+                ],
+                "t_stat": -5.113753251769097,
+                "p_t": 0.006916088238958821,
+                "p_wilcoxon": 0.0625,
+                "cohen_dz": -2.2869399782232596,
+                "p_tost": 0.9938523353740394,
+                "equiv_margin": 0.02,
+                "wins_a": 0,
+                "wins_b": 5,
+                "ties": 0,
+                "sd_ratio": 0.8094154511676717,
+                "r_uv": -0.23019057338331564,
+                "t_pm": -0.40970413976754205,
+                "p_pm": 0.7095215722236368,
+                "label": "LM6 vs LM3 (IsoMAC GPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM3_IsoMAC_Causal_GPT_RoPE",
+                "p_holm": 0.020748264716876463,
+                "p_pm_holm": 0.9121013885150381
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM4_Windowed_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 3.1686253692624264,
+                "sd_a": 0.04769158408462733,
+                "median_a": 3.194024431434305,
+                "iqr_a": 0.06210673854333226,
+                "mean_b": 3.1805253492163397,
+                "sd_b": 0.08773557088600521,
+                "median_b": 3.160001068763006,
+                "iqr_b": 0.045930344364712106,
+                "mean_diff": -0.011899979953913852,
+                "sd_diff": 0.09969023665544345,
+                "ci95": [
+                  -0.13568175778139144,
+                  0.11188179787356374
+                ],
+                "t_stat": -0.26691845661681685,
+                "p_t": 0.8027279918309853,
+                "p_wilcoxon": 0.8125,
+                "cohen_dz": -0.11936956268890621,
+                "p_tost": 0.4323327341937562,
+                "equiv_margin": 0.02,
+                "wins_a": 2,
+                "wins_b": 3,
+                "ties": 0,
+                "sd_ratio": 0.5435832194742652,
+                "r_uv": -0.5438292146590353,
+                "t_pm": -1.1224313805270398,
+                "p_pm": 0.34340780290675854,
+                "label": "LM6 vs LM4 (WinGPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM4_Windowed_GPT_RoPE",
+                "p_holm": 0.8027279918309853,
+                "p_pm_holm": 0.9121013885150381
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM2_MultiTap_Delay_GRU_LM": {
+                "n": 5,
+                "mean_a": 3.1686253692624264,
+                "sd_a": 0.04769158408462733,
+                "median_a": 3.194024431434305,
+                "iqr_a": 0.06210673854333226,
+                "mean_b": 3.2388632414624245,
+                "sd_b": 0.012815107894405412,
+                "median_b": 3.245150706555291,
+                "iqr_b": 0.015435441399671568,
+                "mean_diff": -0.07023787219999819,
+                "sd_diff": 0.03490792535015917,
+                "ci95": [
+                  -0.11358178635927545,
+                  -0.026893958040720936
+                ],
+                "t_stat": -4.499169035647732,
+                "p_t": 0.01082943986759981,
+                "p_wilcoxon": 0.0625,
+                "cohen_dz": -2.0120895611941005,
+                "p_tost": 0.9838297423248982,
+                "equiv_margin": 0.02,
+                "wins_a": 0,
+                "wins_b": 5,
+                "ties": 0,
+                "sd_ratio": 3.721512489602031,
+                "r_uv": 0.999398677458016,
+                "t_pm": 49.92245741043317,
+                "p_pm": 1.7699292557936225e-05,
+                "label": "LM6 vs LM2 (DelayGRU)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM2_MultiTap_Delay_GRU_LM",
+                "p_holm": 0.02165887973519962,
+                "p_pm_holm": 7.07971702317449e-05
+              },
+              "LM5_Pure_TNN_VII_LM__vs__LM1_Pure_GRU_LM": {
+                "n": 5,
+                "mean_a": 3.2461828133854453,
+                "sd_a": 0.08986482044576889,
+                "median_a": 3.214118454025672,
+                "iqr_a": 0.11929659765182699,
+                "mean_b": 2.889990408884901,
+                "sd_b": 0.04625120503372985,
+                "median_b": 2.8885160384400095,
+                "iqr_b": 0.03044020793626956,
+                "mean_diff": 0.35619240450054424,
+                "sd_diff": 0.1002640247232995,
+                "ci95": [
+                  0.23169817468661089,
+                  0.48068663431447756
+                ],
+                "t_stat": 7.943730881842748,
+                "p_t": 0.0013599075948520665,
+                "p_wilcoxon": 0.0625,
+                "cohen_dz": 3.5525444493529466,
+                "p_tost": 0.9991535818435681,
+                "equiv_margin": 0.02,
+                "wins_a": 5,
+                "wins_b": 0,
+                "ties": 0,
+                "sd_ratio": 1.9429725210452944,
+                "r_uv": 0.5812373934518901,
+                "t_pm": 1.2371765758033693,
+                "p_pm": 0.30403379617167936,
+                "label": "LM5 vs LM1 (Pure TNN vs GRU)",
+                "a": "LM5_Pure_TNN_VII_LM",
+                "b": "LM1_Pure_GRU_LM",
+                "p_holm": 0.005439630379408266,
+                "p_pm_holm": 0.9121013885150381
+              }
+            },
+            "test_bpb_256": {
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM3_IsoMAC_Causal_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 3.1466522056365664,
+                "sd_a": 0.0468399171385196,
+                "median_a": 3.1744906166591216,
+                "iqr_a": 0.05397087103587461,
+                "mean_b": 3.3067191191987746,
+                "sd_b": 0.07413615758013366,
+                "median_b": 3.2672249282836887,
+                "iqr_b": 0.0812331834019977,
+                "mean_diff": -0.16006691356220823,
+                "sd_diff": 0.0649202109684962,
+                "ci95": [
+                  -0.24067600227758323,
+                  -0.07945782484683321
+                ],
+                "t_stat": -5.513236853887744,
+                "p_t": 0.00528209851037208,
+                "p_wilcoxon": 0.0625,
+                "cohen_dz": -2.465594476270014,
+                "p_tost": 0.9957520144309695,
+                "equiv_margin": 0.02,
+                "wins_a": 0,
+                "wins_b": 5,
+                "ties": 0,
+                "sd_ratio": 0.6318093446897407,
+                "r_uv": -0.48137127473645125,
+                "t_pm": -0.9512190841808151,
+                "p_pm": 0.41166878674076357,
+                "label": "LM6 vs LM3 (IsoMAC GPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM3_IsoMAC_Causal_GPT_RoPE",
+                "p_holm": 0.01584629553111624,
+                "p_pm_holm": 0.8177886959814011
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM4_Windowed_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 3.1466522056365664,
+                "sd_a": 0.0468399171385196,
+                "median_a": 3.1744906166591216,
+                "iqr_a": 0.05397087103587461,
+                "mean_b": 3.161088501186992,
+                "sd_b": 0.08829054160702976,
+                "median_b": 3.140333121063674,
+                "iqr_b": 0.044114542270985435,
+                "mean_diff": -0.014436295550425183,
+                "sd_diff": 0.09746262692735679,
+                "ci95": [
+                  -0.13545213057648908,
+                  0.10657953947563872
+                ],
+                "t_stat": -0.33120940007176874,
+                "p_t": 0.7571112563359145,
+                "p_wilcoxon": 0.8125,
+                "cohen_dz": -0.1481213466694797,
+                "p_tost": 0.4522941353895828,
+                "equiv_margin": 0.02,
+                "wins_a": 2,
+                "wins_b": 3,
+                "ties": 0,
+                "sd_ratio": 0.530520215257012,
+                "r_uv": -0.5614063937288458,
+                "t_pm": -1.1750297350223846,
+                "p_pm": 0.3247560635867061,
+                "label": "LM6 vs LM4 (WinGPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM4_Windowed_GPT_RoPE",
+                "p_holm": 0.7571112563359145,
+                "p_pm_holm": 0.8177886959814011
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM2_MultiTap_Delay_GRU_LM": {
+                "n": 5,
+                "mean_a": 3.1466522056365664,
+                "sd_a": 0.0468399171385196,
+                "median_a": 3.1744906166591216,
+                "iqr_a": 0.05397087103587461,
+                "mean_b": 3.221653171228455,
+                "sd_b": 0.012862638332903253,
+                "median_b": 3.2254218328402984,
+                "iqr_b": 0.016614120685729095,
+                "mean_diff": -0.07500096559188796,
+                "sd_diff": 0.03428444917851803,
+                "ci95": [
+                  -0.11757073183510049,
+                  -0.03243119934867543
+                ],
+                "t_stat": -4.891642171887841,
+                "p_t": 0.008092477283926038,
+                "p_wilcoxon": 0.0625,
+                "cohen_dz": -2.1876088835891845,
+                "p_tost": 0.9884905950208482,
+                "equiv_margin": 0.02,
+                "wins_a": 0,
+                "wins_b": 5,
+                "ties": 0,
+                "sd_ratio": 3.6415481743508886,
+                "r_uv": 0.9939684147924005,
+                "t_pm": 15.698506618283027,
+                "p_pm": 0.0005618077760666575,
+                "label": "LM6 vs LM2 (DelayGRU)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM2_MultiTap_Delay_GRU_LM",
+                "p_holm": 0.016184954567852076,
+                "p_pm_holm": 0.00224723110426663
+              },
+              "LM5_Pure_TNN_VII_LM__vs__LM1_Pure_GRU_LM": {
+                "n": 5,
+                "mean_a": 3.225070060439406,
+                "sd_a": 0.09769122648873026,
+                "median_a": 3.1890896485860685,
+                "iqr_a": 0.12805249834507348,
+                "mean_b": 2.8655497151063187,
+                "sd_b": 0.04794527127707899,
+                "median_b": 2.864745199138015,
+                "iqr_b": 0.03026782638166825,
+                "mean_diff": 0.35952034533308713,
+                "sd_diff": 0.10731049805335693,
+                "ci95": [
+                  0.22627676327091847,
+                  0.49276392739525576
+                ],
+                "t_stat": 7.491456530741857,
+                "p_t": 0.0016981679292243995,
+                "p_wilcoxon": 0.0625,
+                "cohen_dz": 3.350281210644707,
+                "p_tost": 0.9989467138888463,
+                "equiv_margin": 0.02,
+                "wins_a": 5,
+                "wins_b": 0,
+                "ties": 0,
+                "sd_ratio": 2.0375570705224715,
+                "r_uv": 0.612007076345689,
+                "t_pm": 1.3403607340983854,
+                "p_pm": 0.2725962319938004,
+                "label": "LM5 vs LM1 (Pure TNN vs GRU)",
+                "a": "LM5_Pure_TNN_VII_LM",
+                "b": "LM1_Pure_GRU_LM",
+                "p_holm": 0.006792671716897598,
+                "p_pm_holm": 0.8177886959814011
+              }
+            },
+            "test_bpb_512": {
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM3_IsoMAC_Causal_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 3.1372206510592995,
+                "sd_a": 0.04744457360071124,
+                "median_a": 3.1642173967303577,
+                "iqr_a": 0.05633920694134442,
+                "mean_b": 4.207419804995392,
+                "sd_b": 0.07045646834036987,
+                "median_b": 4.207385831051162,
+                "iqr_b": 0.0305901118678662,
+                "mean_diff": -1.0701991539360924,
+                "sd_diff": 0.10521373878470545,
+                "ci95": [
+                  -1.2008392655014766,
+                  -0.9395590423707083
+                ],
+                "t_stat": -22.74453968944721,
+                "p_t": 2.2134335490759856e-05,
+                "p_wilcoxon": 0.0625,
+                "cohen_dz": -10.171667372509184,
+                "p_tost": 0.9999880712575475,
+                "equiv_margin": 0.02,
+                "wins_a": 0,
+                "wins_b": 5,
+                "ties": 0,
+                "sd_ratio": 0.673388472602829,
+                "r_uv": -0.44484666742829926,
+                "t_pm": -0.8603073095266012,
+                "p_pm": 0.45288214029730367,
+                "label": "LM6 vs LM3 (IsoMAC GPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM3_IsoMAC_Causal_GPT_RoPE",
+                "p_holm": 8.853734196303942e-05,
+                "p_pm_holm": 0.8530538189886347
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM4_Windowed_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 3.1372206510592995,
+                "sd_a": 0.04744457360071124,
+                "median_a": 3.1642173967303577,
+                "iqr_a": 0.05633920694134442,
+                "mean_b": 3.1516957821621387,
+                "sd_b": 0.08825625091176567,
+                "median_b": 3.1303580912211912,
+                "iqr_b": 0.04307993421462486,
+                "mean_diff": -0.014475131102839267,
+                "sd_diff": 0.0928214334613521,
+                "ci95": [
+                  -0.1297281632934666,
+                  0.10077790108778807
+                ],
+                "t_stat": -0.3487058529714136,
+                "p_t": 0.744890993377288,
+                "p_wilcoxon": 0.8125,
+                "cohen_dz": -0.1559459982792256,
+                "p_tost": 0.45027306113315013,
+                "equiv_margin": 0.02,
+                "wins_a": 2,
+                "wins_b": 3,
+                "ties": 0,
+                "sd_ratio": 0.5375774872665283,
+                "r_uv": -0.5572387667447313,
+                "t_pm": -1.1623570448893072,
+                "p_pm": 0.32915478722563796,
+                "label": "LM6 vs LM4 (WinGPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM4_Windowed_GPT_RoPE",
+                "p_holm": 0.744890993377288,
+                "p_pm_holm": 0.8530538189886347
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM2_MultiTap_Delay_GRU_LM": {
+                "n": 5,
+                "mean_a": 3.1372206510592995,
+                "sd_a": 0.04744457360071124,
+                "median_a": 3.1642173967303577,
+                "iqr_a": 0.05633920694134442,
+                "mean_b": 3.2122429230186738,
+                "sd_b": 0.012690400024274578,
+                "median_b": 3.215631167964692,
+                "iqr_b": 0.016587530124116512,
+                "mean_diff": -0.07502227195937428,
+                "sd_diff": 0.03570891556907203,
+                "ci95": [
+                  -0.11936074683638898,
+                  -0.03068379708235957
+                ],
+                "t_stat": -4.697843584836611,
+                "p_t": 0.009323304747360471,
+                "p_wilcoxon": 0.0625,
+                "cohen_dz": -2.1009395206711923,
+                "p_tost": 0.9869185786109697,
+                "equiv_margin": 0.02,
+                "wins_a": 0,
+                "wins_b": 5,
+                "ties": 0,
+                "sd_ratio": 3.7386192326449788,
+                "r_uv": 0.9824445336101868,
+                "t_pm": 9.12140962490913,
+                "p_pm": 0.0027848734623657895,
+                "label": "LM6 vs LM2 (DelayGRU)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM2_MultiTap_Delay_GRU_LM",
+                "p_holm": 0.018646609494720943,
+                "p_pm_holm": 0.011139493849463158
+              },
+              "LM5_Pure_TNN_VII_LM__vs__LM1_Pure_GRU_LM": {
+                "n": 5,
+                "mean_a": 3.212381079139007,
+                "sd_a": 0.0988821148463156,
+                "median_a": 3.173549568469376,
+                "iqr_a": 0.128045014599381,
+                "mean_b": 2.8538560898118064,
+                "sd_b": 0.04941604245123125,
+                "median_b": 2.8540844238066714,
+                "iqr_b": 0.031677435324520165,
+                "mean_diff": 0.35852498932720084,
+                "sd_diff": 0.10966776629959421,
+                "ci95": [
+                  0.2223544721495704,
+                  0.4946955065048313
+                ],
+                "t_stat": 7.310135647132024,
+                "p_t": 0.0018626113425965064,
+                "p_wilcoxon": 0.0625,
+                "cohen_dz": 3.269192046346324,
+                "p_tost": 0.9988447358744025,
+                "equiv_margin": 0.02,
+                "wins_a": 5,
+                "wins_b": 0,
+                "ties": 0,
+                "sd_ratio": 2.001012423119526,
+                "r_uv": 0.6003983762053646,
+                "t_pm": 1.300386532841619,
+                "p_pm": 0.2843512729962116,
+                "label": "LM5 vs LM1 (Pure TNN vs GRU)",
+                "a": "LM5_Pure_TNN_VII_LM",
+                "b": "LM1_Pure_GRU_LM",
+                "p_holm": 0.005587834027789519,
+                "p_pm_holm": 0.8530538189886347
+              }
+            },
+            "lesion30_bpb": {
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM3_IsoMAC_Causal_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 5.716568450919001,
+                "sd_a": 0.2739669882895477,
+                "median_a": 5.7856697752909385,
+                "iqr_a": 0.1503924724819523,
+                "mean_b": 7.4708807419640975,
+                "sd_b": 0.7338045095231739,
+                "median_b": 7.756272505950487,
+                "iqr_b": 1.3602475002238394,
+                "mean_diff": -1.7543122910450961,
+                "sd_diff": 0.886949900003512,
+                "ci95": [
+                  -2.8556060500898877,
+                  -0.6530185320003046
+                ],
+                "t_stat": -4.422754359095928,
+                "p_t": 0.011486328669821024,
+                "p_wilcoxon": 0.0625,
+                "cohen_dz": -1.9779158789444022,
+                "p_tost": 0.9940268677503635,
+                "equiv_margin": 0.02,
+                "wins_a": 0,
+                "wins_b": 5,
+                "ties": 0,
+                "sd_ratio": 0.373351464503225,
+                "r_uv": -0.7873297192130068,
+                "t_pm": -2.2118798473833063,
+                "p_pm": 0.11390172999725351,
+                "label": "LM6 vs LM3 (IsoMAC GPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM3_IsoMAC_Causal_GPT_RoPE",
+                "p_holm": 0.02507737124074056,
+                "p_pm_holm": 0.3417051899917605
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM4_Windowed_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 5.716568450919001,
+                "sd_a": 0.2739669882895477,
+                "median_a": 5.7856697752909385,
+                "iqr_a": 0.1503924724819523,
+                "mean_b": 7.884122381378498,
+                "sd_b": 0.8645971673813376,
+                "median_b": 8.214125884821826,
+                "iqr_b": 1.6340516547203743,
+                "mean_diff": -2.1675539304594964,
+                "sd_diff": 1.0000114798664999,
+                "ci95": [
+                  -3.4092321828002,
+                  -0.9258756781187929
+                ],
+                "t_stat": -4.846742293449799,
+                "p_t": 0.00835912374691352,
+                "p_wilcoxon": 0.0625,
+                "cohen_dz": -2.1675290475153965,
+                "p_tost": 0.9956822960839974,
+                "equiv_margin": 0.02,
+                "wins_a": 0,
+                "wins_b": 5,
+                "ties": 0,
+                "sd_ratio": 0.3168724102107916,
+                "r_uv": -0.8372169490342836,
+                "t_pm": -2.6516355051091063,
+                "p_pm": 0.07688620409138923,
+                "label": "LM6 vs LM4 (WinGPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM4_Windowed_GPT_RoPE",
+                "p_holm": 0.02507737124074056,
+                "p_pm_holm": 0.3075448163655569
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM2_MultiTap_Delay_GRU_LM": {
+                "n": 5,
+                "mean_a": 5.716568450919001,
+                "sd_a": 0.2739669882895477,
+                "median_a": 5.7856697752909385,
+                "iqr_a": 0.1503924724819523,
+                "mean_b": 6.103164086025194,
+                "sd_b": 0.1334007773578718,
+                "median_b": 6.060832491374854,
+                "iqr_b": 0.08395074883765563,
+                "mean_diff": -0.3865956351061929,
+                "sd_diff": 0.22930589701785933,
+                "ci95": [
+                  -0.6713165120090892,
+                  -0.10187475820329656
+                ],
+                "t_stat": -3.769873043582582,
+                "p_t": 0.019606621265481017,
+                "p_wilcoxon": 0.0625,
+                "cohen_dz": -1.685938478398936,
+                "p_tost": 0.9883626569227627,
+                "equiv_margin": 0.02,
+                "wins_a": 0,
+                "wins_b": 5,
+                "ties": 0,
+                "sd_ratio": 2.0537135818525365,
+                "r_uv": 0.6844168141411752,
+                "t_pm": 1.6259215441029657,
+                "p_pm": 0.20243916635496573,
+                "label": "LM6 vs LM2 (DelayGRU)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM2_MultiTap_Delay_GRU_LM",
+                "p_holm": 0.02507737124074056,
+                "p_pm_holm": 0.40487833270993145
+              },
+              "LM5_Pure_TNN_VII_LM__vs__LM1_Pure_GRU_LM": {
+                "n": 5,
+                "mean_a": 3.388324758436739,
+                "sd_a": 0.10674808368013132,
+                "median_a": 3.3766401202244505,
+                "iqr_a": 0.05815096584338253,
+                "mean_b": 5.384854872273914,
+                "sd_b": 0.19616789247744837,
+                "median_b": 5.417403340824515,
+                "iqr_b": 0.2404430100542969,
+                "mean_diff": -1.9965301138371756,
+                "sd_diff": 0.21960100875953203,
+                "ci95": [
+                  -2.2692007803831165,
+                  -1.7238594472912347
+                ],
+                "t_stat": -20.329492468561064,
+                "p_t": 3.456781073072074e-05,
+                "p_wilcoxon": 0.0625,
+                "cohen_dz": -9.091625421554507,
+                "p_tost": 0.9999820116872743,
+                "equiv_margin": 0.02,
+                "wins_a": 0,
+                "wins_b": 5,
+                "ties": 0,
+                "sd_ratio": 0.5441669497081597,
+                "r_uv": -0.5433680445862786,
+                "t_pm": -1.1210805532915054,
+                "p_pm": 0.34390064964799016,
+                "label": "LM5 vs LM1 (Pure TNN vs GRU)",
+                "a": "LM5_Pure_TNN_VII_LM",
+                "b": "LM1_Pure_GRU_LM",
+                "p_holm": 0.00013827124292288296,
+                "p_pm_holm": 0.40487833270993145
+              }
+            }
+          },
+          "samples_seed42": {
+            "LM1_Pure_GRU_LM": {
+              "prompts": {
+                "python": "def mass(self) -> torch.Tensor:\n",
+                "english": "Section 1. In the physical theor"
+              },
+              "samples": {
+                "python": "def mass(self) -> torch.Tensor:\n          self.n_coute_pdatec shote on profied at mlassisteps-time > 0.0).scatter(0, N, 1)\n     ",
+                "english": "Section 1. In the physical theorestange Mese 0.100 active math.scalual profied)\n\n                                          - pre"
+              }
+            },
+            "LM2_MultiTap_Delay_GRU_LM": {
+              "prompts": {
+                "python": "def mass(self) -> torch.Tensor:\n",
+                "english": "Section 1. In the physical theor"
+              },
+              "samples": {
+                "python": "def mass(self) -> torch.Tensor:\n          self.n_coutern_gout = 0.0)\n           th = self.sumprine = 0.Parsh + ()\n              ",
+                "english": "Section 1. In the physical theorch)\n      self.teral_hidd_out = 0.0)\n           th = self.sumprine = 0.Parsh + ()\n              "
+              }
+            },
+            "LM3_IsoMAC_Causal_GPT_RoPE": {
+              "prompts": {
+                "python": "def mass(self) -> torch.Tensor:\n",
+                "english": "Section 1. In the physical theor"
+              },
+              "samples": {
+                "python": "def mass(self) -> torch.Tensor:\n\n\n        self.n_col_elements = self.ent)\n        sequensise_Eid_en = 1.0.0.5,\n                 ",
+                "english": "Section 1. In the physical theork\n\n\n      set_t = slots.datic = offurezed_del)\n                           self.stapper(self.deng"
+              }
+            },
+            "LM4_Windowed_GPT_RoPE": {
+              "prompts": {
+                "python": "def mass(self) -> torch.Tensor:\n",
+                "english": "Section 1. In the physical theor"
+              },
+              "samples": {
+                "python": "def mass(self) -> torch.Tensor:\n          self.n_calicing_fic = self.elem_felect_bseed\n                   self.shappend()\n      ",
+                "english": "Section 1. In the physical theorkstates)\n\nsdatter floal deff.randien_energy_entates = delta:\n                                   "
+              }
+            },
+            "LM5_Pure_TNN_VII_LM": {
+              "prompts": {
+                "python": "def mass(self) -> torch.Tensor:\n",
+                "english": "Section 1. In the physical theor"
+              },
+              "samples": {
+                "python": "def mass(self) -> torch.Tensor:\n          self.n_col_alid_finard_meumeze(1)\n          delte=torch.stach().scaten)\n        if sig",
+                "english": "Section 1. In the physical theorkitions > self.n_col_allig in arrive ention_eltatb.lend(self.tione)))\n        lose: int = n_self"
+              }
+            },
+            "LM6_ExoCortex_WindowGPT_TNN_VII_LM": {
+              "prompts": {
+                "python": "def mass(self) -> torch.Tensor:\n",
+                "english": "Section 1. In the physical theor"
+              },
+              "samples": {
+                "python": "def mass(self) -> torch.Tensor:\n          self.n_cole = d_out = 0.5))\n        totuse_steps = -1)\n\n        self.shot(d_in)\n      ",
+                "english": "Section 1. In the physical theormits os Mos adj.urrach(dim=Truns)\n        for_trtate = 0.15, -1)\n\n        self.shot(d_in)\n      "
+              }
+            }
+          }
+        },
+        "LMB": {
+          "hparams": {
+            "LM1_Pure_GRU_LM": {
+              "best_lr": 0.01,
+              "best_sigma0": 0.0,
+              "params": 64139,
+              "macs_per_token_128": 63075.0,
+              "state_memory_kb": {
+                "64": {
+                  "theoretical_kb": 0.44140625,
+                  "measured_kb": 0.44140625,
+                  "is_constant_o1": true
+                },
+                "128": {
+                  "theoretical_kb": 0.44140625,
+                  "measured_kb": 0.44140625,
+                  "is_constant_o1": true
+                },
+                "256": {
+                  "theoretical_kb": 0.44140625,
+                  "measured_kb": 0.44140625,
+                  "is_constant_o1": true
+                },
+                "512": {
+                  "theoretical_kb": 0.44140625,
+                  "measured_kb": 0.44140625,
+                  "is_constant_o1": true
+                }
+              }
+            },
+            "LM2_MultiTap_Delay_GRU_LM": {
+              "best_lr": 0.003,
+              "best_sigma0": 0.0,
+              "params": 64080,
+              "macs_per_token_128": 63182.0,
+              "state_memory_kb": {
+                "64": {
+                  "theoretical_kb": 9.15234375,
+                  "measured_kb": 9.15234375,
+                  "is_constant_o1": true
+                },
+                "128": {
+                  "theoretical_kb": 9.15234375,
+                  "measured_kb": 9.15234375,
+                  "is_constant_o1": true
+                },
+                "256": {
+                  "theoretical_kb": 9.15234375,
+                  "measured_kb": 9.15234375,
+                  "is_constant_o1": true
+                },
+                "512": {
+                  "theoretical_kb": 9.15234375,
+                  "measured_kb": 9.15234375,
+                  "is_constant_o1": true
+                }
+              }
+            },
+            "LM3_IsoMAC_Causal_GPT_RoPE": {
+              "best_lr": 0.01,
+              "best_sigma0": 0.0,
+              "params": 64064,
+              "macs_per_token_128": 157952.0,
+              "state_memory_kb": {
+                "64": {
+                  "theoretical_kb": 64.0,
+                  "measured_kb": 64.0,
+                  "is_constant_o1": false
+                },
+                "128": {
+                  "theoretical_kb": 128.0,
+                  "measured_kb": 128.0,
+                  "is_constant_o1": false
+                },
+                "256": {
+                  "theoretical_kb": 256.0,
+                  "measured_kb": 256.0,
+                  "is_constant_o1": false
+                },
+                "512": {
+                  "theoretical_kb": 512.0,
+                  "measured_kb": 512.0,
+                  "is_constant_o1": false
+                }
+              }
+            },
+            "LM4_Windowed_GPT_RoPE": {
+              "best_lr": 0.003,
+              "best_sigma0": 0.0,
+              "params": 64064,
+              "macs_per_token_128": 129280.0,
+              "state_memory_kb": {
+                "64": {
+                  "theoretical_kb": 16.0,
+                  "measured_kb": 16.0,
+                  "is_constant_o1": true
+                },
+                "128": {
+                  "theoretical_kb": 16.0,
+                  "measured_kb": 16.0,
+                  "is_constant_o1": true
+                },
+                "256": {
+                  "theoretical_kb": 16.0,
+                  "measured_kb": 16.0,
+                  "is_constant_o1": true
+                },
+                "512": {
+                  "theoretical_kb": 16.0,
+                  "measured_kb": 16.0,
+                  "is_constant_o1": true
+                }
+              }
+            },
+            "LM5_Pure_TNN_VII_LM": {
+              "best_lr": 0.01,
+              "best_sigma0": 0.0,
+              "params": 64032,
+              "macs_per_token_128": 839600.0,
+              "state_memory_kb": {
+                "64": {
+                  "theoretical_kb": 158.359375,
+                  "measured_kb": 158.359375,
+                  "is_constant_o1": true
+                },
+                "128": {
+                  "theoretical_kb": 158.359375,
+                  "measured_kb": 158.359375,
+                  "is_constant_o1": true
+                },
+                "256": {
+                  "theoretical_kb": 158.359375,
+                  "measured_kb": 158.359375,
+                  "is_constant_o1": true
+                },
+                "512": {
+                  "theoretical_kb": 158.359375,
+                  "measured_kb": 158.359375,
+                  "is_constant_o1": true
+                }
+              }
+            },
+            "LM6_ExoCortex_WindowGPT_TNN_VII_LM": {
+              "best_lr": 0.003,
+              "best_sigma0": 0.0,
+              "params": 63963,
+              "macs_per_token_128": 126560.0,
+              "state_memory_kb": {
+                "64": {
+                  "theoretical_kb": 39.515625,
+                  "measured_kb": 39.515625,
+                  "is_constant_o1": true
+                },
+                "128": {
+                  "theoretical_kb": 39.515625,
+                  "measured_kb": 39.515625,
+                  "is_constant_o1": true
+                },
+                "256": {
+                  "theoretical_kb": 39.515625,
+                  "measured_kb": 39.515625,
+                  "is_constant_o1": true
+                },
+                "512": {
+                  "theoretical_kb": 39.515625,
+                  "measured_kb": 39.515625,
+                  "is_constant_o1": true
+                }
+              }
+            }
+          },
+          "per_seed": {
+            "LM1_Pure_GRU_LM": {
+              "latest_acc": [
+                3.25520820915699,
+                3.076171875,
+                3.19010429084301,
+                3.271484375,
+                2.994791604578495
+              ],
+              "overwrite_acc": [
+                3.19010429084301,
+                2.994791604578495,
+                3.22265625,
+                3.19010429084301,
+                2.701822854578495
+              ],
+              "retained_acc": [
+                3.3203125,
+                3.15755195915699,
+                3.15755195915699,
+                3.35286445915699,
+                3.28776054084301
+              ],
+              "stale_echo_rate": [
+                2.506510354578495,
+                2.994791604578495,
+                2.83203125,
+                2.897135354578495,
+                2.962239645421505
+              ],
+              "lesion30_latest_acc": [
+                3.2606335977713266,
+                3.16297747194767,
+                3.0598958333333335,
+                3.06532122194767,
+                3.168402798473835
+              ],
+              "lesion30_overwrite_acc": [
+                3.3311630909641585,
+                3.0815971394379935,
+                3.0490451181928315,
+                2.973090298473835,
+                3.2009548818071685
+              ],
+              "drop_l30": [
+                -0.0054253886143365015,
+                -0.08680559694766998,
+                0.13020845750967647,
+                0.20616315305233002,
+                -0.17361119389533997
+              ]
+            },
+            "LM2_MultiTap_Delay_GRU_LM": {
+              "latest_acc": [
+                3.22265625,
+                2.880859375,
+                3.02734375,
+                3.33658866584301,
+                2.978515625
+              ],
+              "overwrite_acc": [
+                3.45052070915699,
+                2.766927145421505,
+                2.897135354578495,
+                3.515625,
+                3.059895895421505
+              ],
+              "retained_acc": [
+                2.994791604578495,
+                2.994791604578495,
+                3.15755195915699,
+                3.15755195915699,
+                2.897135354578495
+              ],
+              "stale_echo_rate": [
+                2.897135354578495,
+                3.28776054084301,
+                3.25520820915699,
+                2.994791604578495,
+                3.48307304084301
+              ],
+              "lesion30_latest_acc": [
+                3.3745658894379935,
+                3.2552083333333335,
+                3.2009548818071685,
+                2.1864149098594985,
+                3.3799913401405015
+              ],
+              "lesion30_overwrite_acc": [
+                3.3094617848594985,
+                3.21180559694767,
+                3.2335069651405015,
+                2.1484375,
+                3.4830729166666665
+              ],
+              "drop_l30": [
+                -0.15190963943799352,
+                -0.3743489583333335,
+                -0.17361113180716847,
+                1.1501737559835115,
+                -0.4014757151405015
+              ]
+            },
+            "LM3_IsoMAC_Causal_GPT_RoPE": {
+              "latest_acc": [
+                2.766927145421505,
+                3.25520820915699,
+                3.54817695915699,
+                3.043619729578495,
+                3.19010429084301
+              ],
+              "overwrite_acc": [
+                2.9296875,
+                3.22265625,
+                3.45052070915699,
+                2.994791604578495,
+                3.28776054084301
+              ],
+              "retained_acc": [
+                2.604166604578495,
+                3.28776054084301,
+                3.64583320915699,
+                3.092447854578495,
+                3.092447854578495
+              ],
+              "stale_echo_rate": [
+                3.092447854578495,
+                3.059895895421505,
+                2.9296875,
+                3.90625,
+                3.19010429084301
+              ],
+              "lesion30_latest_acc": [
+                3.2063802083333335,
+                3.0870225901405015,
+                2.1918402363856635,
+                3.2931858052810035,
+                3.0544704447189965
+              ],
+              "lesion30_overwrite_acc": [
+                2.9405382151405015,
+                3.23350690305233,
+                2.061631918574373,
+                3.1358507151405015,
+                3.2009548197189965
+              ],
+              "drop_l30": [
+                -0.4394530629118285,
+                0.16818561901648854,
+                1.3563367227713266,
+                -0.24956607570250844,
+                0.1356338461240134
+              ]
+            },
+            "LM4_Windowed_GPT_RoPE": {
+              "latest_acc": [
+                2.83203125,
+                2.571614645421505,
+                3.35286445915699,
+                3.22265625,
+                2.83203125
+              ],
+              "overwrite_acc": [
+                2.799479104578495,
+                2.5390625,
+                3.38541679084301,
+                3.45052070915699,
+                2.799479104578495
+              ],
+              "retained_acc": [
+                2.864583395421505,
+                2.604166604578495,
+                3.3203125,
+                2.994791604578495,
+                2.864583395421505
+              ],
+              "stale_echo_rate": [
+                3.35286445915699,
+                3.61328125,
+                3.059895895421505,
+                3.02734375,
+                3.61328125
+              ],
+              "lesion30_latest_acc": [
+                3.0544704447189965,
+                3.1250000620881715,
+                1.9802516947189968,
+                3.2606335977713266,
+                2.1430121113856635
+              ],
+              "lesion30_overwrite_acc": [
+                3.1141492848594985,
+                3.0381944651405015,
+                1.8771701181928317,
+                3.11414934694767,
+                2.24609375
+              ],
+              "drop_l30": [
+                -0.22243919471899654,
+                -0.5533854166666665,
+                1.3726127644379933,
+                -0.03797734777132655,
+                0.6890191386143365
+              ]
+            },
+            "LM5_Pure_TNN_VII_LM": {
+              "latest_acc": [
+                3.15755195915699,
+                3.20638008415699,
+                2.880859375,
+                3.173828125,
+                3.02734375
+              ],
+              "overwrite_acc": [
+                3.19010429084301,
+                2.897135354578495,
+                2.83203125,
+                3.38541679084301,
+                3.22265625
+              ],
+              "retained_acc": [
+                3.125,
+                3.515625,
+                2.9296875,
+                2.962239645421505,
+                2.83203125
+              ],
+              "stale_echo_rate": [
+                3.61328125,
+                2.9296875,
+                3.125,
+                3.41796875,
+                2.897135354578495
+              ],
+              "lesion30_latest_acc": [
+                3.1846789022286734,
+                3.2606337840358415,
+                3.09787318110466,
+                3.1032986318071685,
+                3.0870225901405015
+              ],
+              "lesion30_overwrite_acc": [
+                3.1901041666666665,
+                3.2226561879118285,
+                3.125,
+                3.2986111318071685,
+                3.287760354578495
+              ],
+              "drop_l30": [
+                -0.027126943071683396,
+                -0.054253699878851425,
+                -0.21701380610466003,
+                0.07052949319283153,
+                -0.05967884014050151
+              ]
+            },
+            "LM6_ExoCortex_WindowGPT_TNN_VII_LM": {
+              "latest_acc": [
+                3.33658866584301,
+                3.076171875,
+                3.466796875,
+                3.20638008415699,
+                3.271484375
+              ],
+              "overwrite_acc": [
+                3.74348945915699,
+                3.22265625,
+                3.092447854578495,
+                3.28776054084301,
+                3.515625
+              ],
+              "retained_acc": [
+                2.9296875,
+                2.9296875,
+                3.84114570915699,
+                3.125,
+                3.02734375
+              ],
+              "stale_echo_rate": [
+                3.19010429084301,
+                3.35286445915699,
+                3.28776054084301,
+                3.19010429084301,
+                3.059895895421505
+              ],
+              "lesion30_latest_acc": [
+                2.5770399098594985,
+                2.9025607431928315,
+                1.3780382151405017,
+                2.3654514302810035,
+                2.9622395212451615
+              ],
+              "lesion30_overwrite_acc": [
+                2.7343749379118285,
+                2.8971354166666665,
+                1.4105902363856633,
+                2.408854135622581,
+                2.9188367848594985
+              ],
+              "drop_l30": [
+                0.7595487559835115,
+                0.17361113180716847,
+                2.088758659859498,
+                0.8409286538759866,
+                0.30924485375483846
+              ]
+            }
+          },
+          "desc": {
+            "LM1_Pure_GRU_LM": {
+              "latest_acc": {
+                "n": 5,
+                "mean": 3.157552070915699,
+                "sd": 0.11904898567599963,
+                "median": 3.19010429084301,
+                "iqr": 0.17903633415699005,
+                "min": 2.994791604578495,
+                "max": 3.271484375
+              },
+              "overwrite_acc": {
+                "n": 5,
+                "mean": 3.059895858168602,
+                "sd": 0.21957587342632134,
+                "median": 3.19010429084301,
+                "iqr": 0.19531268626451492,
+                "min": 2.701822854578495,
+                "max": 3.22265625
+              },
+              "retained_acc": {
+                "n": 5,
+                "mean": 3.255208283662796,
+                "sd": 0.0920712393700221,
+                "median": 3.28776054084301,
+                "iqr": 0.16276054084300995,
+                "min": 3.15755195915699,
+                "max": 3.35286445915699
+              },
+              "stale_echo_rate": {
+                "n": 5,
+                "mean": 2.838541641831398,
+                "sd": 0.19585430237855048,
+                "median": 2.897135354578495,
+                "iqr": 0.13020839542150497,
+                "min": 2.506510354578495,
+                "max": 2.994791604578495
+              },
+              "lesion30_latest_acc": {
+                "n": 5,
+                "mean": 3.143446184694767,
+                "sd": 0.08339868786962938,
+                "median": 3.16297747194767,
+                "iqr": 0.10308157652616501,
+                "min": 3.0598958333333335,
+                "max": 3.2606335977713266
+              },
+              "lesion30_overwrite_acc": {
+                "n": 5,
+                "mean": 3.1271701057751975,
+                "sd": 0.14051541476287713,
+                "median": 3.0815971394379935,
+                "iqr": 0.15190976361433695,
+                "min": 2.973090298473835,
+                "max": 3.3311630909641585
+              },
+              "drop_l30": {
+                "n": 5,
+                "mean": 0.014105886220932007,
+                "sd": 0.15505491051717898,
+                "median": -0.0054253886143365015,
+                "iqr": 0.21701405445734645,
+                "min": -0.17361119389533997,
+                "max": 0.20616315305233002
+              }
+            },
+            "LM2_MultiTap_Delay_GRU_LM": {
+              "latest_acc": {
+                "n": 5,
+                "mean": 3.089192733168602,
+                "sd": 0.1860744239183656,
+                "median": 3.02734375,
+                "iqr": 0.244140625,
+                "min": 2.880859375,
+                "max": 3.33658866584301
+              },
+              "overwrite_acc": {
+                "n": 5,
+                "mean": 3.138020820915699,
+                "sd": 0.3324458317081536,
+                "median": 3.059895895421505,
+                "iqr": 0.553385354578495,
+                "min": 2.766927145421505,
+                "max": 3.515625
+              },
+              "retained_acc": {
+                "n": 5,
+                "mean": 3.040364496409893,
+                "sd": 0.11416453790441654,
+                "median": 2.994791604578495,
+                "iqr": 0.16276035457849503,
+                "min": 2.897135354578495,
+                "max": 3.15755195915699
+              },
+              "stale_echo_rate": {
+                "n": 5,
+                "mean": 3.18359375,
+                "sd": 0.23631116094142599,
+                "median": 3.25520820915699,
+                "iqr": 0.2929689362645149,
+                "min": 2.897135354578495,
+                "max": 3.48307304084301
+              },
+              "lesion30_latest_acc": {
+                "n": 5,
+                "mean": 3.079427070915699,
+                "sd": 0.5051199320371478,
+                "median": 3.2552083333333335,
+                "iqr": 0.17361100763082504,
+                "min": 2.1864149098594985,
+                "max": 3.3799913401405015
+              },
+              "lesion30_overwrite_acc": {
+                "n": 5,
+                "mean": 3.077256952722867,
+                "sd": 0.5300539266100398,
+                "median": 3.2335069651405015,
+                "iqr": 0.09765618791182851,
+                "min": 2.1484375,
+                "max": 3.4830729166666665
+              },
+              "drop_l30": {
+                "n": 5,
+                "mean": 0.009765662252902896,
+                "sd": 0.6474874678809246,
+                "median": -0.17361113180716847,
+                "iqr": 0.22243931889533997,
+                "min": -0.4014757151405015,
+                "max": 1.1501737559835115
+              }
+            },
+            "LM3_IsoMAC_Causal_GPT_RoPE": {
+              "latest_acc": {
+                "n": 5,
+                "mean": 3.160807266831398,
+                "sd": 0.28666164767439384,
+                "median": 3.19010429084301,
+                "iqr": 0.21158847957849503,
+                "min": 2.766927145421505,
+                "max": 3.54817695915699
+              },
+              "overwrite_acc": {
+                "n": 5,
+                "mean": 3.177083320915699,
+                "sd": 0.2142016025944343,
+                "median": 3.22265625,
+                "iqr": 0.2929689362645149,
+                "min": 2.9296875,
+                "max": 3.45052070915699
+              },
+              "retained_acc": {
+                "n": 5,
+                "mean": 3.144531212747097,
+                "sd": 0.3772391794965084,
+                "median": 3.092447854578495,
+                "iqr": 0.19531268626451492,
+                "min": 2.604166604578495,
+                "max": 3.64583320915699
+              },
+              "stale_echo_rate": {
+                "n": 5,
+                "mean": 3.235677108168602,
+                "sd": 0.38626033289871664,
+                "median": 3.092447854578495,
+                "iqr": 0.13020839542150497,
+                "min": 2.9296875,
+                "max": 3.90625
+              },
+              "lesion30_latest_acc": {
+                "n": 5,
+                "mean": 2.9665798569719,
+                "sd": 0.4434603536613263,
+                "median": 3.0870225901405015,
+                "iqr": 0.15190976361433695,
+                "min": 2.1918402363856635,
+                "max": 3.2931858052810035
+              },
+              "lesion30_overwrite_acc": {
+                "n": 5,
+                "mean": 2.9144965143253403,
+                "sd": 0.4901223979604678,
+                "median": 3.1358507151405015,
+                "iqr": 0.260416604578495,
+                "min": 2.061631918574373,
+                "max": 3.23350690305233
+              },
+              "drop_l30": {
+                "n": 5,
+                "mean": 0.19422740985949832,
+                "sd": 0.6987691026256285,
+                "median": 0.1356338461240134,
+                "iqr": 0.417751694718997,
+                "min": -0.4394530629118285,
+                "max": 1.3563367227713266
+              }
+            },
+            "LM4_Windowed_GPT_RoPE": {
+              "latest_acc": {
+                "n": 5,
+                "mean": 2.962239570915699,
+                "sd": 0.3189439198932678,
+                "median": 2.83203125,
+                "iqr": 0.390625,
+                "min": 2.571614645421505,
+                "max": 3.35286445915699
+              },
+              "overwrite_acc": {
+                "n": 5,
+                "mean": 2.994791641831398,
+                "sd": 0.40132904672366837,
+                "median": 2.799479104578495,
+                "iqr": 0.5859376862645149,
+                "min": 2.5390625,
+                "max": 3.45052070915699
+              },
+              "retained_acc": {
+                "n": 5,
+                "mean": 2.9296875,
+                "sd": 0.2604166744276954,
+                "median": 2.864583395421505,
+                "iqr": 0.13020820915699005,
+                "min": 2.604166604578495,
+                "max": 3.3203125
+              },
+              "stale_echo_rate": {
+                "n": 5,
+                "mean": 3.333333320915699,
+                "sd": 0.28527214836373554,
+                "median": 3.35286445915699,
+                "iqr": 0.553385354578495,
+                "min": 3.02734375,
+                "max": 3.61328125
+              },
+              "lesion30_latest_acc": {
+                "n": 5,
+                "mean": 2.712673582136631,
+                "sd": 0.6016756627331119,
+                "median": 3.0544704447189965,
+                "iqr": 0.981987950702508,
+                "min": 1.9802516947189968,
+                "max": 3.2606335977713266
+              },
+              "lesion30_overwrite_acc": {
+                "n": 5,
+                "mean": 2.6779513930281,
+                "sd": 0.5783735818688773,
+                "median": 3.0381944651405015,
+                "iqr": 0.8680555348594985,
+                "min": 1.8771701181928317,
+                "max": 3.11414934694767
+              },
+              "drop_l30": {
+                "n": 5,
+                "mean": 0.24956598877906805,
+                "sd": 0.77533124443184,
+                "median": -0.03797734777132655,
+                "iqr": 0.911458333333333,
+                "min": -0.5533854166666665,
+                "max": 1.3726127644379933
+              }
+            },
+            "LM5_Pure_TNN_VII_LM": {
+              "latest_acc": {
+                "n": 5,
+                "mean": 3.089192658662796,
+                "sd": 0.13490468246564932,
+                "median": 3.15755195915699,
+                "iqr": 0.146484375,
+                "min": 2.880859375,
+                "max": 3.20638008415699
+              },
+              "overwrite_acc": {
+                "n": 5,
+                "mean": 3.105468787252903,
+                "sd": 0.23315116370928463,
+                "median": 3.19010429084301,
+                "iqr": 0.325520895421505,
+                "min": 2.83203125,
+                "max": 3.38541679084301
+              },
+              "retained_acc": {
+                "n": 5,
+                "mean": 3.072916679084301,
+                "sd": 0.2690228257937844,
+                "median": 2.962239645421505,
+                "iqr": 0.1953125,
+                "min": 2.83203125,
+                "max": 3.515625
+              },
+              "stale_echo_rate": {
+                "n": 5,
+                "mean": 3.196614570915699,
+                "sd": 0.31171914563844355,
+                "median": 3.125,
+                "iqr": 0.48828125,
+                "min": 2.897135354578495,
+                "max": 3.61328125
+              },
+              "lesion30_latest_acc": {
+                "n": 5,
+                "mean": 3.146701417863369,
+                "sd": 0.07458624940489339,
+                "median": 3.1032986318071685,
+                "iqr": 0.08680572112401341,
+                "min": 3.0870225901405015,
+                "max": 3.2606337840358415
+              },
+              "lesion30_overwrite_acc": {
+                "n": 5,
+                "mean": 3.224826368192832,
+                "sd": 0.07172956630961339,
+                "median": 3.2226561879118285,
+                "iqr": 0.09765618791182851,
+                "min": 3.125,
+                "max": 3.2986111318071685
+              },
+              "drop_l30": {
+                "n": 5,
+                "mean": -0.05750875920057297,
+                "sd": 0.10340939691052693,
+                "median": -0.054253699878851425,
+                "iqr": 0.032551897068818114,
+                "min": -0.21701380610466003,
+                "max": 0.07052949319283153
+              }
+            },
+            "LM6_ExoCortex_WindowGPT_TNN_VII_LM": {
+              "latest_acc": {
+                "n": 5,
+                "mean": 3.271484375,
+                "sd": 0.14557737005184088,
+                "median": 3.271484375,
+                "iqr": 0.1302085816860199,
+                "min": 3.076171875,
+                "max": 3.466796875
+              },
+              "overwrite_acc": {
+                "n": 5,
+                "mean": 3.372395820915699,
+                "sd": 0.2579636697636207,
+                "median": 3.28776054084301,
+                "iqr": 0.29296875,
+                "min": 3.092447854578495,
+                "max": 3.74348945915699
+              },
+              "retained_acc": {
+                "n": 5,
+                "mean": 3.170572891831398,
+                "sd": 0.38350714558895416,
+                "median": 3.02734375,
+                "iqr": 0.1953125,
+                "min": 2.9296875,
+                "max": 3.84114570915699
+              },
+              "stale_echo_rate": {
+                "n": 5,
+                "mean": 3.216145895421505,
+                "sd": 0.11134520190244747,
+                "median": 3.19010429084301,
+                "iqr": 0.09765625,
+                "min": 3.059895895421505,
+                "max": 3.35286445915699
+              },
+              "lesion30_latest_acc": {
+                "n": 5,
+                "mean": 2.437065963943799,
+                "sd": 0.640069092852288,
+                "median": 2.5770399098594985,
+                "iqr": 0.5371093129118281,
+                "min": 1.3780382151405017,
+                "max": 2.9622395212451615
+              },
+              "lesion30_overwrite_acc": {
+                "n": 5,
+                "mean": 2.4739583022892475,
+                "sd": 0.6284510232700482,
+                "median": 2.7343749379118285,
+                "iqr": 0.4882812810440855,
+                "min": 1.4105902363856633,
+                "max": 2.9188367848594985
+              },
+              "drop_l30": {
+                "n": 5,
+                "mean": 0.8344184110562006,
+                "sd": 0.7568835501378778,
+                "median": 0.7595487559835115,
+                "iqr": 0.5316838001211481,
+                "min": 0.17361113180716847,
+                "max": 2.088758659859498
+              }
+            }
+          },
+          "tests": {
+            "latest_acc": {
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM3_IsoMAC_Causal_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 3.271484375,
+                "sd_a": 0.14557737005184088,
+                "median_a": 3.271484375,
+                "iqr_a": 0.1302085816860199,
+                "mean_b": 3.160807266831398,
+                "sd_b": 0.28666164767439384,
+                "median_b": 3.19010429084301,
+                "iqr_b": 0.21158847957849503,
+                "mean_diff": 0.11067710816860199,
+                "sd_diff": 0.28942076404942296,
+                "ci95": [
+                  -0.2486862348841935,
+                  0.4700404512213975
+                ],
+                "t_stat": 0.8550925440022337,
+                "p_t": 0.4406934846019053,
+                "p_wilcoxon": 0.6875,
+                "cohen_dz": 0.38240901108844494,
+                "p_tost": 0.0011751504486196176,
+                "equiv_margin": 1.0,
+                "wins_a": 3,
+                "wins_b": 2,
+                "ties": 0,
+                "sd_ratio": 0.5078369263306395,
+                "r_uv": -0.6008576755997156,
+                "t_pm": -1.3019430523413826,
+                "p_pm": 0.2838837101615315,
+                "label": "LM6 vs LM3 (IsoMAC GPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM3_IsoMAC_Causal_GPT_RoPE",
+                "p_holm": 0.8151240278404971,
+                "p_pm_holm": 0.8516511304845946
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM4_Windowed_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 3.271484375,
+                "sd_a": 0.14557737005184088,
+                "median_a": 3.271484375,
+                "iqr_a": 0.1302085816860199,
+                "mean_b": 2.962239570915699,
+                "sd_b": 0.3189439198932678,
+                "median_b": 2.83203125,
+                "iqr_b": 0.390625,
+                "mean_diff": 0.309244804084301,
+                "sd_diff": 0.243597515157202,
+                "ci95": [
+                  0.006778539461706978,
+                  0.611711068706895
+                ],
+                "t_stat": 2.8386677227592303,
+                "p_t": 0.04693091459202164,
+                "p_wilcoxon": 0.125,
+                "cohen_dz": 1.2694907987248332,
+                "p_tost": 0.0015841141299860109,
+                "equiv_margin": 1.0,
+                "wins_a": 4,
+                "wins_b": 1,
+                "ties": 0,
+                "sd_ratio": 0.45643563326291736,
+                "r_uv": -0.7655314470785017,
+                "t_pm": -2.060836951284632,
+                "p_pm": 0.13139044777909564,
+                "label": "LM6 vs LM4 (WinGPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM4_Windowed_GPT_RoPE",
+                "p_holm": 0.18772365836808655,
+                "p_pm_holm": 0.5255617911163826
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM2_MultiTap_Delay_GRU_LM": {
+                "n": 5,
+                "mean_a": 3.271484375,
+                "sd_a": 0.14557737005184088,
+                "median_a": 3.271484375,
+                "iqr_a": 0.1302085816860199,
+                "mean_b": 3.089192733168602,
+                "sd_b": 0.1860744239183656,
+                "median_b": 3.02734375,
+                "iqr_b": 0.244140625,
+                "mean_diff": 0.182291641831398,
+                "sd_diff": 0.2126501627801247,
+                "ci95": [
+                  -0.0817484095048534,
+                  0.4463316931676494
+                ],
+                "t_stat": 1.91684077517738,
+                "p_t": 0.12773531681118272,
+                "p_wilcoxon": 0.1875,
+                "cohen_dz": 0.8572372550680025,
+                "p_tost": 0.0005026546732642602,
+                "equiv_margin": 1.0,
+                "wins_a": 4,
+                "wins_b": 1,
+                "ties": 0,
+                "sd_ratio": 0.782360987535334,
+                "r_uv": -0.2450834926629624,
+                "t_pm": -0.4378506407019524,
+                "p_pm": 0.6911027019307017,
+                "label": "LM6 vs LM2 (DelayGRU)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM2_MultiTap_Delay_GRU_LM",
+                "p_holm": 0.38320595043354816,
+                "p_pm_holm": 1.0
+              },
+              "LM5_Pure_TNN_VII_LM__vs__LM1_Pure_GRU_LM": {
+                "n": 5,
+                "mean_a": 3.089192658662796,
+                "sd_a": 0.13490468246564932,
+                "median_a": 3.15755195915699,
+                "iqr_a": 0.146484375,
+                "mean_b": 3.157552070915699,
+                "sd_b": 0.11904898567599963,
+                "median_b": 3.19010429084301,
+                "iqr_b": 0.17903633415699005,
+                "mean_diff": -0.06835941225290298,
+                "sd_diff": 0.1653440942311494,
+                "ci95": [
+                  -0.2736612213753322,
+                  0.13694239686952628
+                ],
+                "t_stat": -0.9244738580486072,
+                "p_t": 0.40756201392024854,
+                "p_wilcoxon": 0.625,
+                "cohen_dz": -0.4134372780036353,
+                "p_tost": 0.00011421415800176625,
+                "equiv_margin": 1.0,
+                "wins_a": 2,
+                "wins_b": 3,
+                "ties": 0,
+                "sd_ratio": 1.13318632409689,
+                "r_uv": 0.1259172264831155,
+                "t_pm": 0.21984483354076484,
+                "p_pm": 0.8401018781304355,
+                "label": "LM5 vs LM1 (Pure TNN vs GRU)",
+                "a": "LM5_Pure_TNN_VII_LM",
+                "b": "LM1_Pure_GRU_LM",
+                "p_holm": 0.8151240278404971,
+                "p_pm_holm": 1.0
+              }
+            },
+            "overwrite_acc": {
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM3_IsoMAC_Causal_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 3.372395820915699,
+                "sd_a": 0.2579636697636207,
+                "median_a": 3.28776054084301,
+                "iqr_a": 0.29296875,
+                "mean_b": 3.177083320915699,
+                "sd_b": 0.2142016025944343,
+                "median_b": 3.22265625,
+                "iqr_b": 0.2929689362645149,
+                "mean_diff": 0.1953125,
+                "sd_diff": 0.42939141351317395,
+                "ci95": [
+                  -0.3378473592971344,
+                  0.7284723592971344
+                ],
+                "t_stat": 1.0170953892212111,
+                "p_t": 0.36662407752560877,
+                "p_wilcoxon": 0.625,
+                "cohen_dz": 0.454858885980047,
+                "p_tost": 0.006900851042147476,
+                "equiv_margin": 1.0,
+                "wins_a": 3,
+                "wins_b": 1,
+                "ties": 1,
+                "sd_ratio": 1.2043031734549845,
+                "r_uv": 0.2391817516530414,
+                "t_pm": 0.4266587969918414,
+                "p_pm": 0.6983934173254368,
+                "label": "LM6 vs LM3 (IsoMAC GPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM3_IsoMAC_Causal_GPT_RoPE",
+                "p_holm": 0.7332481550512175,
+                "p_pm_holm": 1.0
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM4_Windowed_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 3.372395820915699,
+                "sd_a": 0.2579636697636207,
+                "median_a": 3.28776054084301,
+                "iqr_a": 0.29296875,
+                "mean_b": 2.994791641831398,
+                "sd_b": 0.40132904672366837,
+                "median_b": 2.799479104578495,
+                "iqr_b": 0.5859376862645149,
+                "mean_diff": 0.377604179084301,
+                "sd_diff": 0.5636306409820752,
+                "ci95": [
+                  -0.3222356961076541,
+                  1.0774440542762562
+                ],
+                "t_stat": 1.4980530716876936,
+                "p_t": 0.20847903640602228,
+                "p_wilcoxon": 0.3125,
+                "cohen_dz": 0.6699497004392096,
+                "p_tost": 0.03450282763341096,
+                "equiv_margin": 1.0,
+                "wins_a": 3,
+                "wins_b": 2,
+                "ties": 0,
+                "sd_ratio": 0.6427734844252111,
+                "r_uv": -0.4521805179679815,
+                "t_pm": -0.8780989034824316,
+                "p_pm": 0.44453631398454624,
+                "label": "LM6 vs LM4 (WinGPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM4_Windowed_GPT_RoPE",
+                "p_holm": 0.6254371092180668,
+                "p_pm_holm": 1.0
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM2_MultiTap_Delay_GRU_LM": {
+                "n": 5,
+                "mean_a": 3.372395820915699,
+                "sd_a": 0.2579636697636207,
+                "median_a": 3.28776054084301,
+                "iqr_a": 0.29296875,
+                "mean_b": 3.138020820915699,
+                "sd_b": 0.3324458317081536,
+                "median_b": 3.059895895421505,
+                "iqr_b": 0.553385354578495,
+                "mean_diff": 0.234375,
+                "sd_diff": 0.28134485212748866,
+                "ci95": [
+                  -0.11496077396666504,
+                  0.583710773966665
+                ],
+                "t_stat": 1.8627617611038862,
+                "p_t": 0.13596507937190724,
+                "p_wilcoxon": 0.1875,
+                "cohen_dz": 0.8330523847431026,
+                "p_tost": 0.0018435809169862784,
+                "equiv_margin": 1.0,
+                "wins_a": 4,
+                "wins_b": 1,
+                "ties": 0,
+                "sd_ratio": 0.7759569985827974,
+                "r_uv": -0.298070645150054,
+                "t_pm": -0.5408588843563762,
+                "p_pm": 0.6261817893974921,
+                "label": "LM6 vs LM2 (DelayGRU)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM2_MultiTap_Delay_GRU_LM",
+                "p_holm": 0.543860317487629,
+                "p_pm_holm": 1.0
+              },
+              "LM5_Pure_TNN_VII_LM__vs__LM1_Pure_GRU_LM": {
+                "n": 5,
+                "mean_a": 3.105468787252903,
+                "sd_a": 0.23315116370928463,
+                "median_a": 3.19010429084301,
+                "iqr_a": 0.325520895421505,
+                "mean_b": 3.059895858168602,
+                "sd_b": 0.21957587342632134,
+                "median_b": 3.19010429084301,
+                "iqr_b": 0.19531268626451492,
+                "mean_diff": 0.045572929084300995,
+                "sd_diff": 0.3395418136640142,
+                "ci95": [
+                  -0.37602391682711717,
+                  0.46716977499571916
+                ],
+                "t_stat": 0.30012258657224233,
+                "p_t": 0.7790344649578793,
+                "p_wilcoxon": 0.875,
+                "cohen_dz": 0.13421890103171988,
+                "p_tost": 0.001636187999787559,
+                "equiv_margin": 1.0,
+                "wins_a": 2,
+                "wins_b": 2,
+                "ties": 1,
+                "sd_ratio": 1.0618250542335586,
+                "r_uv": 0.060383089653732076,
+                "t_pm": 0.10477776966376064,
+                "p_pm": 0.9231646082231081,
+                "label": "LM5 vs LM1 (Pure TNN vs GRU)",
+                "a": "LM5_Pure_TNN_VII_LM",
+                "b": "LM1_Pure_GRU_LM",
+                "p_holm": 0.7790344649578793,
+                "p_pm_holm": 1.0
+              }
+            },
+            "stale_echo_rate": {
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM3_IsoMAC_Causal_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 3.216145895421505,
+                "sd_a": 0.11134520190244747,
+                "median_a": 3.19010429084301,
+                "iqr_a": 0.09765625,
+                "mean_b": 3.235677108168602,
+                "sd_b": 0.38626033289871664,
+                "median_b": 3.092447854578495,
+                "iqr_b": 0.13020839542150497,
+                "mean_diff": -0.019531212747097015,
+                "sd_diff": 0.43344412070214644,
+                "ci95": [
+                  -0.5577231726560401,
+                  0.5186607471618461
+                ],
+                "t_stat": -0.10075836145792498,
+                "p_t": 0.9245906359613136,
+                "p_wilcoxon": 1.0,
+                "cohen_dz": -0.04506050910428301,
+                "p_tost": 0.0035951058196006082,
+                "equiv_margin": 1.0,
+                "wins_a": 3,
+                "wins_b": 2,
+                "ties": 0,
+                "sd_ratio": 0.2882646557746428,
+                "r_uv": -0.8579786636343277,
+                "t_pm": -2.8929435316698915,
+                "p_pm": 0.06286213006507115,
+                "label": "LM6 vs LM3 (IsoMAC GPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM3_IsoMAC_Causal_GPT_RoPE",
+                "p_holm": 1.0,
+                "p_pm_holm": 0.2514485202602846
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM4_Windowed_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 3.216145895421505,
+                "sd_a": 0.11134520190244747,
+                "median_a": 3.19010429084301,
+                "iqr_a": 0.09765625,
+                "mean_b": 3.333333320915699,
+                "sd_b": 0.28527214836373554,
+                "median_b": 3.35286445915699,
+                "iqr_b": 0.553385354578495,
+                "mean_diff": -0.11718742549419403,
+                "sd_diff": 0.3202701807940152,
+                "ci95": [
+                  -0.5148553786843341,
+                  0.280480527695946
+                ],
+                "t_stat": -0.8181812270613562,
+                "p_t": 0.45919197103089554,
+                "p_wilcoxon": 0.625,
+                "cohen_dz": -0.3659017683246766,
+                "p_tost": 0.0017585763640634233,
+                "equiv_margin": 1.0,
+                "wins_a": 2,
+                "wins_b": 3,
+                "ties": 0,
+                "sd_ratio": 0.3903122072768108,
+                "r_uv": -0.738849970610562,
+                "t_pm": -1.899069207912548,
+                "p_pm": 0.15377256118542112,
+                "label": "LM6 vs LM4 (WinGPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM4_Windowed_GPT_RoPE",
+                "p_holm": 1.0,
+                "p_pm_holm": 0.46131768355626335
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM2_MultiTap_Delay_GRU_LM": {
+                "n": 5,
+                "mean_a": 3.216145895421505,
+                "sd_a": 0.11134520190244747,
+                "median_a": 3.19010429084301,
+                "iqr_a": 0.09765625,
+                "mean_b": 3.18359375,
+                "sd_b": 0.23631116094142599,
+                "median_b": 3.25520820915699,
+                "iqr_b": 0.2929689362645149,
+                "mean_diff": 0.032552145421504974,
+                "sd_diff": 0.2752529305290099,
+                "ci95": [
+                  -0.30921950881644905,
+                  0.374323799659459
+                ],
+                "t_stat": 0.2644433606430657,
+                "p_t": 0.8045048826246121,
+                "p_wilcoxon": 0.625,
+                "cohen_dz": 0.11826266611927747,
+                "p_tost": 0.0007081422807114794,
+                "equiv_margin": 1.0,
+                "wins_a": 4,
+                "wins_b": 1,
+                "ties": 0,
+                "sd_ratio": 0.471180461637385,
+                "r_uv": -0.6405512286344254,
+                "t_pm": -1.4447779203018372,
+                "p_pm": 0.24426545052071888,
+                "label": "LM6 vs LM2 (DelayGRU)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM2_MultiTap_Delay_GRU_LM",
+                "p_holm": 1.0,
+                "p_pm_holm": 0.46131768355626335
+              },
+              "LM5_Pure_TNN_VII_LM__vs__LM1_Pure_GRU_LM": {
+                "n": 5,
+                "mean_a": 3.196614570915699,
+                "sd_a": 0.31171914563844355,
+                "median_a": 3.125,
+                "iqr_a": 0.48828125,
+                "mean_b": 2.838541641831398,
+                "sd_b": 0.19585430237855048,
+                "median_b": 2.897135354578495,
+                "iqr_b": 0.13020839542150497,
+                "mean_diff": 0.358072929084301,
+                "sd_diff": 0.4871950147577099,
+                "ci95": [
+                  -0.24685958084470006,
+                  0.963005439013302
+                ],
+                "t_stat": 1.6434392513912477,
+                "p_t": 0.17563702347810992,
+                "p_wilcoxon": 0.3125,
+                "cohen_dz": 0.7349683766004391,
+                "p_tost": 0.02106334909862977,
+                "equiv_margin": 1.0,
+                "wins_a": 3,
+                "wins_b": 2,
+                "ties": 0,
+                "sd_ratio": 1.5915869187083138,
+                "r_uv": 0.6575903634579867,
+                "t_pm": 1.5118352657862124,
+                "p_pm": 0.22776212846318383,
+                "label": "LM5 vs LM1 (Pure TNN vs GRU)",
+                "a": "LM5_Pure_TNN_VII_LM",
+                "b": "LM1_Pure_GRU_LM",
+                "p_holm": 0.7025480939124397,
+                "p_pm_holm": 0.46131768355626335
+              }
+            },
+            "lesion30_latest_acc": {
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM3_IsoMAC_Causal_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 2.437065963943799,
+                "sd_a": 0.640069092852288,
+                "median_a": 2.5770399098594985,
+                "iqr_a": 0.5371093129118281,
+                "mean_b": 2.9665798569719,
+                "sd_b": 0.4434603536613263,
+                "median_b": 3.0870225901405015,
+                "iqr_b": 0.15190976361433695,
+                "mean_diff": -0.5295138930281004,
+                "sd_diff": 0.3740460911765409,
+                "ci95": [
+                  -0.9939534581108547,
+                  -0.06507432794534601
+                ],
+                "t_stat": -3.165462994459019,
+                "p_t": 0.034005367596687035,
+                "p_wilcoxon": 0.0625,
+                "cohen_dz": -1.4156380871740812,
+                "p_tost": 0.02409484886954206,
+                "equiv_margin": 1.0,
+                "wins_a": 0,
+                "wins_b": 5,
+                "ties": 0,
+                "sd_ratio": 1.4433513335920738,
+                "r_uv": 0.5498737205364713,
+                "t_pm": 1.1402714487194834,
+                "p_pm": 0.3369644165530873,
+                "label": "LM6 vs LM3 (IsoMAC GPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM3_IsoMAC_Causal_GPT_RoPE",
+                "p_holm": 0.13602147038674814,
+                "p_pm_holm": 1.0
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM4_Windowed_GPT_RoPE": {
+                "n": 5,
+                "mean_a": 2.437065963943799,
+                "sd_a": 0.640069092852288,
+                "median_a": 2.5770399098594985,
+                "iqr_a": 0.5371093129118281,
+                "mean_b": 2.712673582136631,
+                "sd_b": 0.6016756627331119,
+                "median_b": 3.0544704447189965,
+                "iqr_b": 0.981987950702508,
+                "mean_diff": -0.27560761819283164,
+                "sd_diff": 0.6581730599206097,
+                "ci95": [
+                  -1.092837411283863,
+                  0.5416221748981997
+                ],
+                "t_stat": -0.9363454795161565,
+                "p_t": 0.4021061057818754,
+                "p_wilcoxon": 0.4375,
+                "cohen_dz": -0.41874642852455257,
+                "p_tost": 0.03480675996544033,
+                "equiv_margin": 1.0,
+                "wins_a": 1,
+                "wins_b": 4,
+                "ties": 0,
+                "sd_ratio": 1.0638108411179104,
+                "r_uv": 0.06874579303609064,
+                "t_pm": 0.11935357189313608,
+                "p_pm": 0.9125391308515557,
+                "label": "LM6 vs LM4 (WinGPT)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM4_Windowed_GPT_RoPE",
+                "p_holm": 0.8042122115637508,
+                "p_pm_holm": 1.0
+              },
+              "LM6_ExoCortex_WindowGPT_TNN_VII_LM__vs__LM2_MultiTap_Delay_GRU_LM": {
+                "n": 5,
+                "mean_a": 2.437065963943799,
+                "sd_a": 0.640069092852288,
+                "median_a": 2.5770399098594985,
+                "iqr_a": 0.5371093129118281,
+                "mean_b": 3.079427070915699,
+                "sd_b": 0.5051199320371478,
+                "median_b": 3.2552083333333335,
+                "iqr_b": 0.17361100763082504,
+                "mean_diff": -0.6423611069718997,
+                "sd_diff": 0.7461341842507009,
+                "ci95": [
+                  -1.5688090613851307,
+                  0.2840868474413313
+                ],
+                "t_stat": -1.9250734406890067,
+                "p_t": 0.12653048345117773,
+                "p_wilcoxon": 0.125,
+                "cohen_dz": -0.8609190150120056,
+                "p_tost": 0.17208581984877108,
+                "equiv_margin": 1.0,
+                "wins_a": 1,
+                "wins_b": 4,
+                "ties": 0,
+                "sd_ratio": 1.2671626127895814,
+                "r_uv": 0.23558839640681067,
+                "t_pm": 0.4198691610939356,
+                "p_pm": 0.7028378373722302,
+                "label": "LM6 vs LM2 (DelayGRU)",
+                "a": "LM6_ExoCortex_WindowGPT_TNN_VII_LM",
+                "b": "LM2_MultiTap_Delay_GRU_LM",
+                "p_holm": 0.3795914503535332,
+                "p_pm_holm": 1.0
+              },
+              "LM5_Pure_TNN_VII_LM__vs__LM1_Pure_GRU_LM": {
+                "n": 5,
+                "mean_a": 3.146701417863369,
+                "sd_a": 0.07458624940489339,
+                "median_a": 3.1032986318071685,
+                "iqr_a": 0.08680572112401341,
+                "mean_b": 3.143446184694767,
+                "sd_b": 0.08339868786962938,
+                "median_b": 3.16297747194767,
+                "iqr_b": 0.10308157652616501,
+                "mean_diff": 0.0032552331686019897,
+                "sd_diff": 0.07867685374760328,
+                "ci95": [
+                  -0.09443498362174008,
+                  0.10094544995894406
+                ],
+                "t_stat": 0.09251669710836423,
+                "p_t": 0.930735931332023,
+                "p_wilcoxon": 1.0,
+                "cohen_dz": 0.04137472475761213,
+                "p_tost": 4.619915801249416e-06,
+                "equiv_margin": 1.0,
+                "wins_a": 3,
+                "wins_b": 2,
+                "ties": 0,
+                "sd_ratio": 0.8943336077599712,
+                "r_uv": -0.12889776386337845,
+                "t_pm": -0.22513558227697375,
+                "p_pm": 0.8363378685216623,
+                "label": "LM5 vs LM1 (Pure TNN vs GRU)",
+                "a": "LM5_Pure_TNN_VII_LM",
+                "b": "LM1_Pure_GRU_LM",
+                "p_holm": 0.930735931332023,
+                "p_pm_holm": 1.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "256K": {
+      "mode": "idle_gpu_memory_and_throughput_scaling_only",
+      "budget_target": 256000,
+      "idle_gpu_models": {
+        "LM1_Pure_GRU_LM": {
+          "params": 256245,
+          "macs_per_token_128": 253929.0,
+          "prefill_ms_per_32x128": 27.21,
+          "gen_ms_per_batch": 23.388,
+          "gen_ms_per_step": 0.487,
+          "tokens_per_sec": 65673.92,
+          "peak_gen_vram_mb": 28.04,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 1.1328125,
+              "measured_kb": 1.1328125,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 1.1328125,
+              "measured_kb": 1.1328125,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 1.1328125,
+              "measured_kb": 1.1328125,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 1.1328125,
+              "measured_kb": 1.1328125,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        },
+        "LM2_MultiTap_Delay_GRU_LM": {
+          "params": 255798,
+          "macs_per_token_128": 254026.0,
+          "prefill_ms_per_32x128": 32.313,
+          "gen_ms_per_batch": 31.664,
+          "gen_ms_per_step": 0.66,
+          "tokens_per_sec": 48510.07,
+          "peak_gen_vram_mb": 29.111,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 18.69140625,
+              "measured_kb": 18.69140625,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 18.69140625,
+              "measured_kb": 18.69140625,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 18.69140625,
+              "measured_kb": 18.69140625,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 18.69140625,
+              "measured_kb": 18.69140625,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        },
+        "LM3_IsoMAC_Causal_GPT_RoPE": {
+          "params": 256094,
+          "macs_per_token_128": 584480.0,
+          "prefill_ms_per_32x128": 3.341,
+          "gen_ms_per_batch": 152.475,
+          "gen_ms_per_step": 3.177,
+          "tokens_per_sec": 10073.77,
+          "peak_gen_vram_mb": 50.498,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 160.0,
+              "measured_kb": 160.0,
+              "is_constant_o1": false
+            },
+            "128": {
+              "theoretical_kb": 320.0,
+              "measured_kb": 320.0,
+              "is_constant_o1": false
+            },
+            "256": {
+              "theoretical_kb": 640.0,
+              "measured_kb": 640.0,
+              "is_constant_o1": false
+            },
+            "512": {
+              "theoretical_kb": 1280.0,
+              "measured_kb": 1280.0,
+              "is_constant_o1": false
+            }
+          },
+          "is_constant_o1_memory": false,
+          "vocab_size": 94
+        },
+        "LM4_Windowed_GPT_RoPE": {
+          "params": 256094,
+          "macs_per_token_128": 512800.0,
+          "prefill_ms_per_32x128": 3.277,
+          "gen_ms_per_batch": 168.846,
+          "gen_ms_per_step": 3.518,
+          "tokens_per_sec": 9097.07,
+          "peak_gen_vram_mb": 44.329,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 40.0,
+              "measured_kb": 40.0,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 40.0,
+              "measured_kb": 40.0,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 40.0,
+              "measured_kb": 40.0,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 40.0,
+              "measured_kb": 40.0,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        },
+        "LM5_Pure_TNN_VII_LM": {
+          "params": 255734,
+          "macs_per_token_128": 4150636.0,
+          "prefill_ms_per_32x128": 573.321,
+          "gen_ms_per_batch": 368.012,
+          "gen_ms_per_step": 7.667,
+          "tokens_per_sec": 4173.78,
+          "peak_gen_vram_mb": 134.859,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 442.203125,
+              "measured_kb": 442.203125,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 442.203125,
+              "measured_kb": 442.203125,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 442.203125,
+              "measured_kb": 442.203125,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 442.203125,
+              "measured_kb": 442.203125,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        },
+        "LM6_ExoCortex_WindowGPT_TNN_VII_LM": {
+          "params": 255845,
+          "macs_per_token_128": 498720.0,
+          "prefill_ms_per_32x128": 553.502,
+          "gen_ms_per_batch": 443.626,
+          "gen_ms_per_step": 9.242,
+          "tokens_per_sec": 3462.38,
+          "peak_gen_vram_mb": 55.785,
+          "state_memory_kb": {
+            "64": {
+              "theoretical_kb": 96.6875,
+              "measured_kb": 96.6875,
+              "is_constant_o1": true
+            },
+            "128": {
+              "theoretical_kb": 96.6875,
+              "measured_kb": 96.6875,
+              "is_constant_o1": true
+            },
+            "256": {
+              "theoretical_kb": 96.6875,
+              "measured_kb": 96.6875,
+              "is_constant_o1": true
+            },
+            "512": {
+              "theoretical_kb": 96.6875,
+              "measured_kb": 96.6875,
+              "is_constant_o1": true
+            }
+          },
+          "is_constant_o1_memory": true,
+          "vocab_size": 94
+        }
+      }
+    }
+  }
+}

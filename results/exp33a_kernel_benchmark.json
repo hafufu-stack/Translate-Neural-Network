@@ -1,0 +1,285 @@
+{
+  "cuda_available": true,
+  "batch": 256,
+  "d_h": 32,
+  "B_freq": 4,
+  "n_iters": 30,
+  "vram_cap_gb": 12.48,
+  "probe": {
+    "has_wsl_triton": false,
+    "has_inline_cuda": false,
+    "reason": "inline CUDA fallback: UnicodeDecodeError: 'cp1' codec can't decode bytes in position 0--1: No mapping for the Unicode character exists in the target code page."
+  },
+  "records": [
+    {
+      "T": 20,
+      "l_buf": 12,
+      "N": 16,
+      "batch": 256,
+      "d_h": 32,
+      "B_freq": 4,
+      "unfused": {
+        "oom": false,
+        "peak_vram_mb": 233.785,
+        "eager_ms": 1.0636,
+        "cudagraph_ms": 0.2396,
+        "speedup_cg_vs_eager_x": 4.44,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "slot_factorized": {
+        "oom": false,
+        "peak_vram_mb": 279.285,
+        "eager_ms": 1.0383,
+        "cudagraph_ms": 0.5579,
+        "speedup_cg_vs_eager_x": 1.861,
+        "fwd_max_abs_diff_vs_unfused": 3.5762786865234375e-07,
+        "fwd_max_abs_diff_tf32": 0.0006840825080871582,
+        "fwd_equiv_pass": true,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "vram_reduction_pct": -19.46,
+      "speedup_cg_vs_unfused_cg_x": 0.429
+    },
+    {
+      "T": 20,
+      "l_buf": 12,
+      "N": 32,
+      "batch": 256,
+      "d_h": 32,
+      "B_freq": 4,
+      "unfused": {
+        "oom": false,
+        "peak_vram_mb": 394.16,
+        "eager_ms": 2.1366,
+        "cudagraph_ms": 1.9719,
+        "speedup_cg_vs_eager_x": 1.084,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "slot_factorized": {
+        "oom": false,
+        "peak_vram_mb": 558.66,
+        "eager_ms": 2.6118,
+        "cudagraph_ms": 2.0006,
+        "speedup_cg_vs_eager_x": 1.306,
+        "fwd_max_abs_diff_vs_unfused": 4.76837158203125e-07,
+        "fwd_max_abs_diff_tf32": 0.0004985928535461426,
+        "fwd_equiv_pass": true,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "vram_reduction_pct": -41.73,
+      "speedup_cg_vs_unfused_cg_x": 0.986
+    },
+    {
+      "T": 20,
+      "l_buf": 12,
+      "N": 64,
+      "batch": 256,
+      "d_h": 32,
+      "B_freq": 4,
+      "unfused": {
+        "oom": false,
+        "peak_vram_mb": 990.661,
+        "eager_ms": 9.1155,
+        "cudagraph_ms": 9.7469,
+        "speedup_cg_vs_eager_x": 0.935,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "slot_factorized": {
+        "oom": false,
+        "peak_vram_mb": 1617.661,
+        "eager_ms": 9.1189,
+        "cudagraph_ms": 8.9629,
+        "speedup_cg_vs_eager_x": 1.017,
+        "fwd_max_abs_diff_vs_unfused": 4.172325134277344e-07,
+        "fwd_max_abs_diff_tf32": 0.0005353093147277832,
+        "fwd_equiv_pass": true,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "vram_reduction_pct": -63.29,
+      "speedup_cg_vs_unfused_cg_x": 1.087
+    },
+    {
+      "T": 20,
+      "l_buf": 12,
+      "N": 128,
+      "batch": 256,
+      "d_h": 32,
+      "B_freq": 4,
+      "unfused": {
+        "oom": false,
+        "peak_vram_mb": 3315.912,
+        "eager_ms": 43.5089,
+        "cudagraph_ms": 41.7822,
+        "speedup_cg_vs_eager_x": 1.041,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "slot_factorized": {
+        "oom": false,
+        "peak_vram_mb": 5761.912,
+        "eager_ms": 43.6098,
+        "cudagraph_ms": 48.7199,
+        "speedup_cg_vs_eager_x": 0.895,
+        "fwd_max_abs_diff_vs_unfused": 5.960464477539062e-07,
+        "fwd_max_abs_diff_tf32": 0.0003872513771057129,
+        "fwd_equiv_pass": true,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "vram_reduction_pct": -73.77,
+      "speedup_cg_vs_unfused_cg_x": 0.858
+    },
+    {
+      "T": 20,
+      "l_buf": 12,
+      "N": 256,
+      "batch": 256,
+      "d_h": 32,
+      "B_freq": 4,
+      "unfused": {
+        "oom": true,
+        "reason": "OutOfMemoryError (>12.48 GB cap)"
+      },
+      "slot_factorized": {
+        "oom": true,
+        "reason": "OutOfMemoryError (>12.48 GB cap)"
+      }
+    },
+    {
+      "T": 128,
+      "l_buf": 32,
+      "N": 16,
+      "batch": 256,
+      "d_h": 32,
+      "B_freq": 4,
+      "unfused": {
+        "oom": false,
+        "peak_vram_mb": 284.16,
+        "eager_ms": 0.847,
+        "cudagraph_ms": 0.3607,
+        "speedup_cg_vs_eager_x": 2.348,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "slot_factorized": {
+        "oom": false,
+        "peak_vram_mb": 411.66,
+        "eager_ms": 1.5442,
+        "cudagraph_ms": 1.0556,
+        "speedup_cg_vs_eager_x": 1.463,
+        "fwd_max_abs_diff_vs_unfused": 2.980232238769531e-07,
+        "fwd_max_abs_diff_tf32": 0.0005417466163635254,
+        "fwd_equiv_pass": true,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "vram_reduction_pct": -44.87,
+      "speedup_cg_vs_unfused_cg_x": 0.342
+    },
+    {
+      "T": 128,
+      "l_buf": 32,
+      "N": 32,
+      "batch": 256,
+      "d_h": 32,
+      "B_freq": 4,
+      "unfused": {
+        "oom": false,
+        "peak_vram_mb": 446.66,
+        "eager_ms": 1.9405,
+        "cudagraph_ms": 1.7662,
+        "speedup_cg_vs_eager_x": 1.099,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "slot_factorized": {
+        "oom": false,
+        "peak_vram_mb": 951.16,
+        "eager_ms": 5.1087,
+        "cudagraph_ms": 4.7403,
+        "speedup_cg_vs_eager_x": 1.078,
+        "fwd_max_abs_diff_vs_unfused": 3.5762786865234375e-07,
+        "fwd_max_abs_diff_tf32": 0.0005465149879455566,
+        "fwd_equiv_pass": true,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "vram_reduction_pct": -112.95,
+      "speedup_cg_vs_unfused_cg_x": 0.373
+    },
+    {
+      "T": 128,
+      "l_buf": 32,
+      "N": 64,
+      "batch": 256,
+      "d_h": 32,
+      "B_freq": 4,
+      "unfused": {
+        "oom": false,
+        "peak_vram_mb": 1063.161,
+        "eager_ms": 9.8559,
+        "cudagraph_ms": 8.8362,
+        "speedup_cg_vs_eager_x": 1.115,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "slot_factorized": {
+        "oom": false,
+        "peak_vram_mb": 3010.161,
+        "eager_ms": 17.9311,
+        "cudagraph_ms": 18.296,
+        "speedup_cg_vs_eager_x": 0.98,
+        "fwd_max_abs_diff_vs_unfused": 3.5762786865234375e-07,
+        "fwd_max_abs_diff_tf32": 0.0003026425838470459,
+        "fwd_equiv_pass": true,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "vram_reduction_pct": -183.13,
+      "speedup_cg_vs_unfused_cg_x": 0.483
+    },
+    {
+      "T": 128,
+      "l_buf": 32,
+      "N": 128,
+      "batch": 256,
+      "d_h": 32,
+      "B_freq": 4,
+      "unfused": {
+        "oom": false,
+        "peak_vram_mb": 3428.412,
+        "eager_ms": 45.7083,
+        "cudagraph_ms": 42.3927,
+        "speedup_cg_vs_eager_x": 1.078,
+        "cudagraph_max_abs_diff": 0.0,
+        "cudagraph_bit_exact": true
+      },
+      "slot_factorized": {
+        "oom": true,
+        "reason": "OutOfMemoryError (>12.48 GB cap)"
+      }
+    },
+    {
+      "T": 128,
+      "l_buf": 32,
+      "N": 256,
+      "batch": 256,
+      "d_h": 32,
+      "B_freq": 4,
+      "unfused": {
+        "oom": true,
+        "reason": "OutOfMemoryError (>12.48 GB cap)"
+      },
+      "slot_factorized": {
+        "oom": true,
+        "reason": "OutOfMemoryError (>12.48 GB cap)"
+      }
+    }
+  ]
+}

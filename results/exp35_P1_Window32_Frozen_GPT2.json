@@ -1,0 +1,238 @@
+{
+  "cond": "P1",
+  "has_sigma": false,
+  "higher_is_better": false,
+  "meta": {
+    "protocol_tag": "exp35_lite_5seed_18ep_lm_ce",
+    "model": "P1_Window32_Frozen_GPT2",
+    "params": 0,
+    "window": 32
+  },
+  "val_configs": {},
+  "best_lr": 0.0,
+  "best_sigma0": 0.0,
+  "best_obj": 8.370939099149549,
+  "seeds": [
+    {
+      "seed": 42,
+      "val": 8.370939099149549,
+      "ce_all": 8.34594961313101,
+      "narrative_ppl": 4213.081527192168,
+      "prose_ppl": 3710.512145008599,
+      "post_ppl": 12613.759045236455,
+      "latest_acc": 0.0,
+      "overwrite_acc": 0.0,
+      "retained_acc": 0.0,
+      "stale_echo_rate": 0.0,
+      "lag_curve": {
+        "16": {
+          "latest_acc": 3.125,
+          "narrative_ppl": 3686.85829095714,
+          "ce_all": 8.212529962713068
+        },
+        "32": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 4737.947350900439,
+          "ce_all": 8.463359272563373
+        },
+        "48": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5203.805959828337,
+          "ce_all": 8.557145552201705
+        },
+        "64": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5647.672647968183,
+          "ce_all": 8.638998818564248
+        },
+        "96": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5211.4765709129815,
+          "ce_all": 8.55861850551792
+        },
+        "128": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 4731.216031518026,
+          "ce_all": 8.461937537560097
+        }
+      }
+    },
+    {
+      "seed": 137,
+      "val": 8.370939099149549,
+      "ce_all": 8.34594961313101,
+      "narrative_ppl": 4213.081527192168,
+      "prose_ppl": 3710.512145008599,
+      "post_ppl": 12613.759045236455,
+      "latest_acc": 0.0,
+      "overwrite_acc": 0.0,
+      "retained_acc": 0.0,
+      "stale_echo_rate": 0.0,
+      "lag_curve": {
+        "16": {
+          "latest_acc": 3.125,
+          "narrative_ppl": 3686.85829095714,
+          "ce_all": 8.212529962713068
+        },
+        "32": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 4737.947350900439,
+          "ce_all": 8.463359272563373
+        },
+        "48": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5203.805959828337,
+          "ce_all": 8.557145552201705
+        },
+        "64": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5647.672647968183,
+          "ce_all": 8.638998818564248
+        },
+        "96": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5211.4765709129815,
+          "ce_all": 8.55861850551792
+        },
+        "128": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 4731.216031518026,
+          "ce_all": 8.461937537560097
+        }
+      }
+    },
+    {
+      "seed": 256,
+      "val": 8.370939099149549,
+      "ce_all": 8.34594961313101,
+      "narrative_ppl": 4213.081527192168,
+      "prose_ppl": 3710.512145008599,
+      "post_ppl": 12613.759045236455,
+      "latest_acc": 0.0,
+      "overwrite_acc": 0.0,
+      "retained_acc": 0.0,
+      "stale_echo_rate": 0.0,
+      "lag_curve": {
+        "16": {
+          "latest_acc": 3.125,
+          "narrative_ppl": 3686.85829095714,
+          "ce_all": 8.212529962713068
+        },
+        "32": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 4737.947350900439,
+          "ce_all": 8.463359272563373
+        },
+        "48": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5203.805959828337,
+          "ce_all": 8.557145552201705
+        },
+        "64": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5647.672647968183,
+          "ce_all": 8.638998818564248
+        },
+        "96": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5211.4765709129815,
+          "ce_all": 8.55861850551792
+        },
+        "128": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 4731.216031518026,
+          "ce_all": 8.461937537560097
+        }
+      }
+    },
+    {
+      "seed": 512,
+      "val": 8.370939099149549,
+      "ce_all": 8.34594961313101,
+      "narrative_ppl": 4213.081527192168,
+      "prose_ppl": 3710.512145008599,
+      "post_ppl": 12613.759045236455,
+      "latest_acc": 0.0,
+      "overwrite_acc": 0.0,
+      "retained_acc": 0.0,
+      "stale_echo_rate": 0.0,
+      "lag_curve": {
+        "16": {
+          "latest_acc": 3.125,
+          "narrative_ppl": 3686.85829095714,
+          "ce_all": 8.212529962713068
+        },
+        "32": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 4737.947350900439,
+          "ce_all": 8.463359272563373
+        },
+        "48": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5203.805959828337,
+          "ce_all": 8.557145552201705
+        },
+        "64": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5647.672647968183,
+          "ce_all": 8.638998818564248
+        },
+        "96": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5211.4765709129815,
+          "ce_all": 8.55861850551792
+        },
+        "128": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 4731.216031518026,
+          "ce_all": 8.461937537560097
+        }
+      }
+    },
+    {
+      "seed": 777,
+      "val": 8.370939099149549,
+      "ce_all": 8.34594961313101,
+      "narrative_ppl": 4213.081527192168,
+      "prose_ppl": 3710.512145008599,
+      "post_ppl": 12613.759045236455,
+      "latest_acc": 0.0,
+      "overwrite_acc": 0.0,
+      "retained_acc": 0.0,
+      "stale_echo_rate": 0.0,
+      "lag_curve": {
+        "16": {
+          "latest_acc": 3.125,
+          "narrative_ppl": 3686.85829095714,
+          "ce_all": 8.212529962713068
+        },
+        "32": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 4737.947350900439,
+          "ce_all": 8.463359272563373
+        },
+        "48": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5203.805959828337,
+          "ce_all": 8.557145552201705
+        },
+        "64": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5647.672647968183,
+          "ce_all": 8.638998818564248
+        },
+        "96": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 5211.4765709129815,
+          "ce_all": 8.55861850551792
+        },
+        "128": {
+          "latest_acc": 0.0,
+          "narrative_ppl": 4731.216031518026,
+          "ce_all": 8.461937537560097
+        }
+      }
+    }
+  ],
+  "completed": true
+}

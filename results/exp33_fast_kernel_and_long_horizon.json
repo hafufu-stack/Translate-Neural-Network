@@ -1,0 +1,3513 @@
+{
+  "experiment": "exp33_fast_kernel_and_long_horizon",
+  "budget_target": 24000,
+  "epochs": 60,
+  "val_seeds": [
+    101,
+    202,
+    303
+  ],
+  "test_seeds": [
+    42,
+    137,
+    256,
+    512,
+    777,
+    1024,
+    1337,
+    2026,
+    4096,
+    8192
+  ],
+  "models": [
+    "R1_IsoMAC_Causal_Transformer",
+    "R2_MultiTap_Delay_GRU",
+    "R3_TNN_VII_FP32",
+    "R4_TNN_VII_4BitDelay_NoDither",
+    "R5_TNN_VII_4BitDelay_GaussianSR",
+    "R6_TNN_VII_4BitDelay_ChaosSR"
+  ],
+  "idle_gpu_33a": {
+    "cuda_available": true,
+    "batch": 256,
+    "d_h": 32,
+    "B_freq": 4,
+    "n_iters": 30,
+    "vram_cap_gb": 12.48,
+    "probe": {
+      "has_wsl_triton": false,
+      "has_inline_cuda": false,
+      "reason": "inline CUDA fallback: UnicodeDecodeError: 'cp1' codec can't decode bytes in position 0--1: No mapping for the Unicode character exists in the target code page."
+    },
+    "records": [
+      {
+        "T": 20,
+        "l_buf": 12,
+        "N": 16,
+        "batch": 256,
+        "d_h": 32,
+        "B_freq": 4,
+        "unfused": {
+          "oom": false,
+          "peak_vram_mb": 233.785,
+          "eager_ms": 1.0636,
+          "cudagraph_ms": 0.2396,
+          "speedup_cg_vs_eager_x": 4.44,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "slot_factorized": {
+          "oom": false,
+          "peak_vram_mb": 279.285,
+          "eager_ms": 1.0383,
+          "cudagraph_ms": 0.5579,
+          "speedup_cg_vs_eager_x": 1.861,
+          "fwd_max_abs_diff_vs_unfused": 3.5762786865234375e-07,
+          "fwd_max_abs_diff_tf32": 0.0006840825080871582,
+          "fwd_equiv_pass": true,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "vram_reduction_pct": -19.46,
+        "speedup_cg_vs_unfused_cg_x": 0.429
+      },
+      {
+        "T": 20,
+        "l_buf": 12,
+        "N": 32,
+        "batch": 256,
+        "d_h": 32,
+        "B_freq": 4,
+        "unfused": {
+          "oom": false,
+          "peak_vram_mb": 394.16,
+          "eager_ms": 2.1366,
+          "cudagraph_ms": 1.9719,
+          "speedup_cg_vs_eager_x": 1.084,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "slot_factorized": {
+          "oom": false,
+          "peak_vram_mb": 558.66,
+          "eager_ms": 2.6118,
+          "cudagraph_ms": 2.0006,
+          "speedup_cg_vs_eager_x": 1.306,
+          "fwd_max_abs_diff_vs_unfused": 4.76837158203125e-07,
+          "fwd_max_abs_diff_tf32": 0.0004985928535461426,
+          "fwd_equiv_pass": true,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "vram_reduction_pct": -41.73,
+        "speedup_cg_vs_unfused_cg_x": 0.986
+      },
+      {
+        "T": 20,
+        "l_buf": 12,
+        "N": 64,
+        "batch": 256,
+        "d_h": 32,
+        "B_freq": 4,
+        "unfused": {
+          "oom": false,
+          "peak_vram_mb": 990.661,
+          "eager_ms": 9.1155,
+          "cudagraph_ms": 9.7469,
+          "speedup_cg_vs_eager_x": 0.935,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "slot_factorized": {
+          "oom": false,
+          "peak_vram_mb": 1617.661,
+          "eager_ms": 9.1189,
+          "cudagraph_ms": 8.9629,
+          "speedup_cg_vs_eager_x": 1.017,
+          "fwd_max_abs_diff_vs_unfused": 4.172325134277344e-07,
+          "fwd_max_abs_diff_tf32": 0.0005353093147277832,
+          "fwd_equiv_pass": true,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "vram_reduction_pct": -63.29,
+        "speedup_cg_vs_unfused_cg_x": 1.087
+      },
+      {
+        "T": 20,
+        "l_buf": 12,
+        "N": 128,
+        "batch": 256,
+        "d_h": 32,
+        "B_freq": 4,
+        "unfused": {
+          "oom": false,
+          "peak_vram_mb": 3315.912,
+          "eager_ms": 43.5089,
+          "cudagraph_ms": 41.7822,
+          "speedup_cg_vs_eager_x": 1.041,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "slot_factorized": {
+          "oom": false,
+          "peak_vram_mb": 5761.912,
+          "eager_ms": 43.6098,
+          "cudagraph_ms": 48.7199,
+          "speedup_cg_vs_eager_x": 0.895,
+          "fwd_max_abs_diff_vs_unfused": 5.960464477539062e-07,
+          "fwd_max_abs_diff_tf32": 0.0003872513771057129,
+          "fwd_equiv_pass": true,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "vram_reduction_pct": -73.77,
+        "speedup_cg_vs_unfused_cg_x": 0.858
+      },
+      {
+        "T": 20,
+        "l_buf": 12,
+        "N": 256,
+        "batch": 256,
+        "d_h": 32,
+        "B_freq": 4,
+        "unfused": {
+          "oom": true,
+          "reason": "OutOfMemoryError (>12.48 GB cap)"
+        },
+        "slot_factorized": {
+          "oom": true,
+          "reason": "OutOfMemoryError (>12.48 GB cap)"
+        }
+      },
+      {
+        "T": 128,
+        "l_buf": 32,
+        "N": 16,
+        "batch": 256,
+        "d_h": 32,
+        "B_freq": 4,
+        "unfused": {
+          "oom": false,
+          "peak_vram_mb": 284.16,
+          "eager_ms": 0.847,
+          "cudagraph_ms": 0.3607,
+          "speedup_cg_vs_eager_x": 2.348,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "slot_factorized": {
+          "oom": false,
+          "peak_vram_mb": 411.66,
+          "eager_ms": 1.5442,
+          "cudagraph_ms": 1.0556,
+          "speedup_cg_vs_eager_x": 1.463,
+          "fwd_max_abs_diff_vs_unfused": 2.980232238769531e-07,
+          "fwd_max_abs_diff_tf32": 0.0005417466163635254,
+          "fwd_equiv_pass": true,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "vram_reduction_pct": -44.87,
+        "speedup_cg_vs_unfused_cg_x": 0.342
+      },
+      {
+        "T": 128,
+        "l_buf": 32,
+        "N": 32,
+        "batch": 256,
+        "d_h": 32,
+        "B_freq": 4,
+        "unfused": {
+          "oom": false,
+          "peak_vram_mb": 446.66,
+          "eager_ms": 1.9405,
+          "cudagraph_ms": 1.7662,
+          "speedup_cg_vs_eager_x": 1.099,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "slot_factorized": {
+          "oom": false,
+          "peak_vram_mb": 951.16,
+          "eager_ms": 5.1087,
+          "cudagraph_ms": 4.7403,
+          "speedup_cg_vs_eager_x": 1.078,
+          "fwd_max_abs_diff_vs_unfused": 3.5762786865234375e-07,
+          "fwd_max_abs_diff_tf32": 0.0005465149879455566,
+          "fwd_equiv_pass": true,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "vram_reduction_pct": -112.95,
+        "speedup_cg_vs_unfused_cg_x": 0.373
+      },
+      {
+        "T": 128,
+        "l_buf": 32,
+        "N": 64,
+        "batch": 256,
+        "d_h": 32,
+        "B_freq": 4,
+        "unfused": {
+          "oom": false,
+          "peak_vram_mb": 1063.161,
+          "eager_ms": 9.8559,
+          "cudagraph_ms": 8.8362,
+          "speedup_cg_vs_eager_x": 1.115,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "slot_factorized": {
+          "oom": false,
+          "peak_vram_mb": 3010.161,
+          "eager_ms": 17.9311,
+          "cudagraph_ms": 18.296,
+          "speedup_cg_vs_eager_x": 0.98,
+          "fwd_max_abs_diff_vs_unfused": 3.5762786865234375e-07,
+          "fwd_max_abs_diff_tf32": 0.0003026425838470459,
+          "fwd_equiv_pass": true,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "vram_reduction_pct": -183.13,
+        "speedup_cg_vs_unfused_cg_x": 0.483
+      },
+      {
+        "T": 128,
+        "l_buf": 32,
+        "N": 128,
+        "batch": 256,
+        "d_h": 32,
+        "B_freq": 4,
+        "unfused": {
+          "oom": false,
+          "peak_vram_mb": 3428.412,
+          "eager_ms": 45.7083,
+          "cudagraph_ms": 42.3927,
+          "speedup_cg_vs_eager_x": 1.078,
+          "cudagraph_max_abs_diff": 0.0,
+          "cudagraph_bit_exact": true
+        },
+        "slot_factorized": {
+          "oom": true,
+          "reason": "OutOfMemoryError (>12.48 GB cap)"
+        }
+      },
+      {
+        "T": 128,
+        "l_buf": 32,
+        "N": 256,
+        "batch": 256,
+        "d_h": 32,
+        "B_freq": 4,
+        "unfused": {
+          "oom": true,
+          "reason": "OutOfMemoryError (>12.48 GB cap)"
+        },
+        "slot_factorized": {
+          "oom": true,
+          "reason": "OutOfMemoryError (>12.48 GB cap)"
+        }
+      }
+    ]
+  },
+  "idle_gpu_33b": {
+    "cuda_available": true,
+    "batch_size": 128,
+    "tasks": {
+      "RA": {
+        "T": 196,
+        "models": {
+          "R1_IsoMAC_Causal_Transformer": {
+            "params": 24007,
+            "macs": 67245658.0,
+            "eager_ms_per_batch": 27.206,
+            "cudagraph_ms_per_batch": 28.526,
+            "speedup_x": 0.954,
+            "peak_vram_mb": 229.027,
+            "cudagraph_max_abs_diff": 0.0,
+            "cudagraph_bit_exact": true,
+            "stochastic_rng_in_forward": false
+          },
+          "R2_MultiTap_Delay_GRU": {
+            "params": 24016,
+            "macs": 4060005.0,
+            "eager_ms_per_batch": 37.5789,
+            "cudagraph_ms_per_batch": 4.1476,
+            "speedup_x": 9.06,
+            "peak_vram_mb": 86.467,
+            "cudagraph_max_abs_diff": 0.0,
+            "cudagraph_bit_exact": true,
+            "stochastic_rng_in_forward": false
+          },
+          "R3_TNN_VII_FP32": {
+            "params": 23986,
+            "macs": 62337742.0,
+            "eager_ms_per_batch": 820.5205,
+            "cudagraph_ms_per_batch": 242.5979,
+            "speedup_x": 3.382,
+            "peak_vram_mb": 300.983,
+            "cudagraph_max_abs_diff": 0.0,
+            "cudagraph_bit_exact": true,
+            "stochastic_rng_in_forward": false
+          },
+          "R4_TNN_VII_4BitDelay_NoDither": {
+            "params": 23986,
+            "macs": 62337742.0,
+            "eager_ms_per_batch": 851.4971,
+            "cudagraph_ms_per_batch": 228.4671,
+            "speedup_x": 3.727,
+            "peak_vram_mb": 310.108,
+            "cudagraph_max_abs_diff": 0.0,
+            "cudagraph_bit_exact": true,
+            "stochastic_rng_in_forward": false
+          },
+          "R5_TNN_VII_4BitDelay_GaussianSR": {
+            "params": 23986,
+            "macs": 62337742.0,
+            "eager_ms_per_batch": 869.9699,
+            "cudagraph_ms_per_batch": 230.1348,
+            "speedup_x": 3.78,
+            "peak_vram_mb": 319.233,
+            "cudagraph_max_abs_diff": 0.3239065408706665,
+            "cudagraph_bit_exact": false,
+            "stochastic_rng_in_forward": true
+          },
+          "R6_TNN_VII_4BitDelay_ChaosSR": {
+            "params": 23986,
+            "macs": 62337742.0,
+            "eager_ms_per_batch": 882.9396,
+            "cudagraph_ms_per_batch": 230.5505,
+            "speedup_x": 3.83,
+            "peak_vram_mb": 328.554,
+            "cudagraph_max_abs_diff": 0.0,
+            "cudagraph_bit_exact": true,
+            "stochastic_rng_in_forward": false
+          }
+        }
+      },
+      "RB": {
+        "T": 128,
+        "models": {
+          "R1_IsoMAC_Causal_Transformer": {
+            "params": 23988,
+            "macs": 45178580.0,
+            "eager_ms_per_batch": 14.0344,
+            "cudagraph_ms_per_batch": 15.7734,
+            "speedup_x": 0.89,
+            "peak_vram_mb": 198.398,
+            "cudagraph_max_abs_diff": 0.0,
+            "cudagraph_bit_exact": true,
+            "stochastic_rng_in_forward": false
+          },
+          "R2_MultiTap_Delay_GRU": {
+            "params": 23994,
+            "macs": 2663815.0,
+            "eager_ms_per_batch": 23.3578,
+            "cudagraph_ms_per_batch": 3.366,
+            "speedup_x": 6.939,
+            "peak_vram_mb": 138.729,
+            "cudagraph_max_abs_diff": 0.0,
+            "cudagraph_bit_exact": true,
+            "stochastic_rng_in_forward": false
+          },
+          "R3_TNN_VII_FP32": {
+            "params": 23964,
+            "macs": 40729978.0,
+            "eager_ms_per_batch": 544.3597,
+            "cudagraph_ms_per_batch": 158.9446,
+            "speedup_x": 3.425,
+            "peak_vram_mb": 333.7,
+            "cudagraph_max_abs_diff": 0.0,
+            "cudagraph_bit_exact": true,
+            "stochastic_rng_in_forward": false
+          },
+          "R4_TNN_VII_4BitDelay_NoDither": {
+            "params": 23964,
+            "macs": 40729978.0,
+            "eager_ms_per_batch": 557.6705,
+            "cudagraph_ms_per_batch": 160.0346,
+            "speedup_x": 3.485,
+            "peak_vram_mb": 342.825,
+            "cudagraph_max_abs_diff": 0.0,
+            "cudagraph_bit_exact": true,
+            "stochastic_rng_in_forward": false
+          },
+          "R5_TNN_VII_4BitDelay_GaussianSR": {
+            "params": 23964,
+            "macs": 40729978.0,
+            "eager_ms_per_batch": 576.0834,
+            "cudagraph_ms_per_batch": 161.1617,
+            "speedup_x": 3.575,
+            "peak_vram_mb": 351.95,
+            "cudagraph_max_abs_diff": 0.470147967338562,
+            "cudagraph_bit_exact": false,
+            "stochastic_rng_in_forward": true
+          },
+          "R6_TNN_VII_4BitDelay_ChaosSR": {
+            "params": 23964,
+            "macs": 40729978.0,
+            "eager_ms_per_batch": 569.4056,
+            "cudagraph_ms_per_batch": 161.2003,
+            "speedup_x": 3.532,
+            "peak_vram_mb": 361.27,
+            "cudagraph_max_abs_diff": 0.0,
+            "cudagraph_bit_exact": true,
+            "stochastic_rng_in_forward": false
+          }
+        }
+      }
+    }
+  },
+  "tasks": {
+    "RA": {
+      "T": 196,
+      "l_buf": 32,
+      "hparams": {
+        "R1_IsoMAC_Causal_Transformer": {
+          "best_lr": 0.001,
+          "best_sigma0": 0.0,
+          "best_dither_sigma": 0.0,
+          "params": 24007,
+          "macs": 67245658.0,
+          "dither_val": null
+        },
+        "R2_MultiTap_Delay_GRU": {
+          "best_lr": 0.003,
+          "best_sigma0": 0.0,
+          "best_dither_sigma": 0.0,
+          "params": 24016,
+          "macs": 4060005.0,
+          "dither_val": null
+        },
+        "R3_TNN_VII_FP32": {
+          "best_lr": 0.003,
+          "best_sigma0": 0.7,
+          "best_dither_sigma": 0.0,
+          "params": 23986,
+          "macs": 62337742.0,
+          "dither_val": {
+            "dither_grid": [
+              0.08,
+              0.16,
+              0.28,
+              0.45
+            ],
+            "nodither_val_mean": 79.44444444444444,
+            "nodither_val_sd": 13.732901827093665,
+            "best_dither_r5_gaussian": 0.16,
+            "best_dither_r6_chaos": 0.45,
+            "sweep": {
+              "4bit_gaussian_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    69.33333333333333,
+                    91.0,
+                    81.66666666666667
+                  ],
+                  "val_mean": 80.66666666666667,
+                  "val_sd": 10.867893591267407,
+                  "obj": 77.94969326884981
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    77.33333333333333,
+                    89.66666666666667,
+                    83.0
+                  ],
+                  "val_mean": 83.33333333333333,
+                  "val_sd": 6.173419725817383,
+                  "obj": 81.78997840187898
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    74.33333333333333,
+                    89.66666666666667,
+                    85.0
+                  ],
+                  "val_mean": 83.0,
+                  "val_sd": 7.859884081701069,
+                  "obj": 81.03502897957473
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    73.0,
+                    87.0,
+                    82.33333333333333
+                  ],
+                  "val_mean": 80.77777777777777,
+                  "val_sd": 7.128451081042417,
+                  "obj": 78.99566500751716
+                }
+              },
+              "4bit_chaos_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    66.0,
+                    91.66666666666667,
+                    85.33333333333333
+                  ],
+                  "val_mean": 81.0,
+                  "val_sd": 13.370780746754386,
+                  "obj": 77.6573048133114
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    71.0,
+                    92.33333333333333,
+                    82.66666666666667
+                  ],
+                  "val_mean": 82.0,
+                  "val_sd": 10.682280239308042,
+                  "obj": 79.32942994017299
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    75.33333333333333,
+                    90.0,
+                    84.0
+                  ],
+                  "val_mean": 83.1111111111111,
+                  "val_sd": 7.373626676905362,
+                  "obj": 81.26770444188476
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    77.33333333333333,
+                    91.0,
+                    83.33333333333333
+                  ],
+                  "val_mean": 83.88888888888887,
+                  "val_sd": 6.850250063021492,
+                  "obj": 82.17632637313349
+                }
+              }
+            }
+          }
+        },
+        "R4_TNN_VII_4BitDelay_NoDither": {
+          "best_lr": 0.003,
+          "best_sigma0": 0.7,
+          "best_dither_sigma": 0.0,
+          "params": 23986,
+          "macs": 62337742.0,
+          "dither_val": {
+            "dither_grid": [
+              0.08,
+              0.16,
+              0.28,
+              0.45
+            ],
+            "nodither_val_mean": 79.44444444444444,
+            "nodither_val_sd": 13.732901827093665,
+            "best_dither_r5_gaussian": 0.16,
+            "best_dither_r6_chaos": 0.45,
+            "sweep": {
+              "4bit_gaussian_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    69.33333333333333,
+                    91.0,
+                    81.66666666666667
+                  ],
+                  "val_mean": 80.66666666666667,
+                  "val_sd": 10.867893591267407,
+                  "obj": 77.94969326884981
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    77.33333333333333,
+                    89.66666666666667,
+                    83.0
+                  ],
+                  "val_mean": 83.33333333333333,
+                  "val_sd": 6.173419725817383,
+                  "obj": 81.78997840187898
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    74.33333333333333,
+                    89.66666666666667,
+                    85.0
+                  ],
+                  "val_mean": 83.0,
+                  "val_sd": 7.859884081701069,
+                  "obj": 81.03502897957473
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    73.0,
+                    87.0,
+                    82.33333333333333
+                  ],
+                  "val_mean": 80.77777777777777,
+                  "val_sd": 7.128451081042417,
+                  "obj": 78.99566500751716
+                }
+              },
+              "4bit_chaos_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    66.0,
+                    91.66666666666667,
+                    85.33333333333333
+                  ],
+                  "val_mean": 81.0,
+                  "val_sd": 13.370780746754386,
+                  "obj": 77.6573048133114
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    71.0,
+                    92.33333333333333,
+                    82.66666666666667
+                  ],
+                  "val_mean": 82.0,
+                  "val_sd": 10.682280239308042,
+                  "obj": 79.32942994017299
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    75.33333333333333,
+                    90.0,
+                    84.0
+                  ],
+                  "val_mean": 83.1111111111111,
+                  "val_sd": 7.373626676905362,
+                  "obj": 81.26770444188476
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    77.33333333333333,
+                    91.0,
+                    83.33333333333333
+                  ],
+                  "val_mean": 83.88888888888887,
+                  "val_sd": 6.850250063021492,
+                  "obj": 82.17632637313349
+                }
+              }
+            }
+          }
+        },
+        "R5_TNN_VII_4BitDelay_GaussianSR": {
+          "best_lr": 0.003,
+          "best_sigma0": 0.7,
+          "best_dither_sigma": 0.16,
+          "params": 23986,
+          "macs": 62337742.0,
+          "dither_val": {
+            "dither_grid": [
+              0.08,
+              0.16,
+              0.28,
+              0.45
+            ],
+            "nodither_val_mean": 79.44444444444444,
+            "nodither_val_sd": 13.732901827093665,
+            "best_dither_r5_gaussian": 0.16,
+            "best_dither_r6_chaos": 0.45,
+            "sweep": {
+              "4bit_gaussian_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    69.33333333333333,
+                    91.0,
+                    81.66666666666667
+                  ],
+                  "val_mean": 80.66666666666667,
+                  "val_sd": 10.867893591267407,
+                  "obj": 77.94969326884981
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    77.33333333333333,
+                    89.66666666666667,
+                    83.0
+                  ],
+                  "val_mean": 83.33333333333333,
+                  "val_sd": 6.173419725817383,
+                  "obj": 81.78997840187898
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    74.33333333333333,
+                    89.66666666666667,
+                    85.0
+                  ],
+                  "val_mean": 83.0,
+                  "val_sd": 7.859884081701069,
+                  "obj": 81.03502897957473
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    73.0,
+                    87.0,
+                    82.33333333333333
+                  ],
+                  "val_mean": 80.77777777777777,
+                  "val_sd": 7.128451081042417,
+                  "obj": 78.99566500751716
+                }
+              },
+              "4bit_chaos_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    66.0,
+                    91.66666666666667,
+                    85.33333333333333
+                  ],
+                  "val_mean": 81.0,
+                  "val_sd": 13.370780746754386,
+                  "obj": 77.6573048133114
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    71.0,
+                    92.33333333333333,
+                    82.66666666666667
+                  ],
+                  "val_mean": 82.0,
+                  "val_sd": 10.682280239308042,
+                  "obj": 79.32942994017299
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    75.33333333333333,
+                    90.0,
+                    84.0
+                  ],
+                  "val_mean": 83.1111111111111,
+                  "val_sd": 7.373626676905362,
+                  "obj": 81.26770444188476
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    77.33333333333333,
+                    91.0,
+                    83.33333333333333
+                  ],
+                  "val_mean": 83.88888888888887,
+                  "val_sd": 6.850250063021492,
+                  "obj": 82.17632637313349
+                }
+              }
+            }
+          }
+        },
+        "R6_TNN_VII_4BitDelay_ChaosSR": {
+          "best_lr": 0.003,
+          "best_sigma0": 0.7,
+          "best_dither_sigma": 0.45,
+          "params": 23986,
+          "macs": 62337742.0,
+          "dither_val": {
+            "dither_grid": [
+              0.08,
+              0.16,
+              0.28,
+              0.45
+            ],
+            "nodither_val_mean": 79.44444444444444,
+            "nodither_val_sd": 13.732901827093665,
+            "best_dither_r5_gaussian": 0.16,
+            "best_dither_r6_chaos": 0.45,
+            "sweep": {
+              "4bit_gaussian_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    69.33333333333333,
+                    91.0,
+                    81.66666666666667
+                  ],
+                  "val_mean": 80.66666666666667,
+                  "val_sd": 10.867893591267407,
+                  "obj": 77.94969326884981
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    77.33333333333333,
+                    89.66666666666667,
+                    83.0
+                  ],
+                  "val_mean": 83.33333333333333,
+                  "val_sd": 6.173419725817383,
+                  "obj": 81.78997840187898
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    74.33333333333333,
+                    89.66666666666667,
+                    85.0
+                  ],
+                  "val_mean": 83.0,
+                  "val_sd": 7.859884081701069,
+                  "obj": 81.03502897957473
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    73.0,
+                    87.0,
+                    82.33333333333333
+                  ],
+                  "val_mean": 80.77777777777777,
+                  "val_sd": 7.128451081042417,
+                  "obj": 78.99566500751716
+                }
+              },
+              "4bit_chaos_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    66.0,
+                    91.66666666666667,
+                    85.33333333333333
+                  ],
+                  "val_mean": 81.0,
+                  "val_sd": 13.370780746754386,
+                  "obj": 77.6573048133114
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    71.0,
+                    92.33333333333333,
+                    82.66666666666667
+                  ],
+                  "val_mean": 82.0,
+                  "val_sd": 10.682280239308042,
+                  "obj": 79.32942994017299
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    75.33333333333333,
+                    90.0,
+                    84.0
+                  ],
+                  "val_mean": 83.1111111111111,
+                  "val_sd": 7.373626676905362,
+                  "obj": 81.26770444188476
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    77.33333333333333,
+                    91.0,
+                    83.33333333333333
+                  ],
+                  "val_mean": 83.88888888888887,
+                  "val_sd": 6.850250063021492,
+                  "obj": 82.17632637313349
+                }
+              }
+            }
+          }
+        }
+      },
+      "per_seed": {
+        "R1_IsoMAC_Causal_Transformer": {
+          "intact": [
+            95.33333333333333,
+            95.0,
+            95.66666666666667,
+            97.66666666666667,
+            95.66666666666667,
+            94.66666666666667,
+            95.33333333333333,
+            93.0,
+            96.0,
+            97.33333333333333
+          ],
+          "lesion30": [
+            18.466666666666665,
+            22.46666666666667,
+            22.066666666666666,
+            31.866666666666667,
+            21.53333333333333,
+            13.933333333333334,
+            15.733333333333334,
+            24.0,
+            15.4,
+            29.8
+          ],
+          "drop_l30": [
+            76.86666666666666,
+            72.53333333333333,
+            73.60000000000001,
+            65.80000000000001,
+            74.13333333333334,
+            80.73333333333333,
+            79.6,
+            69.0,
+            80.6,
+            67.53333333333333
+          ]
+        },
+        "R2_MultiTap_Delay_GRU": {
+          "intact": [
+            97.66666666666667,
+            96.33333333333333,
+            97.0,
+            97.66666666666667,
+            98.33333333333333,
+            98.33333333333333,
+            97.66666666666667,
+            98.33333333333333,
+            97.0,
+            97.0
+          ],
+          "lesion30": [
+            45.39999999999999,
+            49.06666666666667,
+            50.4,
+            63.866666666666674,
+            66.0,
+            43.266666666666666,
+            50.46666666666667,
+            69.53333333333333,
+            38.53333333333333,
+            55.866666666666674
+          ],
+          "drop_l30": [
+            52.26666666666668,
+            47.26666666666666,
+            46.6,
+            33.8,
+            32.33333333333333,
+            55.06666666666666,
+            47.2,
+            28.799999999999997,
+            58.46666666666667,
+            41.133333333333326
+          ]
+        },
+        "R3_TNN_VII_FP32": {
+          "intact": [
+            89.66666666666667,
+            85.33333333333333,
+            89.66666666666667,
+            23.333333333333332,
+            67.33333333333333,
+            91.66666666666667,
+            84.0,
+            91.33333333333333,
+            27.333333333333332,
+            88.0
+          ],
+          "lesion30": [
+            62.46666666666666,
+            72.0,
+            71.13333333333333,
+            21.266666666666666,
+            55.4,
+            47.8,
+            44.86666666666667,
+            74.06666666666666,
+            25.933333333333337,
+            57.66666666666667
+          ],
+          "drop_l30": [
+            27.20000000000001,
+            13.333333333333329,
+            18.533333333333346,
+            2.0666666666666664,
+            11.93333333333333,
+            43.866666666666674,
+            39.13333333333333,
+            17.266666666666666,
+            1.399999999999995,
+            30.33333333333333
+          ]
+        },
+        "R4_TNN_VII_4BitDelay_NoDither": {
+          "intact": [
+            67.33333333333333,
+            83.33333333333333,
+            77.0,
+            15.0,
+            58.333333333333336,
+            84.33333333333333,
+            73.0,
+            77.33333333333333,
+            27.333333333333332,
+            78.0
+          ],
+          "lesion30": [
+            54.4,
+            70.33333333333334,
+            63.133333333333326,
+            18.066666666666666,
+            45.13333333333333,
+            46.666666666666664,
+            38.46666666666667,
+            60.26666666666667,
+            23.0,
+            57.6
+          ],
+          "drop_l30": [
+            12.93333333333333,
+            12.999999999999986,
+            13.866666666666674,
+            -3.0666666666666664,
+            13.200000000000003,
+            37.666666666666664,
+            34.53333333333333,
+            17.066666666666656,
+            4.333333333333332,
+            20.4
+          ]
+        },
+        "R5_TNN_VII_4BitDelay_GaussianSR": {
+          "intact": [
+            79.66666666666667,
+            85.33333333333333,
+            84.33333333333333,
+            20.333333333333332,
+            64.0,
+            82.0,
+            77.0,
+            73.0,
+            18.666666666666668,
+            80.0
+          ],
+          "lesion30": [
+            59.33333333333333,
+            68.46666666666667,
+            64.93333333333332,
+            20.2,
+            49.93333333333333,
+            49.46666666666667,
+            41.8,
+            60.266666666666666,
+            19.0,
+            61.06666666666666
+          ],
+          "drop_l30": [
+            20.333333333333343,
+            16.86666666666666,
+            19.400000000000006,
+            0.13333333333333286,
+            14.06666666666667,
+            32.53333333333333,
+            35.2,
+            12.733333333333334,
+            -0.33333333333333215,
+            18.933333333333337
+          ]
+        },
+        "R6_TNN_VII_4BitDelay_ChaosSR": {
+          "intact": [
+            77.33333333333333,
+            86.0,
+            86.33333333333333,
+            18.0,
+            65.0,
+            84.33333333333333,
+            78.66666666666667,
+            73.66666666666667,
+            21.0,
+            82.66666666666667
+          ],
+          "lesion30": [
+            58.26666666666667,
+            69.53333333333333,
+            64.6,
+            18.533333333333335,
+            52.333333333333336,
+            48.39999999999999,
+            40.93333333333333,
+            59.8,
+            18.666666666666664,
+            58.93333333333334
+          ],
+          "drop_l30": [
+            19.066666666666656,
+            16.46666666666667,
+            21.733333333333334,
+            -0.533333333333335,
+            12.666666666666664,
+            35.93333333333334,
+            37.73333333333334,
+            13.866666666666674,
+            2.3333333333333357,
+            23.733333333333334
+          ]
+        }
+      },
+      "desc": {
+        "R1_IsoMAC_Causal_Transformer": {
+          "intact": {
+            "n": 10,
+            "mean": 95.56666666666666,
+            "sd": 1.315153842571138,
+            "median": 95.5,
+            "iqr": 0.8333333333333428,
+            "min": 93.0,
+            "max": 97.66666666666667
+          },
+          "lesion30": {
+            "n": 10,
+            "mean": 21.526666666666667,
+            "sd": 5.970085922826064,
+            "median": 21.799999999999997,
+            "iqr": 7.199999999999999,
+            "min": 13.933333333333334,
+            "max": 31.866666666666667
+          },
+          "drop_l30": {
+            "n": 10,
+            "mean": 74.03999999999999,
+            "sd": 5.424698887928373,
+            "median": 73.86666666666667,
+            "iqr": 9.033333333333331,
+            "min": 65.80000000000001,
+            "max": 80.73333333333333
+          }
+        },
+        "R2_MultiTap_Delay_GRU": {
+          "intact": {
+            "n": 10,
+            "mean": 97.53333333333333,
+            "sd": 0.6885303726590957,
+            "median": 97.66666666666667,
+            "iqr": 1.1666666666666572,
+            "min": 96.33333333333333,
+            "max": 98.33333333333333
+          },
+          "lesion30": {
+            "n": 10,
+            "mean": 53.239999999999995,
+            "sd": 10.319929179582822,
+            "median": 50.43333333333334,
+            "iqr": 15.550000000000011,
+            "min": 38.53333333333333,
+            "max": 69.53333333333333
+          },
+          "drop_l30": {
+            "n": 10,
+            "mean": 44.29333333333333,
+            "sd": 10.03501031881709,
+            "median": 46.900000000000006,
+            "iqr": 15.383333333333347,
+            "min": 28.799999999999997,
+            "max": 58.46666666666667
+          }
+        },
+        "R3_TNN_VII_FP32": {
+          "intact": {
+            "n": 10,
+            "mean": 73.76666666666667,
+            "sd": 26.492510006032898,
+            "median": 86.66666666666666,
+            "iqr": 18.16666666666667,
+            "min": 23.333333333333332,
+            "max": 91.66666666666667
+          },
+          "lesion30": {
+            "n": 10,
+            "mean": 53.260000000000005,
+            "sd": 18.507961583472895,
+            "median": 56.53333333333333,
+            "iqr": 23.366666666666653,
+            "min": 21.266666666666666,
+            "max": 74.06666666666666
+          },
+          "drop_l30": {
+            "n": 10,
+            "mean": 20.50666666666667,
+            "sd": 14.447049337767949,
+            "median": 17.900000000000006,
+            "iqr": 17.266666666666666,
+            "min": 1.399999999999995,
+            "max": 43.866666666666674
+          }
+        },
+        "R4_TNN_VII_4BitDelay_NoDither": {
+          "intact": {
+            "n": 10,
+            "mean": 64.1,
+            "sd": 24.036006940205972,
+            "median": 75.0,
+            "iqr": 17.249999999999993,
+            "min": 15.0,
+            "max": 84.33333333333333
+          },
+          "lesion30": {
+            "n": 10,
+            "mean": 47.70666666666667,
+            "sd": 17.102341186927426,
+            "median": 50.53333333333333,
+            "iqr": 19.466666666666676,
+            "min": 18.066666666666666,
+            "max": 70.33333333333334
+          },
+          "drop_l30": {
+            "n": 10,
+            "mean": 16.393333333333334,
+            "sd": 12.303224509588262,
+            "median": 13.533333333333339,
+            "iqr": 6.616666666666669,
+            "min": -3.0666666666666664,
+            "max": 37.666666666666664
+          }
+        },
+        "R5_TNN_VII_4BitDelay_GaussianSR": {
+          "intact": {
+            "n": 10,
+            "mean": 66.43333333333332,
+            "sd": 25.48785719117107,
+            "median": 78.33333333333334,
+            "iqr": 15.25,
+            "min": 18.666666666666668,
+            "max": 85.33333333333333
+          },
+          "lesion30": {
+            "n": 10,
+            "mean": 49.446666666666665,
+            "sd": 17.61475391697413,
+            "median": 54.633333333333326,
+            "iqr": 17.14999999999999,
+            "min": 19.0,
+            "max": 68.46666666666667
+          },
+          "drop_l30": {
+            "n": 10,
+            "mean": 16.986666666666668,
+            "sd": 11.570494616869771,
+            "median": 17.9,
+            "iqr": 7.03333333333334,
+            "min": -0.33333333333333215,
+            "max": 35.2
+          }
+        },
+        "R6_TNN_VII_4BitDelay_ChaosSR": {
+          "intact": {
+            "n": 10,
+            "mean": 67.29999999999998,
+            "sd": 26.008759208304333,
+            "median": 78.0,
+            "iqr": 16.749999999999986,
+            "min": 18.0,
+            "max": 86.33333333333333
+          },
+          "lesion30": {
+            "n": 10,
+            "mean": 49.0,
+            "sd": 17.92276984766433,
+            "median": 55.300000000000004,
+            "iqr": 16.78333333333333,
+            "min": 18.533333333333335,
+            "max": 69.53333333333333
+          },
+          "drop_l30": {
+            "n": 10,
+            "mean": 18.3,
+            "sd": 12.449294689724594,
+            "median": 17.766666666666662,
+            "iqr": 10.266666666666667,
+            "min": -0.533333333333335,
+            "max": 37.73333333333334
+          }
+        }
+      },
+      "tests": {
+        "arch": {
+          "intact": {
+            "R3_TNN_VII_FP32__vs__R1_IsoMAC_Causal_Transformer": {
+              "n": 10,
+              "mean_a": 73.76666666666667,
+              "sd_a": 26.492510006032898,
+              "median_a": 86.66666666666666,
+              "iqr_a": 18.16666666666667,
+              "mean_b": 95.56666666666666,
+              "sd_b": 1.315153842571138,
+              "median_b": 95.5,
+              "iqr_b": 0.8333333333333428,
+              "mean_diff": -21.8,
+              "sd_diff": 27.243393128166005,
+              "ci95": [
+                -41.28874941678884,
+                -2.3112505832111623
+              ],
+              "t_stat": -2.5304356424089627,
+              "p_t": 0.03221233836637464,
+              "p_wilcoxon": 0.001953125,
+              "cohen_dz": -0.8001940102483686,
+              "p_tost": 0.9805153171224552,
+              "equiv_margin": 1.0,
+              "wins_a": 0,
+              "wins_b": 10,
+              "ties": 0,
+              "sd_ratio": 20.144038779706406,
+              "r_uv": 0.9965858180982644,
+              "t_pm": 34.140696530503895,
+              "p_pm": 5.920307354109943e-10,
+              "label": "R3 vs R1",
+              "a": "R3_TNN_VII_FP32",
+              "b": "R1_IsoMAC_Causal_Transformer",
+              "p_holm": 0.038641205734914245,
+              "p_pm_holm": 1.776092206232983e-09
+            },
+            "R3_TNN_VII_FP32__vs__R2_MultiTap_Delay_GRU": {
+              "n": 10,
+              "mean_a": 73.76666666666667,
+              "sd_a": 26.492510006032898,
+              "median_a": 86.66666666666666,
+              "iqr_a": 18.16666666666667,
+              "mean_b": 97.53333333333333,
+              "sd_b": 0.6885303726590957,
+              "median_b": 97.66666666666667,
+              "iqr_b": 1.1666666666666572,
+              "mean_diff": -23.76666666666667,
+              "sd_diff": 26.439331905419593,
+              "ci95": [
+                -42.68022533492643,
+                -4.853107998406909
+              ],
+              "t_stat": -2.842613396039054,
+              "p_t": 0.019320602867457123,
+              "p_wilcoxon": 0.001953125,
+              "cohen_dz": -0.8989132838789669,
+              "p_tost": 0.9882540786107743,
+              "equiv_margin": 1.0,
+              "wins_a": 0,
+              "wins_b": 10,
+              "ties": 0,
+              "sd_ratio": 38.476893769724576,
+              "r_uv": 0.9986609406656739,
+              "t_pm": 54.600118400437026,
+              "p_pm": 1.4043627955309719e-11,
+              "label": "R3 vs R2",
+              "a": "R3_TNN_VII_FP32",
+              "b": "R2_MultiTap_Delay_GRU",
+              "p_holm": 0.038641205734914245,
+              "p_pm_holm": 7.02181397765486e-11
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R1_IsoMAC_Causal_Transformer": {
+              "n": 10,
+              "mean_a": 67.29999999999998,
+              "sd_a": 26.008759208304333,
+              "median_a": 78.0,
+              "iqr_a": 16.749999999999986,
+              "mean_b": 95.56666666666666,
+              "sd_b": 1.315153842571138,
+              "median_b": 95.5,
+              "iqr_b": 0.8333333333333428,
+              "mean_diff": -28.266666666666662,
+              "sd_diff": 26.641098853991515,
+              "ci95": [
+                -47.32456071498754,
+                -9.208772618345783
+              ],
+              "t_stat": -3.3552312919717924,
+              "p_t": 0.008452965874847387,
+              "p_wilcoxon": 0.001953125,
+              "cohen_dz": -1.0610172959300286,
+              "p_tost": 0.9948923897001405,
+              "equiv_margin": 1.0,
+              "wins_a": 0,
+              "wins_b": 10,
+              "ties": 0,
+              "sd_ratio": 19.77621048306939,
+              "r_uv": 0.995978471496469,
+              "t_pm": 31.44281660342272,
+              "p_pm": 1.138794294185949e-09,
+              "label": "R6 vs R1",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R1_IsoMAC_Causal_Transformer",
+              "p_holm": 0.02535889762454216,
+              "p_pm_holm": 2.277588588371898e-09
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R2_MultiTap_Delay_GRU": {
+              "n": 10,
+              "mean_a": 67.29999999999998,
+              "sd_a": 26.008759208304333,
+              "median_a": 78.0,
+              "iqr_a": 16.749999999999986,
+              "mean_b": 97.53333333333333,
+              "sd_b": 0.6885303726590957,
+              "median_b": 97.66666666666667,
+              "iqr_b": 1.1666666666666572,
+              "mean_diff": -30.23333333333333,
+              "sd_diff": 26.0303953385553,
+              "ci95": [
+                -48.85435640437556,
+                -11.612310262291103
+              ],
+              "t_stat": -3.672867559211269,
+              "p_t": 0.0051319488240546855,
+              "p_wilcoxon": 0.001953125,
+              "cohen_dz": -1.1614627031250957,
+              "p_tost": 0.9968987844421182,
+              "equiv_margin": 1.0,
+              "wins_a": 0,
+              "wins_b": 10,
+              "ties": 0,
+              "sd_ratio": 37.774309225980595,
+              "r_uv": 0.9985998031486804,
+              "t_pm": 53.392345681878936,
+              "p_pm": 1.6788215659264814e-11,
+              "label": "R6 vs R2",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R2_MultiTap_Delay_GRU",
+              "p_holm": 0.020527795296218742,
+              "p_pm_holm": 7.02181397765486e-11
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R3_TNN_VII_FP32": {
+              "n": 10,
+              "mean_a": 67.29999999999998,
+              "sd_a": 26.008759208304333,
+              "median_a": 78.0,
+              "iqr_a": 16.749999999999986,
+              "mean_b": 73.76666666666667,
+              "sd_b": 26.492510006032898,
+              "median_b": 86.66666666666666,
+              "iqr_b": 18.16666666666667,
+              "mean_diff": -6.466666666666666,
+              "sd_diff": 5.18830593917885,
+              "ci95": [
+                -10.178157150638576,
+                -2.7551761826947554
+              ],
+              "t_stat": -3.9414398024091915,
+              "p_t": 0.0033985319983015684,
+              "p_wilcoxon": 0.00390625,
+              "cohen_dz": -1.2463927036057054,
+              "p_tost": 0.9956140143134067,
+              "equiv_margin": 1.0,
+              "wins_a": 1,
+              "wins_b": 9,
+              "ties": 0,
+              "sd_ratio": 0.9817400919120761,
+              "r_uv": -0.09369330479590297,
+              "t_pm": -0.26617556245995183,
+              "p_pm": 0.7968356155501297,
+              "label": "R6 vs R3",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R3_TNN_VII_FP32",
+              "p_holm": 0.01699265999150784,
+              "p_pm_holm": 0.7968356155501297
+            }
+          },
+          "lesion30": {
+            "R3_TNN_VII_FP32__vs__R1_IsoMAC_Causal_Transformer": {
+              "n": 10,
+              "mean_a": 53.260000000000005,
+              "sd_a": 18.507961583472895,
+              "median_a": 56.53333333333333,
+              "iqr_a": 23.366666666666653,
+              "mean_b": 21.526666666666667,
+              "sd_b": 5.970085922826064,
+              "median_b": 21.799999999999997,
+              "iqr_b": 7.199999999999999,
+              "mean_diff": 31.73333333333333,
+              "sd_diff": 19.368448314809754,
+              "ci95": [
+                17.877980073055948,
+                45.58868659361072
+              ],
+              "t_stat": 5.181086757783583,
+              "p_t": 0.0005785073973527012,
+              "p_wilcoxon": 0.005859375,
+              "cohen_dz": 1.6384034909533243,
+              "p_tost": 0.9996393846349106,
+              "equiv_margin": 1.0,
+              "wins_a": 9,
+              "wins_b": 1,
+              "ties": 0,
+              "sd_ratio": 3.1001164510395802,
+              "r_uv": 0.8115378010937766,
+              "t_pm": 3.9284200593408474,
+              "p_pm": 0.004366373261662192,
+              "label": "R3 vs R1",
+              "a": "R3_TNN_VII_FP32",
+              "b": "R1_IsoMAC_Causal_Transformer",
+              "p_holm": 0.002892536986763506,
+              "p_pm_holm": 0.02183186630831096
+            },
+            "R3_TNN_VII_FP32__vs__R2_MultiTap_Delay_GRU": {
+              "n": 10,
+              "mean_a": 53.260000000000005,
+              "sd_a": 18.507961583472895,
+              "median_a": 56.53333333333333,
+              "iqr_a": 23.366666666666653,
+              "mean_b": 53.239999999999995,
+              "sd_b": 10.319929179582822,
+              "median_b": 50.43333333333334,
+              "iqr_b": 15.550000000000011,
+              "mean_diff": 0.01999999999999815,
+              "sd_diff": 19.461238461853753,
+              "ci95": [
+                -13.901731332772984,
+                13.94173133277298
+              ],
+              "t_stat": 0.0032498216044847426,
+              "p_t": 0.9974779164724089,
+              "p_wilcoxon": 0.826171875,
+              "cohen_dz": 0.0010276838259394658,
+              "p_tost": 0.43849753222836874,
+              "equiv_margin": 1.0,
+              "wins_a": 6,
+              "wins_b": 4,
+              "ties": 0,
+              "sd_ratio": 1.7934194374210881,
+              "r_uv": 0.5322201468648121,
+              "t_pm": 1.778095009830309,
+              "p_pm": 0.11327919315985312,
+              "label": "R3 vs R2",
+              "a": "R3_TNN_VII_FP32",
+              "b": "R2_MultiTap_Delay_GRU",
+              "p_holm": 1.0,
+              "p_pm_holm": 0.33983757947955934
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R1_IsoMAC_Causal_Transformer": {
+              "n": 10,
+              "mean_a": 49.0,
+              "sd_a": 17.92276984766433,
+              "median_a": 55.300000000000004,
+              "iqr_a": 16.78333333333333,
+              "mean_b": 21.526666666666667,
+              "sd_b": 5.970085922826064,
+              "median_b": 21.799999999999997,
+              "iqr_b": 7.199999999999999,
+              "mean_diff": 27.47333333333333,
+              "sd_diff": 18.711334123769955,
+              "ci95": [
+                14.088051247639207,
+                40.85861541902745
+              ],
+              "t_stat": 4.643084649960548,
+              "p_t": 0.001213945888039304,
+              "p_wilcoxon": 0.005859375,
+              "cohen_dz": 1.4682722862840958,
+              "p_tost": 0.9992272269684447,
+              "equiv_margin": 1.0,
+              "wins_a": 9,
+              "wins_b": 1,
+              "ties": 0,
+              "sd_ratio": 3.0020957954957233,
+              "r_uv": 0.8003946070765656,
+              "t_pm": 3.776410184118876,
+              "p_pm": 0.005415832243631198,
+              "label": "R6 vs R1",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R1_IsoMAC_Causal_Transformer",
+              "p_holm": 0.004855783552157216,
+              "p_pm_holm": 0.02183186630831096
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R2_MultiTap_Delay_GRU": {
+              "n": 10,
+              "mean_a": 49.0,
+              "sd_a": 17.92276984766433,
+              "median_a": 55.300000000000004,
+              "iqr_a": 16.78333333333333,
+              "mean_b": 53.239999999999995,
+              "sd_b": 10.319929179582822,
+              "median_b": 50.43333333333334,
+              "iqr_b": 15.550000000000011,
+              "mean_diff": -4.240000000000002,
+              "sd_diff": 19.61929511324861,
+              "ci95": [
+                -18.274798249885688,
+                9.794798249885684
+              ],
+              "t_stat": -0.6834117740580639,
+              "p_t": 0.5115553000336226,
+              "p_wilcoxon": 0.76953125,
+              "cohen_dz": -0.2161137785799855,
+              "p_tost": 0.6929402977124488,
+              "equiv_margin": 1.0,
+              "wins_a": 5,
+              "wins_b": 5,
+              "ties": 0,
+              "sd_ratio": 1.7367144227232818,
+              "r_uv": 0.5045474680774992,
+              "t_pm": 1.6528865719677017,
+              "p_pm": 0.13695477199547265,
+              "label": "R6 vs R2",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R2_MultiTap_Delay_GRU",
+              "p_holm": 1.0,
+              "p_pm_holm": 0.33983757947955934
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R3_TNN_VII_FP32": {
+              "n": 10,
+              "mean_a": 49.0,
+              "sd_a": 17.92276984766433,
+              "median_a": 55.300000000000004,
+              "iqr_a": 16.78333333333333,
+              "mean_b": 53.260000000000005,
+              "sd_b": 18.507961583472895,
+              "median_b": 56.53333333333333,
+              "iqr_b": 23.366666666666653,
+              "mean_diff": -4.26,
+              "sd_diff": 4.416965049319903,
+              "ci95": [
+                -7.419706451540121,
+                -1.1002935484598781
+              ],
+              "t_stat": -3.049900255468746,
+              "p_t": 0.013795130193011287,
+              "p_wilcoxon": 0.009765625,
+              "cohen_dz": -0.9644631443610648,
+              "p_tost": 0.9777711002821712,
+              "equiv_margin": 1.0,
+              "wins_a": 2,
+              "wins_b": 8,
+              "ties": 0,
+              "sd_ratio": 0.9683816214352247,
+              "r_uv": -0.13345445734426417,
+              "t_pm": -0.38087313750243956,
+              "p_pm": 0.7132123790046874,
+              "label": "R6 vs R3",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R3_TNN_VII_FP32",
+              "p_holm": 0.04138539057903386,
+              "p_pm_holm": 0.7132123790046874
+            }
+          }
+        },
+        "quant": {
+          "intact": {
+            "R4_TNN_VII_4BitDelay_NoDither__vs__R3_TNN_VII_FP32": {
+              "n": 10,
+              "mean_a": 64.1,
+              "sd_a": 24.036006940205972,
+              "median_a": 75.0,
+              "iqr_a": 17.249999999999993,
+              "mean_b": 73.76666666666667,
+              "sd_b": 26.492510006032898,
+              "median_b": 86.66666666666666,
+              "iqr_b": 18.16666666666667,
+              "mean_diff": -9.666666666666668,
+              "sd_diff": 6.236095644623238,
+              "ci95": [
+                -14.12770075245171,
+                -5.205632580881625
+              ],
+              "t_stat": -4.901894677425395,
+              "p_t": 0.0008454351799520564,
+              "p_wilcoxon": 0.00390625,
+              "cohen_dz": -1.550115203092061,
+              "p_tost": 0.9991332925270522,
+              "equiv_margin": 1.0,
+              "wins_a": 0,
+              "wins_b": 9,
+              "ties": 1,
+              "sd_ratio": 0.9072755633472431,
+              "r_uv": -0.3964760846290868,
+              "t_pm": -1.2215127261495795,
+              "p_pm": 0.25666388143824126,
+              "label": "R4 - R3 (4b Drop)",
+              "a": "R4_TNN_VII_4BitDelay_NoDither",
+              "b": "R3_TNN_VII_FP32",
+              "p_holm": 0.0033817407198082254,
+              "p_pm_holm": 1.0
+            },
+            "R5_TNN_VII_4BitDelay_GaussianSR__vs__R4_TNN_VII_4BitDelay_NoDither": {
+              "n": 10,
+              "mean_a": 66.43333333333332,
+              "sd_a": 25.48785719117107,
+              "median_a": 78.33333333333334,
+              "iqr_a": 15.25,
+              "mean_b": 64.1,
+              "sd_b": 24.036006940205972,
+              "median_b": 75.0,
+              "iqr_b": 17.249999999999993,
+              "mean_diff": 2.333333333333335,
+              "sd_diff": 6.104036308809054,
+              "ci95": [
+                -2.033231194576797,
+                6.699897861243467
+              ],
+              "t_stat": 1.2088145450704006,
+              "p_t": 0.25753272249539433,
+              "p_wilcoxon": 0.310546875,
+              "cohen_dz": 0.382260723116273,
+              "p_tost": 0.7464278961980924,
+              "equiv_margin": 1.0,
+              "wins_a": 7,
+              "wins_b": 3,
+              "ties": 0,
+              "sd_ratio": 1.060403138282363,
+              "r_uv": 0.239573862874634,
+              "t_pm": 0.6979425982302901,
+              "p_pm": 0.504989687404354,
+              "label": "R5 - R4 (Gauss SR)",
+              "a": "R5_TNN_VII_4BitDelay_GaussianSR",
+              "b": "R4_TNN_VII_4BitDelay_NoDither",
+              "p_holm": 0.33570131211415005,
+              "p_pm_holm": 1.0
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R4_TNN_VII_4BitDelay_NoDither": {
+              "n": 10,
+              "mean_a": 67.29999999999998,
+              "sd_a": 26.008759208304333,
+              "median_a": 78.0,
+              "iqr_a": 16.749999999999986,
+              "mean_b": 64.1,
+              "sd_b": 24.036006940205972,
+              "median_b": 75.0,
+              "iqr_b": 17.249999999999993,
+              "mean_diff": 3.2000000000000015,
+              "sd_diff": 5.298963327451794,
+              "ci95": [
+                -0.5906500108715931,
+                6.990650010871596
+              ],
+              "t_stat": 1.909673248749404,
+              "p_t": 0.08850787354963732,
+              "p_wilcoxon": 0.12890625,
+              "cohen_dz": 0.6038917052741412,
+              "p_tost": 0.8891476237480062,
+              "equiv_margin": 1.0,
+              "wins_a": 7,
+              "wins_b": 2,
+              "ties": 1,
+              "sd_ratio": 1.0820748751240565,
+              "r_uv": 0.3741010710863471,
+              "t_pm": 1.1409654717793096,
+              "p_pm": 0.2868861219088408,
+              "label": "R6 - R4 (Chaos SR)",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R4_TNN_VII_4BitDelay_NoDither",
+              "p_holm": 0.265523620648912,
+              "p_pm_holm": 1.0
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R5_TNN_VII_4BitDelay_GaussianSR": {
+              "n": 10,
+              "mean_a": 67.29999999999998,
+              "sd_a": 26.008759208304333,
+              "median_a": 78.0,
+              "iqr_a": 16.749999999999986,
+              "mean_b": 66.43333333333332,
+              "sd_b": 25.48785719117107,
+              "median_b": 78.33333333333334,
+              "iqr_b": 15.25,
+              "mean_diff": 0.8666666666666671,
+              "sd_diff": 1.8270937592083987,
+              "ci95": [
+                -0.44035747187125795,
+                2.1736908052045925
+              ],
+              "t_stat": 1.4999999999999996,
+              "p_t": 0.16785065605707503,
+              "p_wilcoxon": 0.291015625,
+              "cohen_dz": 0.4743416490252567,
+              "p_tost": 0.4113272704135621,
+              "equiv_margin": 1.0,
+              "wins_a": 8,
+              "wins_b": 2,
+              "ties": 0,
+              "sd_ratio": 1.020437262074495,
+              "r_uv": 0.28526368089223253,
+              "t_pm": 0.8418261882354514,
+              "p_pm": 0.42433381315087604,
+              "label": "R6 - R5 (Chaos vs Gauss)",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R5_TNN_VII_4BitDelay_GaussianSR",
+              "p_holm": 0.33570131211415005,
+              "p_pm_holm": 1.0
+            }
+          },
+          "lesion30": {
+            "R4_TNN_VII_4BitDelay_NoDither__vs__R3_TNN_VII_FP32": {
+              "n": 10,
+              "mean_a": 47.70666666666667,
+              "sd_a": 17.102341186927426,
+              "median_a": 50.53333333333333,
+              "iqr_a": 19.466666666666676,
+              "mean_b": 53.260000000000005,
+              "sd_b": 18.507961583472895,
+              "median_b": 56.53333333333333,
+              "iqr_b": 23.366666666666653,
+              "mean_diff": -5.553333333333331,
+              "sd_diff": 4.476997450617935,
+              "ci95": [
+                -8.755984377725063,
+                -2.3506822889415995
+              ],
+              "t_stat": -3.9225356130244218,
+              "p_t": 0.0034974692245977705,
+              "p_wilcoxon": 0.001953125,
+              "cohen_dz": -1.2404146740282007,
+              "p_tost": 0.994723231310259,
+              "equiv_margin": 1.0,
+              "wins_a": 0,
+              "wins_b": 10,
+              "ties": 0,
+              "sd_ratio": 0.924053203254936,
+              "r_uv": -0.31622584323826175,
+              "t_pm": -0.9428026720128114,
+              "p_pm": 0.373377983639435,
+              "label": "R4 - R3 (4b Drop)",
+              "a": "R4_TNN_VII_4BitDelay_NoDither",
+              "b": "R3_TNN_VII_FP32",
+              "p_holm": 0.013989876898391082,
+              "p_pm_holm": 1.0
+            },
+            "R5_TNN_VII_4BitDelay_GaussianSR__vs__R4_TNN_VII_4BitDelay_NoDither": {
+              "n": 10,
+              "mean_a": 49.446666666666665,
+              "sd_a": 17.61475391697413,
+              "median_a": 54.633333333333326,
+              "iqr_a": 17.14999999999999,
+              "mean_b": 47.70666666666667,
+              "sd_b": 17.102341186927426,
+              "median_b": 50.53333333333333,
+              "iqr_b": 19.466666666666676,
+              "mean_diff": 1.739999999999997,
+              "sd_diff": 2.89340672376626,
+              "ci95": [
+                -0.3298184816792942,
+                3.8098184816792884
+              ],
+              "t_stat": 1.9016901714843297,
+              "p_t": 0.08964547508929223,
+              "p_wilcoxon": 0.130859375,
+              "cohen_dz": 0.6013672345846669,
+              "p_tost": 0.78024706638599,
+              "equiv_margin": 1.0,
+              "wins_a": 7,
+              "wins_b": 2,
+              "ties": 1,
+              "sd_ratio": 1.0299615546460026,
+              "r_uv": 0.177695468172227,
+              "t_pm": 0.5107266282602234,
+              "p_pm": 0.6233341260414217,
+              "label": "R5 - R4 (Gauss SR)",
+              "a": "R5_TNN_VII_4BitDelay_GaussianSR",
+              "b": "R4_TNN_VII_4BitDelay_NoDither",
+              "p_holm": 0.2689364252678767,
+              "p_pm_holm": 1.0
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R4_TNN_VII_4BitDelay_NoDither": {
+              "n": 10,
+              "mean_a": 49.0,
+              "sd_a": 17.92276984766433,
+              "median_a": 55.300000000000004,
+              "iqr_a": 16.78333333333333,
+              "mean_b": 47.70666666666667,
+              "sd_b": 17.102341186927426,
+              "median_b": 50.53333333333333,
+              "iqr_b": 19.466666666666676,
+              "mean_diff": 1.2933333333333317,
+              "sd_diff": 3.0356238807993043,
+              "ci95": [
+                -0.878221173779576,
+                3.4648878404462393
+              ],
+              "t_stat": 1.347294417144393,
+              "p_t": 0.21082279272768306,
+              "p_wilcoxon": 0.193359375,
+              "cohen_dz": 0.4260519037005291,
+              "p_tost": 0.6165599133708121,
+              "equiv_margin": 1.0,
+              "wins_a": 7,
+              "wins_b": 3,
+              "ties": 0,
+              "sd_ratio": 1.0479717163731956,
+              "r_uv": 0.2712127772465553,
+              "t_pm": 0.7969767275670793,
+              "p_pm": 0.4484691805565829,
+              "label": "R6 - R4 (Chaos SR)",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R4_TNN_VII_4BitDelay_NoDither",
+              "p_holm": 0.4216455854553661,
+              "p_pm_holm": 1.0
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R5_TNN_VII_4BitDelay_GaussianSR": {
+              "n": 10,
+              "mean_a": 49.0,
+              "sd_a": 17.92276984766433,
+              "median_a": 55.300000000000004,
+              "iqr_a": 16.78333333333333,
+              "mean_b": 49.446666666666665,
+              "sd_b": 17.61475391697413,
+              "median_b": 54.633333333333326,
+              "iqr_b": 17.14999999999999,
+              "mean_diff": -0.44666666666666544,
+              "sd_diff": 1.3206994031876615,
+              "ci95": [
+                -1.391438105471638,
+                0.4981047721383073
+              ],
+              "t_stat": -1.0694969787467745,
+              "p_t": 0.3126893123976769,
+              "p_wilcoxon": 0.275390625,
+              "cohen_dz": -0.33820464035085007,
+              "p_tost": 0.10892792532513502,
+              "equiv_margin": 1.0,
+              "wins_a": 2,
+              "wins_b": 8,
+              "ties": 0,
+              "sd_ratio": 1.0174862465943044,
+              "r_uv": 0.23337427292416907,
+              "t_pm": 0.6788265720235538,
+              "p_pm": 0.5164009596690096,
+              "label": "R6 - R5 (Chaos vs Gauss)",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R5_TNN_VII_4BitDelay_GaussianSR",
+              "p_holm": 0.4216455854553661,
+              "p_pm_holm": 1.0
+            }
+          }
+        }
+      }
+    },
+    "RB": {
+      "T": 128,
+      "l_buf": 32,
+      "hparams": {
+        "R1_IsoMAC_Causal_Transformer": {
+          "best_lr": 0.001,
+          "best_sigma0": 0.0,
+          "best_dither_sigma": 0.0,
+          "params": 23988,
+          "macs": 45178580.0,
+          "dither_val": null
+        },
+        "R2_MultiTap_Delay_GRU": {
+          "best_lr": 0.003,
+          "best_sigma0": 0.0,
+          "best_dither_sigma": 0.0,
+          "params": 23994,
+          "macs": 2663815.0,
+          "dither_val": null
+        },
+        "R3_TNN_VII_FP32": {
+          "best_lr": 0.01,
+          "best_sigma0": 0.15,
+          "best_dither_sigma": 0.0,
+          "params": 23964,
+          "macs": 40729978.0,
+          "dither_val": {
+            "dither_grid": [
+              0.08,
+              0.16,
+              0.28,
+              0.45
+            ],
+            "nodither_val_mean": 97.0,
+            "nodither_val_sd": 0.0,
+            "best_dither_r5_gaussian": 0.08,
+            "best_dither_r6_chaos": 0.16,
+            "sweep": {
+              "4bit_gaussian_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    97.0,
+                    97.66666666666667,
+                    97.0
+                  ],
+                  "val_mean": 97.22222222222223,
+                  "val_sd": 0.38490017945975324,
+                  "obj": 97.12599717735729
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    97.0,
+                    97.0,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.1111111111111,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 97.06299858867864
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    97.0,
+                    96.66666666666667,
+                    97.0
+                  ],
+                  "val_mean": 96.8888888888889,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 96.84077636645644
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    97.0,
+                    97.0,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.1111111111111,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 97.06299858867864
+                }
+              },
+              "4bit_chaos_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    97.0,
+                    97.33333333333333,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.22222222222221,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 97.17410969978975
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    97.0,
+                    98.0,
+                    97.0
+                  ],
+                  "val_mean": 97.33333333333333,
+                  "val_sd": 0.5773502691896257,
+                  "obj": 97.18899576603592
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    96.33333333333333,
+                    97.33333333333333,
+                    96.66666666666667
+                  ],
+                  "val_mean": 96.77777777777777,
+                  "val_sd": 0.5091750772173145,
+                  "obj": 96.65048400847344
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    96.66666666666667,
+                    97.33333333333333,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.1111111111111,
+                  "val_sd": 0.38490017945974503,
+                  "obj": 97.01488606624616
+                }
+              }
+            }
+          }
+        },
+        "R4_TNN_VII_4BitDelay_NoDither": {
+          "best_lr": 0.01,
+          "best_sigma0": 0.15,
+          "best_dither_sigma": 0.0,
+          "params": 23964,
+          "macs": 40729978.0,
+          "dither_val": {
+            "dither_grid": [
+              0.08,
+              0.16,
+              0.28,
+              0.45
+            ],
+            "nodither_val_mean": 97.0,
+            "nodither_val_sd": 0.0,
+            "best_dither_r5_gaussian": 0.08,
+            "best_dither_r6_chaos": 0.16,
+            "sweep": {
+              "4bit_gaussian_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    97.0,
+                    97.66666666666667,
+                    97.0
+                  ],
+                  "val_mean": 97.22222222222223,
+                  "val_sd": 0.38490017945975324,
+                  "obj": 97.12599717735729
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    97.0,
+                    97.0,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.1111111111111,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 97.06299858867864
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    97.0,
+                    96.66666666666667,
+                    97.0
+                  ],
+                  "val_mean": 96.8888888888889,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 96.84077636645644
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    97.0,
+                    97.0,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.1111111111111,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 97.06299858867864
+                }
+              },
+              "4bit_chaos_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    97.0,
+                    97.33333333333333,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.22222222222221,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 97.17410969978975
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    97.0,
+                    98.0,
+                    97.0
+                  ],
+                  "val_mean": 97.33333333333333,
+                  "val_sd": 0.5773502691896257,
+                  "obj": 97.18899576603592
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    96.33333333333333,
+                    97.33333333333333,
+                    96.66666666666667
+                  ],
+                  "val_mean": 96.77777777777777,
+                  "val_sd": 0.5091750772173145,
+                  "obj": 96.65048400847344
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    96.66666666666667,
+                    97.33333333333333,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.1111111111111,
+                  "val_sd": 0.38490017945974503,
+                  "obj": 97.01488606624616
+                }
+              }
+            }
+          }
+        },
+        "R5_TNN_VII_4BitDelay_GaussianSR": {
+          "best_lr": 0.01,
+          "best_sigma0": 0.15,
+          "best_dither_sigma": 0.08,
+          "params": 23964,
+          "macs": 40729978.0,
+          "dither_val": {
+            "dither_grid": [
+              0.08,
+              0.16,
+              0.28,
+              0.45
+            ],
+            "nodither_val_mean": 97.0,
+            "nodither_val_sd": 0.0,
+            "best_dither_r5_gaussian": 0.08,
+            "best_dither_r6_chaos": 0.16,
+            "sweep": {
+              "4bit_gaussian_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    97.0,
+                    97.66666666666667,
+                    97.0
+                  ],
+                  "val_mean": 97.22222222222223,
+                  "val_sd": 0.38490017945975324,
+                  "obj": 97.12599717735729
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    97.0,
+                    97.0,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.1111111111111,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 97.06299858867864
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    97.0,
+                    96.66666666666667,
+                    97.0
+                  ],
+                  "val_mean": 96.8888888888889,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 96.84077636645644
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    97.0,
+                    97.0,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.1111111111111,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 97.06299858867864
+                }
+              },
+              "4bit_chaos_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    97.0,
+                    97.33333333333333,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.22222222222221,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 97.17410969978975
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    97.0,
+                    98.0,
+                    97.0
+                  ],
+                  "val_mean": 97.33333333333333,
+                  "val_sd": 0.5773502691896257,
+                  "obj": 97.18899576603592
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    96.33333333333333,
+                    97.33333333333333,
+                    96.66666666666667
+                  ],
+                  "val_mean": 96.77777777777777,
+                  "val_sd": 0.5091750772173145,
+                  "obj": 96.65048400847344
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    96.66666666666667,
+                    97.33333333333333,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.1111111111111,
+                  "val_sd": 0.38490017945974503,
+                  "obj": 97.01488606624616
+                }
+              }
+            }
+          }
+        },
+        "R6_TNN_VII_4BitDelay_ChaosSR": {
+          "best_lr": 0.01,
+          "best_sigma0": 0.15,
+          "best_dither_sigma": 0.16,
+          "params": 23964,
+          "macs": 40729978.0,
+          "dither_val": {
+            "dither_grid": [
+              0.08,
+              0.16,
+              0.28,
+              0.45
+            ],
+            "nodither_val_mean": 97.0,
+            "nodither_val_sd": 0.0,
+            "best_dither_r5_gaussian": 0.08,
+            "best_dither_r6_chaos": 0.16,
+            "sweep": {
+              "4bit_gaussian_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    97.0,
+                    97.66666666666667,
+                    97.0
+                  ],
+                  "val_mean": 97.22222222222223,
+                  "val_sd": 0.38490017945975324,
+                  "obj": 97.12599717735729
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    97.0,
+                    97.0,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.1111111111111,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 97.06299858867864
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    97.0,
+                    96.66666666666667,
+                    97.0
+                  ],
+                  "val_mean": 96.8888888888889,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 96.84077636645644
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    97.0,
+                    97.0,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.1111111111111,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 97.06299858867864
+                }
+              },
+              "4bit_chaos_sr": {
+                "0.08": {
+                  "dither_sigma": 0.08,
+                  "val_scores": [
+                    97.0,
+                    97.33333333333333,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.22222222222221,
+                  "val_sd": 0.19245008972987251,
+                  "obj": 97.17410969978975
+                },
+                "0.16": {
+                  "dither_sigma": 0.16,
+                  "val_scores": [
+                    97.0,
+                    98.0,
+                    97.0
+                  ],
+                  "val_mean": 97.33333333333333,
+                  "val_sd": 0.5773502691896257,
+                  "obj": 97.18899576603592
+                },
+                "0.28": {
+                  "dither_sigma": 0.28,
+                  "val_scores": [
+                    96.33333333333333,
+                    97.33333333333333,
+                    96.66666666666667
+                  ],
+                  "val_mean": 96.77777777777777,
+                  "val_sd": 0.5091750772173145,
+                  "obj": 96.65048400847344
+                },
+                "0.45": {
+                  "dither_sigma": 0.45,
+                  "val_scores": [
+                    96.66666666666667,
+                    97.33333333333333,
+                    97.33333333333333
+                  ],
+                  "val_mean": 97.1111111111111,
+                  "val_sd": 0.38490017945974503,
+                  "obj": 97.01488606624616
+                }
+              }
+            }
+          }
+        }
+      },
+      "per_seed": {
+        "R1_IsoMAC_Causal_Transformer": {
+          "intact": [
+            99.0,
+            98.33333333333333,
+            97.33333333333333,
+            96.0,
+            97.0,
+            96.66666666666667,
+            97.33333333333333,
+            97.66666666666667,
+            99.0,
+            97.66666666666667
+          ],
+          "lesion30": [
+            45.06666666666667,
+            38.333333333333336,
+            44.46666666666666,
+            44.733333333333334,
+            40.46666666666667,
+            34.53333333333334,
+            32.93333333333333,
+            34.333333333333336,
+            39.06666666666666,
+            35.4
+          ],
+          "drop_l30": [
+            53.93333333333333,
+            59.99999999999999,
+            52.86666666666667,
+            51.266666666666666,
+            56.53333333333333,
+            62.13333333333333,
+            64.4,
+            63.333333333333336,
+            59.93333333333334,
+            62.26666666666667
+          ]
+        },
+        "R2_MultiTap_Delay_GRU": {
+          "intact": [
+            99.0,
+            98.33333333333333,
+            98.66666666666667,
+            99.0,
+            98.66666666666667,
+            99.0,
+            98.33333333333333,
+            98.66666666666667,
+            99.0,
+            99.0
+          ],
+          "lesion30": [
+            65.66666666666667,
+            80.8,
+            71.4,
+            56.133333333333326,
+            69.33333333333334,
+            82.26666666666667,
+            76.06666666666666,
+            66.4,
+            76.46666666666667,
+            75.26666666666667
+          ],
+          "drop_l30": [
+            33.33333333333333,
+            17.53333333333333,
+            27.266666666666666,
+            42.866666666666674,
+            29.33333333333333,
+            16.733333333333334,
+            22.266666666666666,
+            32.266666666666666,
+            22.53333333333333,
+            23.733333333333334
+          ]
+        },
+        "R3_TNN_VII_FP32": {
+          "intact": [
+            98.66666666666667,
+            13.0,
+            97.33333333333333,
+            98.66666666666667,
+            96.66666666666667,
+            97.66666666666667,
+            98.33333333333333,
+            98.0,
+            97.66666666666667,
+            97.66666666666667
+          ],
+          "lesion30": [
+            93.93333333333334,
+            11.666666666666668,
+            95.8,
+            96.93333333333334,
+            93.80000000000001,
+            97.86666666666666,
+            90.06666666666666,
+            96.66666666666666,
+            96.8,
+            94.4
+          ],
+          "drop_l30": [
+            4.733333333333334,
+            1.3333333333333321,
+            1.5333333333333314,
+            1.7333333333333343,
+            2.86666666666666,
+            -0.19999999999998863,
+            8.266666666666666,
+            1.3333333333333428,
+            0.8666666666666742,
+            3.2666666666666657
+          ]
+        },
+        "R4_TNN_VII_4BitDelay_NoDither": {
+          "intact": [
+            96.33333333333333,
+            15.333333333333334,
+            99.33333333333333,
+            97.66666666666667,
+            90.66666666666667,
+            98.0,
+            94.33333333333333,
+            97.66666666666667,
+            94.33333333333333,
+            97.66666666666667
+          ],
+          "lesion30": [
+            92.26666666666665,
+            13.333333333333334,
+            95.53333333333333,
+            96.4,
+            86.4,
+            97.66666666666667,
+            86.8,
+            96.0,
+            94.4,
+            93.8
+          ],
+          "drop_l30": [
+            4.066666666666677,
+            2.0,
+            3.799999999999997,
+            1.2666666666666657,
+            4.266666666666666,
+            0.3333333333333286,
+            7.533333333333331,
+            1.6666666666666714,
+            -0.06666666666667709,
+            3.8666666666666742
+          ]
+        },
+        "R5_TNN_VII_4BitDelay_GaussianSR": {
+          "intact": [
+            95.33333333333333,
+            16.333333333333332,
+            97.66666666666667,
+            98.33333333333333,
+            89.0,
+            97.66666666666667,
+            93.33333333333333,
+            97.33333333333333,
+            92.0,
+            97.66666666666667
+          ],
+          "lesion30": [
+            92.46666666666667,
+            12.933333333333332,
+            95.06666666666666,
+            96.46666666666667,
+            86.0,
+            97.26666666666667,
+            84.4,
+            95.80000000000001,
+            93.73333333333332,
+            94.4
+          ],
+          "drop_l30": [
+            2.86666666666666,
+            3.4000000000000004,
+            2.6000000000000085,
+            1.86666666666666,
+            3.0,
+            0.4000000000000057,
+            8.933333333333323,
+            1.5333333333333172,
+            -1.73333333333332,
+            3.2666666666666657
+          ]
+        },
+        "R6_TNN_VII_4BitDelay_ChaosSR": {
+          "intact": [
+            96.66666666666667,
+            14.666666666666666,
+            98.33333333333333,
+            97.0,
+            92.0,
+            98.33333333333333,
+            94.0,
+            97.33333333333333,
+            92.33333333333333,
+            97.33333333333333
+          ],
+          "lesion30": [
+            92.0,
+            13.0,
+            94.79999999999998,
+            96.73333333333332,
+            86.6,
+            97.33333333333333,
+            85.4,
+            96.13333333333334,
+            93.6,
+            93.93333333333332
+          ],
+          "drop_l30": [
+            4.666666666666671,
+            1.666666666666666,
+            3.5333333333333456,
+            0.26666666666667993,
+            5.400000000000006,
+            1.0,
+            8.599999999999994,
+            1.1999999999999886,
+            -1.2666666666666657,
+            3.4000000000000057
+          ]
+        }
+      },
+      "desc": {
+        "R1_IsoMAC_Causal_Transformer": {
+          "intact": {
+            "n": 10,
+            "mean": 97.6,
+            "sd": 0.9660917830792954,
+            "median": 97.5,
+            "iqr": 1.0833333333333286,
+            "min": 96.0,
+            "max": 99.0
+          },
+          "lesion30": {
+            "n": 10,
+            "mean": 38.93333333333333,
+            "sd": 4.63811370768679,
+            "median": 38.7,
+            "iqr": 8.716666666666661,
+            "min": 32.93333333333333,
+            "max": 45.06666666666667
+          },
+          "drop_l30": {
+            "n": 10,
+            "mean": 58.66666666666667,
+            "sd": 4.694730431788445,
+            "median": 59.96666666666667,
+            "iqr": 7.650000000000006,
+            "min": 51.266666666666666,
+            "max": 64.4
+          }
+        },
+        "R2_MultiTap_Delay_GRU": {
+          "intact": {
+            "n": 10,
+            "mean": 98.76666666666668,
+            "sd": 0.27442420078285595,
+            "median": 98.83333333333334,
+            "iqr": 0.3333333333333286,
+            "min": 98.33333333333333,
+            "max": 99.0
+          },
+          "lesion30": {
+            "n": 10,
+            "mean": 71.98,
+            "sd": 7.892991108697342,
+            "median": 73.33333333333334,
+            "iqr": 9.233333333333334,
+            "min": 56.133333333333326,
+            "max": 82.26666666666667
+          },
+          "drop_l30": {
+            "n": 10,
+            "mean": 26.78666666666667,
+            "sd": 7.977115416638422,
+            "median": 25.5,
+            "iqr": 9.2,
+            "min": 16.733333333333334,
+            "max": 42.866666666666674
+          }
+        },
+        "R3_TNN_VII_FP32": {
+          "intact": {
+            "n": 10,
+            "mean": 89.36666666666665,
+            "sd": 26.839463297977048,
+            "median": 97.66666666666667,
+            "iqr": 0.8333333333333428,
+            "min": 13.0,
+            "max": 98.66666666666667
+          },
+          "lesion30": {
+            "n": 10,
+            "mean": 86.79333333333332,
+            "sd": 26.49284925651439,
+            "median": 95.1,
+            "iqr": 2.933333333333323,
+            "min": 11.666666666666668,
+            "max": 97.86666666666666
+          },
+          "drop_l30": {
+            "n": 10,
+            "mean": 2.573333333333335,
+            "sd": 2.4292863352773835,
+            "median": 1.6333333333333329,
+            "iqr": 1.8333333333333295,
+            "min": -0.19999999999998863,
+            "max": 8.266666666666666
+          }
+        },
+        "R4_TNN_VII_4BitDelay_NoDither": {
+          "intact": {
+            "n": 10,
+            "mean": 88.13333333333333,
+            "sd": 25.703052612097398,
+            "median": 97.0,
+            "iqr": 3.333333333333343,
+            "min": 15.333333333333334,
+            "max": 99.33333333333333
+          },
+          "lesion30": {
+            "n": 10,
+            "mean": 85.25999999999999,
+            "sd": 25.563852759340374,
+            "median": 94.1,
+            "iqr": 7.716666666666669,
+            "min": 13.333333333333334,
+            "max": 97.66666666666667
+          },
+          "drop_l30": {
+            "n": 10,
+            "mean": 2.8733333333333335,
+            "sd": 2.280881354451921,
+            "median": 2.8999999999999986,
+            "iqr": 2.6500000000000092,
+            "min": -0.06666666666667709,
+            "max": 7.533333333333331
+          }
+        },
+        "R5_TNN_VII_4BitDelay_GaussianSR": {
+          "intact": {
+            "n": 10,
+            "mean": 87.46666666666667,
+            "sd": 25.180925565707053,
+            "median": 96.33333333333333,
+            "iqr": 5.333333333333343,
+            "min": 16.333333333333332,
+            "max": 98.33333333333333
+          },
+          "lesion30": {
+            "n": 10,
+            "mean": 84.85333333333334,
+            "sd": 25.636486344637117,
+            "median": 94.06666666666666,
+            "iqr": 8.0,
+            "min": 12.933333333333332,
+            "max": 97.26666666666667
+          },
+          "drop_l30": {
+            "n": 10,
+            "mean": 2.613333333333332,
+            "sd": 2.7227074397498363,
+            "median": 2.7333333333333343,
+            "iqr": 1.5833333333333464,
+            "min": -1.73333333333332,
+            "max": 8.933333333333323
+          }
+        },
+        "R6_TNN_VII_4BitDelay_ChaosSR": {
+          "intact": {
+            "n": 10,
+            "mean": 87.8,
+            "sd": 25.802765666675782,
+            "median": 96.83333333333334,
+            "iqr": 4.583333333333329,
+            "min": 14.666666666666666,
+            "max": 98.33333333333333
+          },
+          "lesion30": {
+            "n": 10,
+            "mean": 84.95333333333333,
+            "sd": 25.602161367092947,
+            "median": 93.76666666666665,
+            "iqr": 7.8500000000000085,
+            "min": 13.0,
+            "max": 97.33333333333333
+          },
+          "drop_l30": {
+            "n": 10,
+            "mean": 2.846666666666669,
+            "sd": 2.8829083394771944,
+            "median": 2.533333333333336,
+            "iqr": 3.333333333333343,
+            "min": -1.2666666666666657,
+            "max": 8.599999999999994
+          }
+        }
+      },
+      "tests": {
+        "arch": {
+          "intact": {
+            "R3_TNN_VII_FP32__vs__R1_IsoMAC_Causal_Transformer": {
+              "n": 10,
+              "mean_a": 89.36666666666665,
+              "sd_a": 26.839463297977048,
+              "median_a": 97.66666666666667,
+              "iqr_a": 0.8333333333333428,
+              "mean_b": 97.6,
+              "sd_b": 0.9660917830792954,
+              "median_b": 97.5,
+              "iqr_b": 1.0833333333333286,
+              "mean_diff": -8.23333333333333,
+              "sd_diff": 27.111133879771856,
+              "ci95": [
+                -27.627470183402583,
+                11.160803516735921
+              ],
+              "t_stat": -0.9603466304353165,
+              "p_t": 0.36196915061880186,
+              "p_wilcoxon": 1.0,
+              "cohen_dz": -0.30368826954435796,
+              "p_tost": 0.7896537215155341,
+              "equiv_margin": 1.0,
+              "wins_a": 4,
+              "wins_b": 4,
+              "ties": 2,
+              "sd_ratio": 27.78148387975069,
+              "r_uv": 0.9975926245886222,
+              "t_pm": 40.688609647526704,
+              "p_pm": 1.4652042612781163e-10,
+              "label": "R3 vs R1",
+              "a": "R3_TNN_VII_FP32",
+              "b": "R1_IsoMAC_Causal_Transformer",
+              "p_holm": 0.8372068285457208,
+              "p_pm_holm": 4.3956127838343493e-10
+            },
+            "R3_TNN_VII_FP32__vs__R2_MultiTap_Delay_GRU": {
+              "n": 10,
+              "mean_a": 89.36666666666665,
+              "sd_a": 26.839463297977048,
+              "median_a": 97.66666666666667,
+              "iqr_a": 0.8333333333333428,
+              "mean_b": 98.76666666666668,
+              "sd_b": 0.27442420078285595,
+              "median_b": 98.83333333333334,
+              "iqr_b": 0.3333333333333286,
+              "mean_diff": -9.399999999999999,
+              "sd_diff": 26.68739934783113,
+              "ci95": [
+                -28.491015426339718,
+                9.691015426339721
+              ],
+              "t_stat": -1.1138368942644288,
+              "p_t": 0.29421019198521914,
+              "p_wilcoxon": 0.00390625,
+              "cohen_dz": -0.35222615278037317,
+              "p_tost": 0.827212394567427,
+              "equiv_margin": 1.0,
+              "wins_a": 0,
+              "wins_b": 9,
+              "ties": 1,
+              "sd_ratio": 97.80282942033364,
+              "r_uv": 0.9998559374360382,
+              "t_pm": 166.61246801365306,
+              "p_pm": 1.8841155601448115e-15,
+              "label": "R3 vs R2",
+              "a": "R3_TNN_VII_FP32",
+              "b": "R2_MultiTap_Delay_GRU",
+              "p_holm": 0.8372068285457208,
+              "p_pm_holm": 9.420577800724057e-15
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R1_IsoMAC_Causal_Transformer": {
+              "n": 10,
+              "mean_a": 87.8,
+              "sd_a": 25.802765666675782,
+              "median_a": 96.83333333333334,
+              "iqr_a": 4.583333333333329,
+              "mean_b": 97.6,
+              "sd_b": 0.9660917830792954,
+              "median_b": 97.5,
+              "iqr_b": 1.0833333333333286,
+              "mean_diff": -9.8,
+              "sd_diff": 26.099619220532507,
+              "ci95": [
+                -28.470542853073947,
+                8.870542853073946
+              ],
+              "t_stat": -1.1873859464305943,
+              "p_t": 0.2654679172691923,
+              "p_wilcoxon": 0.125,
+              "cohen_dz": -0.37548440523953563,
+              "p_tost": 0.8429559018164494,
+              "equiv_margin": 1.0,
+              "wins_a": 3,
+              "wins_b": 7,
+              "ties": 0,
+              "sd_ratio": 26.708399883531488,
+              "r_uv": 0.9974352819743338,
+              "t_pm": 39.41609076319913,
+              "p_pm": 1.8871191152660048e-10,
+              "label": "R6 vs R1",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R1_IsoMAC_Causal_Transformer",
+              "p_holm": 0.8372068285457208,
+              "p_pm_holm": 4.3956127838343493e-10
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R2_MultiTap_Delay_GRU": {
+              "n": 10,
+              "mean_a": 87.8,
+              "sd_a": 25.802765666675782,
+              "median_a": 96.83333333333334,
+              "iqr_a": 4.583333333333329,
+              "mean_b": 98.76666666666668,
+              "sd_b": 0.27442420078285595,
+              "median_b": 98.83333333333334,
+              "iqr_b": 0.3333333333333286,
+              "mean_diff": -10.966666666666669,
+              "sd_diff": 25.646432620792297,
+              "ci95": [
+                -29.31301935591508,
+                7.379686022581744
+              ],
+              "t_stat": -1.3522210094201348,
+              "p_t": 0.2093017071364302,
+              "p_wilcoxon": 0.001953125,
+              "cohen_dz": -0.4276098289699628,
+              "p_tost": 0.8748676739775796,
+              "equiv_margin": 1.0,
+              "wins_a": 0,
+              "wins_b": 10,
+              "ties": 0,
+              "sd_ratio": 94.02511000512223,
+              "r_uv": 0.9998481205185248,
+              "t_pm": 162.26728437404927,
+              "p_pm": 2.327530205332085e-15,
+              "label": "R6 vs R2",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R2_MultiTap_Delay_GRU",
+              "p_holm": 0.8372068285457208,
+              "p_pm_holm": 9.420577800724057e-15
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R3_TNN_VII_FP32": {
+              "n": 10,
+              "mean_a": 87.8,
+              "sd_a": 25.802765666675782,
+              "median_a": 96.83333333333334,
+              "iqr_a": 4.583333333333329,
+              "mean_b": 89.36666666666665,
+              "sd_b": 26.839463297977048,
+              "median_b": 97.66666666666667,
+              "iqr_b": 0.8333333333333428,
+              "mean_diff": -1.5666666666666704,
+              "sd_diff": 2.494685709688388,
+              "ci95": [
+                -3.3512573173626823,
+                0.2179239840293412
+              ],
+              "t_stat": -1.9859154929577514,
+              "p_t": 0.0783101309497488,
+              "p_wilcoxon": 0.10546875,
+              "cohen_dz": -0.6280016198362571,
+              "p_tost": 0.7546040666345619,
+              "equiv_margin": 1.0,
+              "wins_a": 3,
+              "wins_b": 7,
+              "ties": 0,
+              "sd_ratio": 0.9613741295870323,
+              "r_uv": -0.4159490028132918,
+              "t_pm": -1.293706886964939,
+              "p_pm": 0.23186599140575012,
+              "label": "R6 vs R3",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R3_TNN_VII_FP32",
+              "p_holm": 0.391550654748744,
+              "p_pm_holm": 0.23186599140575012
+            }
+          },
+          "lesion30": {
+            "R3_TNN_VII_FP32__vs__R1_IsoMAC_Causal_Transformer": {
+              "n": 10,
+              "mean_a": 86.79333333333332,
+              "sd_a": 26.49284925651439,
+              "median_a": 95.1,
+              "iqr_a": 2.933333333333323,
+              "mean_b": 38.93333333333333,
+              "sd_b": 4.63811370768679,
+              "median_b": 38.7,
+              "iqr_b": 8.716666666666661,
+              "mean_diff": 47.86,
+              "sd_diff": 26.609465502354375,
+              "ci95": [
+                28.824735088232305,
+                66.8952649117677
+              ],
+              "t_stat": 5.687698191542693,
+              "p_t": 0.0002989326651625548,
+              "p_wilcoxon": 0.00390625,
+              "cohen_dz": 1.7986080928895547,
+              "p_tost": 0.9998260543436993,
+              "equiv_margin": 1.0,
+              "wins_a": 9,
+              "wins_b": 1,
+              "ties": 0,
+              "sd_ratio": 5.711987873994452,
+              "r_uv": 0.9407346183235888,
+              "t_pm": 7.845642236870592,
+              "p_pm": 5.0229183573242114e-05,
+              "label": "R3 vs R1",
+              "a": "R3_TNN_VII_FP32",
+              "b": "R1_IsoMAC_Causal_Transformer",
+              "p_holm": 0.001494663325812774,
+              "p_pm_holm": 0.0002511459178662106
+            },
+            "R3_TNN_VII_FP32__vs__R2_MultiTap_Delay_GRU": {
+              "n": 10,
+              "mean_a": 86.79333333333332,
+              "sd_a": 26.49284925651439,
+              "median_a": 95.1,
+              "iqr_a": 2.933333333333323,
+              "mean_b": 71.98,
+              "sd_b": 7.892991108697342,
+              "median_b": 73.33333333333334,
+              "iqr_b": 9.233333333333334,
+              "mean_diff": 14.813333333333333,
+              "sd_diff": 30.509837312570287,
+              "ci95": [
+                -7.012089488794558,
+                36.63875615546122
+              ],
+              "t_stat": 1.5353694807585079,
+              "p_t": 0.15906585701998613,
+              "p_wilcoxon": 0.083984375,
+              "cohen_dz": 0.48552646091069535,
+              "p_tost": 0.9069894612189514,
+              "equiv_margin": 1.0,
+              "wins_a": 9,
+              "wins_b": 1,
+              "ties": 0,
+              "sd_ratio": 3.356503116710943,
+              "r_uv": 0.8575981904025824,
+              "t_pm": 4.716232488699924,
+              "p_pm": 0.0015094832443479714,
+              "label": "R3 vs R2",
+              "a": "R3_TNN_VII_FP32",
+              "b": "R2_MultiTap_Delay_GRU",
+              "p_holm": 0.31813171403997226,
+              "p_pm_holm": 0.004528449733043914
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R1_IsoMAC_Causal_Transformer": {
+              "n": 10,
+              "mean_a": 84.95333333333333,
+              "sd_a": 25.602161367092947,
+              "median_a": 93.76666666666665,
+              "iqr_a": 7.8500000000000085,
+              "mean_b": 38.93333333333333,
+              "sd_b": 4.63811370768679,
+              "median_b": 38.7,
+              "iqr_b": 8.716666666666661,
+              "mean_diff": 46.019999999999996,
+              "sd_diff": 25.707126359805606,
+              "ci95": [
+                27.63022962539816,
+                64.40977037460183
+              ],
+              "t_stat": 5.6609990507725225,
+              "p_t": 0.00030924231583719114,
+              "p_wilcoxon": 0.00390625,
+              "cohen_dz": 1.7901650832492346,
+              "p_tost": 0.9998190067771136,
+              "equiv_margin": 1.0,
+              "wins_a": 9,
+              "wins_b": 1,
+              "ties": 0,
+              "sd_ratio": 5.519951208755888,
+              "r_uv": 0.9367129325886996,
+              "t_pm": 7.567656266123293,
+              "p_pm": 6.499316847604474e-05,
+              "label": "R6 vs R1",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R1_IsoMAC_Causal_Transformer",
+              "p_holm": 0.001494663325812774,
+              "p_pm_holm": 0.00025997267390417896
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R2_MultiTap_Delay_GRU": {
+              "n": 10,
+              "mean_a": 84.95333333333333,
+              "sd_a": 25.602161367092947,
+              "median_a": 93.76666666666665,
+              "iqr_a": 7.8500000000000085,
+              "mean_b": 71.98,
+              "sd_b": 7.892991108697342,
+              "median_b": 73.33333333333334,
+              "iqr_b": 9.233333333333334,
+              "mean_diff": 12.97333333333333,
+              "sd_diff": 29.704939107956562,
+              "ci95": [
+                -8.27629999950652,
+                34.22296666617318
+              ],
+              "t_stat": 1.3810929565894652,
+              "p_t": 0.2005738887508929,
+              "p_wilcoxon": 0.083984375,
+              "cohen_dz": 0.4367399403238763,
+              "p_tost": 0.8828192911695772,
+              "equiv_margin": 1.0,
+              "wins_a": 9,
+              "wins_b": 1,
+              "ties": 0,
+              "sd_ratio": 3.2436576976352787,
+              "r_uv": 0.8490386858285067,
+              "t_pm": 4.545342772904209,
+              "p_pm": 0.001885890123170623,
+              "label": "R6 vs R2",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R2_MultiTap_Delay_GRU",
+              "p_holm": 0.31813171403997226,
+              "p_pm_holm": 0.004528449733043914
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R3_TNN_VII_FP32": {
+              "n": 10,
+              "mean_a": 84.95333333333333,
+              "sd_a": 25.602161367092947,
+              "median_a": 93.76666666666665,
+              "iqr_a": 7.8500000000000085,
+              "mean_b": 86.79333333333332,
+              "sd_b": 26.49284925651439,
+              "median_b": 95.1,
+              "iqr_b": 2.933333333333323,
+              "mean_diff": -1.8400000000000045,
+              "sd_diff": 2.5241940407891708,
+              "ci95": [
+                -3.6456996391331513,
+                -0.034300360866857726
+              ],
+              "t_stat": -2.305128211494665,
+              "p_t": 0.04660662942784551,
+              "p_wilcoxon": 0.02734375,
+              "cohen_dz": -0.7289455447033469,
+              "p_tost": 0.8399621329402529,
+              "equiv_margin": 1.0,
+              "wins_a": 1,
+              "wins_b": 9,
+              "ties": 0,
+              "sd_ratio": 0.9663800642657403,
+              "r_uv": -0.35322351017970616,
+              "t_pm": -1.0679052358910166,
+              "p_pm": 0.31672551642784114,
+              "label": "R6 vs R3",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R3_TNN_VII_FP32",
+              "p_holm": 0.13981988828353653,
+              "p_pm_holm": 0.31672551642784114
+            }
+          }
+        },
+        "quant": {
+          "intact": {
+            "R4_TNN_VII_4BitDelay_NoDither__vs__R3_TNN_VII_FP32": {
+              "n": 10,
+              "mean_a": 88.13333333333333,
+              "sd_a": 25.703052612097398,
+              "median_a": 97.0,
+              "iqr_a": 3.333333333333343,
+              "mean_b": 89.36666666666665,
+              "sd_b": 26.839463297977048,
+              "median_b": 97.66666666666667,
+              "iqr_b": 0.8333333333333428,
+              "mean_diff": -1.2333333333333352,
+              "sd_diff": 2.666898138102082,
+              "ci95": [
+                -3.1411173339921055,
+                0.6744506673254349
+              ],
+              "t_stat": -1.46242647659448,
+              "p_t": 0.17764783467292358,
+              "p_wilcoxon": 0.17578125,
+              "cohen_dz": -0.462459857657348,
+              "p_tost": 0.6058607340035104,
+              "equiv_margin": 1.0,
+              "wins_a": 3,
+              "wins_b": 6,
+              "ties": 1,
+              "sd_ratio": 0.9576589638450295,
+              "r_uv": -0.4265669608917637,
+              "t_pm": -1.3339660341683066,
+              "p_pm": 0.21894009049623578,
+              "label": "R4 - R3 (4b Drop)",
+              "a": "R4_TNN_VII_4BitDelay_NoDither",
+              "b": "R3_TNN_VII_FP32",
+              "p_holm": 0.5329435040187708,
+              "p_pm_holm": 0.6021022188930371
+            },
+            "R5_TNN_VII_4BitDelay_GaussianSR__vs__R4_TNN_VII_4BitDelay_NoDither": {
+              "n": 10,
+              "mean_a": 87.46666666666667,
+              "sd_a": 25.180925565707053,
+              "median_a": 96.33333333333333,
+              "iqr_a": 5.333333333333343,
+              "mean_b": 88.13333333333333,
+              "sd_b": 25.703052612097398,
+              "median_b": 97.0,
+              "iqr_b": 3.333333333333343,
+              "mean_diff": -0.6666666666666673,
+              "sd_diff": 1.0657403385139346,
+              "ci95": [
+                -1.4290513778129617,
+                0.09571804447962706
+              ],
+              "t_stat": -1.9781414201873686,
+              "p_t": 0.07929648787177511,
+              "p_wilcoxon": 0.0703125,
+              "cohen_dz": -0.6255432421712267,
+              "p_tost": 0.17423612875015837,
+              "equiv_margin": 1.0,
+              "wins_a": 2,
+              "wins_b": 7,
+              "ties": 1,
+              "sd_ratio": 0.9796861853620997,
+              "r_uv": -0.49000125375026976,
+              "t_pm": -1.5898798808346122,
+              "p_pm": 0.15052555472325926,
+              "label": "R5 - R4 (Gauss SR)",
+              "a": "R5_TNN_VII_4BitDelay_GaussianSR",
+              "b": "R4_TNN_VII_4BitDelay_NoDither",
+              "p_holm": 0.31718595148710044,
+              "p_pm_holm": 0.6021022188930371
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R4_TNN_VII_4BitDelay_NoDither": {
+              "n": 10,
+              "mean_a": 87.8,
+              "sd_a": 25.802765666675782,
+              "median_a": 96.83333333333334,
+              "iqr_a": 4.583333333333329,
+              "mean_b": 88.13333333333333,
+              "sd_b": 25.703052612097398,
+              "median_b": 97.0,
+              "iqr_b": 3.333333333333343,
+              "mean_diff": -0.33333333333333537,
+              "sd_diff": 0.8888888888888885,
+              "ci95": [
+                -0.969206138656304,
+                0.30253947198963327
+              ],
+              "t_stat": -1.18585412256315,
+              "p_t": 0.2660426577404654,
+              "p_wilcoxon": 0.201171875,
+              "cohen_dz": -0.37500000000000244,
+              "p_tost": 0.020895900388556685,
+              "equiv_margin": 1.0,
+              "wins_a": 3,
+              "wins_b": 7,
+              "ties": 0,
+              "sd_ratio": 1.0038794245992186,
+              "r_uv": 0.11219368522535703,
+              "t_pm": 0.3193479110741089,
+              "p_pm": 0.7576423038191944,
+              "label": "R6 - R4 (Chaos SR)",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R4_TNN_VII_4BitDelay_NoDither",
+              "p_holm": 0.5329435040187708,
+              "p_pm_holm": 0.7576423038191944
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R5_TNN_VII_4BitDelay_GaussianSR": {
+              "n": 10,
+              "mean_a": 87.8,
+              "sd_a": 25.802765666675782,
+              "median_a": 96.83333333333334,
+              "iqr_a": 4.583333333333329,
+              "mean_b": 87.46666666666667,
+              "sd_b": 25.180925565707053,
+              "median_b": 96.33333333333333,
+              "iqr_b": 5.333333333333343,
+              "mean_diff": 0.333333333333332,
+              "sd_diff": 1.3240416986458874,
+              "ci95": [
+                -0.613829039609536,
+                1.2804957062762001
+              ],
+              "t_stat": 0.7961173386514095,
+              "p_t": 0.44645370217023594,
+              "p_wilcoxon": 0.48046875,
+              "cohen_dz": 0.2517544074890057,
+              "p_tost": 0.07289793724831203,
+              "equiv_margin": 1.0,
+              "wins_a": 6,
+              "wins_b": 3,
+              "ties": 1,
+              "sd_ratio": 1.0246948865857255,
+              "r_uv": 0.4697764491591379,
+              "t_pm": 1.5051545140497802,
+              "p_pm": 0.17070083299120356,
+              "label": "R6 - R5 (Chaos vs Gauss)",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R5_TNN_VII_4BitDelay_GaussianSR",
+              "p_holm": 0.5329435040187708,
+              "p_pm_holm": 0.6021022188930371
+            }
+          },
+          "lesion30": {
+            "R4_TNN_VII_4BitDelay_NoDither__vs__R3_TNN_VII_FP32": {
+              "n": 10,
+              "mean_a": 85.25999999999999,
+              "sd_a": 25.563852759340374,
+              "median_a": 94.1,
+              "iqr_a": 7.716666666666669,
+              "mean_b": 86.79333333333332,
+              "sd_b": 26.49284925651439,
+              "median_b": 95.1,
+              "iqr_b": 2.933333333333323,
+              "mean_diff": -1.5333333333333334,
+              "sd_diff": 2.4593485035123437,
+              "ci95": [
+                -3.2926452695529775,
+                0.2259786028863109
+              ],
+              "t_stat": -1.971589524081933,
+              "p_t": 0.08013694896253813,
+              "p_wilcoxon": 0.02734375,
+              "cohen_dz": -0.6234713507026303,
+              "p_tost": 0.744932376501438,
+              "equiv_margin": 1.0,
+              "wins_a": 1,
+              "wins_b": 9,
+              "ties": 0,
+              "sd_ratio": 0.9649340662388142,
+              "r_uv": -0.3781028126293227,
+              "t_pm": -1.155193657114298,
+              "p_pm": 0.28134638510278676,
+              "label": "R4 - R3 (4b Drop)",
+              "a": "R4_TNN_VII_4BitDelay_NoDither",
+              "b": "R3_TNN_VII_FP32",
+              "p_holm": 0.32054779585015253,
+              "p_pm_holm": 1.0
+            },
+            "R5_TNN_VII_4BitDelay_GaussianSR__vs__R4_TNN_VII_4BitDelay_NoDither": {
+              "n": 10,
+              "mean_a": 84.85333333333334,
+              "sd_a": 25.636486344637117,
+              "median_a": 94.06666666666666,
+              "iqr_a": 8.0,
+              "mean_b": 85.25999999999999,
+              "sd_b": 25.563852759340374,
+              "median_b": 94.1,
+              "iqr_b": 7.716666666666669,
+              "mean_diff": -0.40666666666666595,
+              "sd_diff": 0.7953258513820263,
+              "ci95": [
+                -0.9756085069638547,
+                0.1622751736305228
+              ],
+              "t_stat": -1.6169384069441315,
+              "p_t": 0.14034654014554593,
+              "p_wilcoxon": 0.125,
+              "cohen_dz": -0.5113208202147675,
+              "p_tost": 0.02133073348961638,
+              "equiv_margin": 1.0,
+              "wins_a": 3,
+              "wins_b": 7,
+              "ties": 0,
+              "sd_ratio": 1.0028412612911097,
+              "r_uv": 0.0913364963903808,
+              "t_pm": 0.25942298955863186,
+              "p_pm": 0.8018598785864979,
+              "label": "R5 - R4 (Gauss SR)",
+              "a": "R5_TNN_VII_4BitDelay_GaussianSR",
+              "b": "R4_TNN_VII_4BitDelay_NoDither",
+              "p_holm": 0.32735048729018995,
+              "p_pm_holm": 1.0
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R4_TNN_VII_4BitDelay_NoDither": {
+              "n": 10,
+              "mean_a": 84.95333333333333,
+              "sd_a": 25.602161367092947,
+              "median_a": 93.76666666666665,
+              "iqr_a": 7.8500000000000085,
+              "mean_b": 85.25999999999999,
+              "sd_b": 25.563852759340374,
+              "median_b": 94.1,
+              "iqr_b": 7.716666666666669,
+              "mean_diff": -0.3066666666666711,
+              "sd_diff": 0.5454186295695063,
+              "ci95": [
+                -0.6968356499839137,
+                0.08350231665057145
+              ],
+              "t_stat": -1.7780198485037877,
+              "p_t": 0.10911682909672998,
+              "p_wilcoxon": 0.10546875,
+              "cohen_dz": -0.5622592446259493,
+              "p_tost": 0.0015093239725085994,
+              "equiv_margin": 1.0,
+              "wins_a": 4,
+              "wins_b": 6,
+              "ties": 0,
+              "sd_ratio": 1.0014985459395815,
+              "r_uv": 0.07024104356600978,
+              "t_pm": 0.19916359750482932,
+              "p_pm": 0.8471035659526163,
+              "label": "R6 - R4 (Chaos SR)",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R4_TNN_VII_4BitDelay_NoDither",
+              "p_holm": 0.32735048729018995,
+              "p_pm_holm": 1.0
+            },
+            "R6_TNN_VII_4BitDelay_ChaosSR__vs__R5_TNN_VII_4BitDelay_GaussianSR": {
+              "n": 10,
+              "mean_a": 84.95333333333333,
+              "sd_a": 25.602161367092947,
+              "median_a": 93.76666666666665,
+              "iqr_a": 7.8500000000000085,
+              "mean_b": 84.85333333333334,
+              "sd_b": 25.636486344637117,
+              "median_b": 94.06666666666666,
+              "iqr_b": 8.0,
+              "mean_diff": 0.09999999999999484,
+              "sd_diff": 0.4685148587179575,
+              "ci95": [
+                -0.23515533974204753,
+                0.43515533974203724
+              ],
+              "t_stat": 0.674957816454629,
+              "p_t": 0.5166652966380668,
+              "p_wilcoxon": 0.6953125,
+              "cohen_dz": 0.2134404024530503,
+              "p_tost": 9.242892798104566e-05,
+              "equiv_margin": 1.0,
+              "wins_a": 6,
+              "wins_b": 4,
+              "ties": 0,
+              "sd_ratio": 0.9986610888449091,
+              "r_uv": -0.07326641669016655,
+              "t_pm": -0.2077871681558704,
+              "p_pm": 0.8405872718508353,
+              "label": "R6 - R5 (Chaos vs Gauss)",
+              "a": "R6_TNN_VII_4BitDelay_ChaosSR",
+              "b": "R5_TNN_VII_4BitDelay_GaussianSR",
+              "p_holm": 0.5166652966380668,
+              "p_pm_holm": 1.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

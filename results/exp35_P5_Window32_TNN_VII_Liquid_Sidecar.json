@@ -1,0 +1,697 @@
+{
+  "cond": "P5",
+  "has_sigma": false,
+  "higher_is_better": false,
+  "meta": {
+    "protocol_tag": "exp35_lite_5seed_18ep_lm_ce",
+    "model": "P5_Window32_TNN_VII_Liquid_Sidecar",
+    "params": 64121,
+    "epochs": 18,
+    "val_every": 6,
+    "batch_size": 48,
+    "max_steps_per_epoch": 12,
+    "episodes_per_epoch": 576,
+    "fixed_sigma0": 0.35,
+    "lr_grid": [
+      0.001,
+      0.003,
+      0.01
+    ],
+    "val_seeds": [
+      101
+    ],
+    "test_seeds": [
+      42,
+      137,
+      256,
+      512,
+      777
+    ]
+  },
+  "val_configs": {
+    "lr=1e-03": {
+      "lr": 0.001,
+      "sigma_0": 0.0,
+      "higher_is_better": false,
+      "val_seeds": [
+        101
+      ],
+      "val_scores": [
+        3.931467834330383
+      ],
+      "val_mean": 3.931467834330383,
+      "val_sd": 0.0,
+      "obj": 3.931467834330383
+    },
+    "lr=3e-03": {
+      "lr": 0.003,
+      "sigma_0": 0.0,
+      "higher_is_better": false,
+      "val_seeds": [
+        101
+      ],
+      "val_scores": [
+        0.7679029522520123
+      ],
+      "val_mean": 0.7679029522520123,
+      "val_sd": 0.0,
+      "obj": 0.7679029522520123
+    },
+    "lr=1e-02": {
+      "lr": 0.01,
+      "sigma_0": 0.0,
+      "higher_is_better": false,
+      "val_seeds": [
+        101
+      ],
+      "val_scores": [
+        0.3527365864573659
+      ],
+      "val_mean": 0.3527365864573659,
+      "val_sd": 0.0,
+      "obj": 0.3527365864573659
+    }
+  },
+  "best_lr": 0.01,
+  "best_sigma0": 0.0,
+  "best_obj": 0.3527365864573659,
+  "seeds": [
+    {
+      "val": 0.37780227750053497,
+      "val_traj": [
+        3.0051136861592185,
+        0.5522798880552634,
+        0.37780227750053497
+      ],
+      "ce_all": 0.3807805156930065,
+      "narrative_ppl": 1.4634263710351834,
+      "prose_ppl": 1.4451198639163056,
+      "post_ppl": 1.434670097998227,
+      "latest_acc": 4.94791679084301,
+      "overwrite_acc": 5.882352963089943,
+      "retained_acc": 4.609929025173187,
+      "stale_echo_rate": 7.8431375324726105,
+      "lag_curve": {
+        "16": {
+          "latest_acc": 28.125,
+          "narrative_ppl": 598.0551338007554,
+          "ce_all": 6.39368294669198
+        },
+        "32": {
+          "latest_acc": 3.125,
+          "narrative_ppl": 649.1763333313794,
+          "ce_all": 6.475704379848667
+        },
+        "48": {
+          "latest_acc": 4.6875,
+          "narrative_ppl": 594.9408169392094,
+          "ce_all": 6.388461933269367
+        },
+        "64": {
+          "latest_acc": 10.9375,
+          "narrative_ppl": 506.6255172012588,
+          "ce_all": 6.227772105823863
+        },
+        "96": {
+          "latest_acc": 1.5625,
+          "narrative_ppl": 288.78006176710613,
+          "ce_all": 5.665665366432884
+        },
+        "128": {
+          "latest_acc": 6.25,
+          "narrative_ppl": 14.451518498764456,
+          "ce_all": 2.6707994954569356
+        }
+      },
+      "lesion30_narrative_ppl": 1.5255460378377679,
+      "lesion30_post_ppl": 1.5275451583855142,
+      "lesion30_prose_ppl": 1.5077818868819517,
+      "lesion30_latest_acc": 5.46875,
+      "lesion50_narrative_ppl": 1.6872541029647279,
+      "lesion50_post_ppl": 1.7786112512773293,
+      "lesion50_prose_ppl": 1.6697844778780075,
+      "lesion50_latest_acc": 4.77430559694767,
+      "p5_stage_decomp": {
+        "Stage1_MaskOnly_FrozenCrystal": {
+          "L30": {
+            "narrative_ppl": 1.5355864386593936,
+            "post_ppl": 1.5329339543691844,
+            "latest_acc": 5.29513880610466
+          },
+          "L50": {
+            "narrative_ppl": 1.691410317696053,
+            "post_ppl": 1.77526238717852,
+            "latest_acc": 5.034722263614337
+          }
+        },
+        "Stage2_DetSpinorMotion_NoChaos": {
+          "L30": {
+            "narrative_ppl": 1.5171938187531844,
+            "post_ppl": 1.5153965032241044,
+            "latest_acc": 5.38194440305233
+          },
+          "L50": {
+            "narrative_ppl": 1.6581728560871936,
+            "post_ppl": 1.7332500895961944,
+            "latest_acc": 5.64236119389534
+          }
+        },
+        "Stage3_Full_SNNGenesis_Chaos": {
+          "L30": {
+            "narrative_ppl": 1.5255460378377679,
+            "post_ppl": 1.5275451583855142,
+            "latest_acc": 5.46875
+          },
+          "L50": {
+            "narrative_ppl": 1.6872541029647279,
+            "post_ppl": 1.7786112512773293,
+            "latest_acc": 4.77430559694767
+          }
+        }
+      },
+      "p5_quant_4bit": {
+        "P5_FP32": {
+          "narrative_ppl": 1.4634263710351834,
+          "prose_ppl": 1.4451198639163056,
+          "latest_acc": 4.94791679084301,
+          "overwrite_acc": 5.882352963089943
+        },
+        "P5_4Bit_NoDither": {
+          "narrative_ppl": 1.9899197302784457,
+          "prose_ppl": 1.9195232057741582,
+          "latest_acc": 3.90625,
+          "overwrite_acc": 2.9411764815449715
+        },
+        "P5_4Bit_GaussianSR": {
+          "narrative_ppl": 1.9919444818442527,
+          "prose_ppl": 1.9199083601778935,
+          "latest_acc": 4.253472139437993,
+          "overwrite_acc": 3.267973909775416
+        },
+        "P5_4Bit_ChaosSR": {
+          "narrative_ppl": 2.0167816580755153,
+          "prose_ppl": 1.9415119382769093,
+          "latest_acc": 3.90625,
+          "overwrite_acc": 2.9411764815449715
+        }
+      },
+      "seed": 42,
+      "lr": 0.01,
+      "sigma_0": 0.0
+    },
+    {
+      "val": 0.3541847486873885,
+      "val_traj": [
+        2.539638919430179,
+        0.5279274253578453,
+        0.3541847486873885
+      ],
+      "ce_all": 0.35264510930557075,
+      "narrative_ppl": 1.4228261060775356,
+      "prose_ppl": 1.4038374037838668,
+      "post_ppl": 1.3902849530291546,
+      "latest_acc": 5.46875,
+      "overwrite_acc": 4.901960864663124,
+      "retained_acc": 5.673758685588837,
+      "stale_echo_rate": 6.862745434045792,
+      "lag_curve": {
+        "16": {
+          "latest_acc": 21.875,
+          "narrative_ppl": 347.47252592765665,
+          "ce_all": 5.85068559980059
+        },
+        "32": {
+          "latest_acc": 4.6875,
+          "narrative_ppl": 382.63488784948805,
+          "ce_all": 5.947081239073427
+        },
+        "48": {
+          "latest_acc": 3.125,
+          "narrative_ppl": 359.3467503795017,
+          "ce_all": 5.884287800822225
+        },
+        "64": {
+          "latest_acc": 12.5,
+          "narrative_ppl": 388.3943932633488,
+          "ce_all": 5.962021300842712
+        },
+        "96": {
+          "latest_acc": 7.8125,
+          "narrative_ppl": 273.5576696464638,
+          "ce_all": 5.611512457574164
+        },
+        "128": {
+          "latest_acc": 12.5,
+          "narrative_ppl": 13.980226813365157,
+          "ce_all": 2.63764396080604
+        }
+      },
+      "lesion30_narrative_ppl": 1.594050800407597,
+      "lesion30_post_ppl": 1.6517900438419721,
+      "lesion30_prose_ppl": 1.5758663282415384,
+      "lesion30_latest_acc": 5.902777860562007,
+      "lesion50_narrative_ppl": 1.6950281329708312,
+      "lesion50_post_ppl": 1.8094393171832361,
+      "lesion50_prose_ppl": 1.6776424155601894,
+      "lesion50_latest_acc": 5.815972139437993,
+      "p5_stage_decomp": {
+        "Stage1_MaskOnly_FrozenCrystal": {
+          "L30": {
+            "narrative_ppl": 1.6040159447954556,
+            "post_ppl": 1.6674451356296898,
+            "latest_acc": 5.555555472771327
+          },
+          "L50": {
+            "narrative_ppl": 1.640064578605031,
+            "post_ppl": 1.7214902845880644,
+            "latest_acc": 5.989583457509677
+          }
+        },
+        "Stage2_DetSpinorMotion_NoChaos": {
+          "L30": {
+            "narrative_ppl": 1.6032795630034435,
+            "post_ppl": 1.6671236491266892,
+            "latest_acc": 5.729166666666667
+          },
+          "L50": {
+            "narrative_ppl": 1.6825926330345051,
+            "post_ppl": 1.789925293887842,
+            "latest_acc": 5.20833320915699
+          }
+        },
+        "Stage3_Full_SNNGenesis_Chaos": {
+          "L30": {
+            "narrative_ppl": 1.594050800407597,
+            "post_ppl": 1.6517900438419721,
+            "latest_acc": 5.902777860562007
+          },
+          "L50": {
+            "narrative_ppl": 1.6950281329708312,
+            "post_ppl": 1.8094393171832361,
+            "latest_acc": 5.815972139437993
+          }
+        }
+      },
+      "p5_quant_4bit": {
+        "P5_FP32": {
+          "narrative_ppl": 1.4228261060775356,
+          "prose_ppl": 1.4038374037838668,
+          "latest_acc": 5.46875,
+          "overwrite_acc": 4.901960864663124
+        },
+        "P5_4Bit_NoDither": {
+          "narrative_ppl": 2.2176162642142914,
+          "prose_ppl": 2.21801063999486,
+          "latest_acc": 5.20833320915699,
+          "overwrite_acc": 2.9411764815449715
+        },
+        "P5_4Bit_GaussianSR": {
+          "narrative_ppl": 2.1926081943864437,
+          "prose_ppl": 2.1923680153572755,
+          "latest_acc": 5.555555472771327,
+          "overwrite_acc": 4.901960864663124
+        },
+        "P5_4Bit_ChaosSR": {
+          "narrative_ppl": 2.211128711624088,
+          "prose_ppl": 2.211327792648579,
+          "latest_acc": 5.72916679084301,
+          "overwrite_acc": 3.9215687662363052
+        }
+      },
+      "seed": 137,
+      "lr": 0.01,
+      "sigma_0": 0.0
+    },
+    {
+      "val": 0.3609829260196997,
+      "val_traj": [
+        2.5358538149675844,
+        0.5158494980463059,
+        0.3609829260196997
+      ],
+      "ce_all": 0.3604417147336306,
+      "narrative_ppl": 1.4339626771313052,
+      "prose_ppl": 1.4151835692507682,
+      "post_ppl": 1.4104696957444234,
+      "latest_acc": 4.94791679084301,
+      "overwrite_acc": 0.0,
+      "retained_acc": 6.737588346004486,
+      "stale_echo_rate": 7.8431375324726105,
+      "lag_curve": {
+        "16": {
+          "latest_acc": 15.625,
+          "narrative_ppl": 220.34079742910794,
+          "ce_all": 5.3951754269900025
+        },
+        "32": {
+          "latest_acc": 1.5625,
+          "narrative_ppl": 301.570009956137,
+          "ce_all": 5.709002194704709
+        },
+        "48": {
+          "latest_acc": 4.6875,
+          "narrative_ppl": 299.4794300151112,
+          "ce_all": 5.70204573411208
+        },
+        "64": {
+          "latest_acc": 4.6875,
+          "narrative_ppl": 285.7014699423928,
+          "ce_all": 5.654947454279119
+        },
+        "96": {
+          "latest_acc": 4.6875,
+          "narrative_ppl": 231.5100396082413,
+          "ce_all": 5.444623240224131
+        },
+        "128": {
+          "latest_acc": 1.5625,
+          "narrative_ppl": 14.13206689691789,
+          "ce_all": 2.648446463204764
+        }
+      },
+      "lesion30_narrative_ppl": 1.6557457547353291,
+      "lesion30_post_ppl": 1.752965169417483,
+      "lesion30_prose_ppl": 1.6391146606125047,
+      "lesion30_latest_acc": 4.427083333333333,
+      "lesion50_narrative_ppl": 2.2020111822761863,
+      "lesion50_post_ppl": 2.700243973629289,
+      "lesion50_prose_ppl": 2.193125460658243,
+      "lesion50_latest_acc": 3.99305559694767,
+      "p5_stage_decomp": {
+        "Stage1_MaskOnly_FrozenCrystal": {
+          "L30": {
+            "narrative_ppl": 1.5600511481274293,
+            "post_ppl": 1.599369425752941,
+            "latest_acc": 4.60069440305233
+          },
+          "L50": {
+            "narrative_ppl": 1.947105195828008,
+            "post_ppl": 2.2342885679065296,
+            "latest_acc": 4.60069440305233
+          }
+        },
+        "Stage2_DetSpinorMotion_NoChaos": {
+          "L30": {
+            "narrative_ppl": 1.6464000284296547,
+            "post_ppl": 1.738194226423418,
+            "latest_acc": 4.947916666666667
+          },
+          "L50": {
+            "narrative_ppl": 2.2172985279764714,
+            "post_ppl": 2.7336160926955326,
+            "latest_acc": 4.079861131807168
+          }
+        },
+        "Stage3_Full_SNNGenesis_Chaos": {
+          "L30": {
+            "narrative_ppl": 1.6557457547353291,
+            "post_ppl": 1.752965169417483,
+            "latest_acc": 4.427083333333333
+          },
+          "L50": {
+            "narrative_ppl": 2.2020111822761863,
+            "post_ppl": 2.700243973629289,
+            "latest_acc": 3.99305559694767
+          }
+        }
+      },
+      "p5_quant_4bit": {
+        "P5_FP32": {
+          "narrative_ppl": 1.4339626771313052,
+          "prose_ppl": 1.4151835692507682,
+          "latest_acc": 4.94791679084301,
+          "overwrite_acc": 0.0
+        },
+        "P5_4Bit_NoDither": {
+          "narrative_ppl": 6.218889706170188,
+          "prose_ppl": 6.271507993352026,
+          "latest_acc": 2.083333395421505,
+          "overwrite_acc": 0.0
+        },
+        "P5_4Bit_GaussianSR": {
+          "narrative_ppl": 6.785180790781122,
+          "prose_ppl": 6.854129944417896,
+          "latest_acc": 1.9097222636143367,
+          "overwrite_acc": 0.0
+        },
+        "P5_4Bit_ChaosSR": {
+          "narrative_ppl": 6.423687284871801,
+          "prose_ppl": 6.490319459881907,
+          "latest_acc": 2.34375,
+          "overwrite_acc": 0.9803921915590763
+        }
+      },
+      "seed": 256,
+      "lr": 0.01,
+      "sigma_0": 0.0
+    },
+    {
+      "val": 0.3739998824112899,
+      "val_traj": [
+        3.2226928497527862,
+        0.5679942622329249,
+        0.3739998824112899
+      ],
+      "ce_all": 0.3675455835871485,
+      "narrative_ppl": 1.4441856281906038,
+      "prose_ppl": 1.425750761128791,
+      "post_ppl": 1.42204614764405,
+      "latest_acc": 7.03125,
+      "overwrite_acc": 3.9215687662363052,
+      "retained_acc": 8.156028389930725,
+      "stale_echo_rate": 6.862745434045792,
+      "lag_curve": {
+        "16": {
+          "latest_acc": 23.4375,
+          "narrative_ppl": 285.80466750706734,
+          "ce_all": 5.655308596737735
+        },
+        "32": {
+          "latest_acc": 1.5625,
+          "narrative_ppl": 366.0990396547501,
+          "ce_all": 5.90290389694534
+        },
+        "48": {
+          "latest_acc": 1.5625,
+          "narrative_ppl": 340.07980500009046,
+          "ce_all": 5.829180310656141
+        },
+        "64": {
+          "latest_acc": 9.375,
+          "narrative_ppl": 330.66096482790556,
+          "ce_all": 5.8010935750040975
+        },
+        "96": {
+          "latest_acc": 6.25,
+          "narrative_ppl": 251.8436034548742,
+          "ce_all": 5.528808273635544
+        },
+        "128": {
+          "latest_acc": 4.6875,
+          "narrative_ppl": 20.28663582147091,
+          "ce_all": 3.0099623353331237
+        }
+      },
+      "lesion30_narrative_ppl": 1.5868340149953493,
+      "lesion30_post_ppl": 1.6387286502105427,
+      "lesion30_prose_ppl": 1.569981390172561,
+      "lesion30_latest_acc": 6.68402761220932,
+      "lesion50_narrative_ppl": 1.8907380531642657,
+      "lesion50_post_ppl": 2.1344678761761866,
+      "lesion50_prose_ppl": 1.8776390649092332,
+      "lesion50_latest_acc": 5.38194440305233,
+      "p5_stage_decomp": {
+        "Stage1_MaskOnly_FrozenCrystal": {
+          "L30": {
+            "narrative_ppl": 1.5573923774718208,
+            "post_ppl": 1.5939526793161847,
+            "latest_acc": 5.815972139437993
+          },
+          "L50": {
+            "narrative_ppl": 1.8689828118103122,
+            "post_ppl": 2.0984385738378895,
+            "latest_acc": 2.6909722636143365
+          }
+        },
+        "Stage2_DetSpinorMotion_NoChaos": {
+          "L30": {
+            "narrative_ppl": 1.5730280496486653,
+            "post_ppl": 1.6170531859812227,
+            "latest_acc": 6.770833333333333
+          },
+          "L50": {
+            "narrative_ppl": 1.8749865846139777,
+            "post_ppl": 2.110032595169134,
+            "latest_acc": 5.902777860562007
+          }
+        },
+        "Stage3_Full_SNNGenesis_Chaos": {
+          "L30": {
+            "narrative_ppl": 1.5868340149953493,
+            "post_ppl": 1.6387286502105427,
+            "latest_acc": 6.68402761220932
+          },
+          "L50": {
+            "narrative_ppl": 1.8907380531642657,
+            "post_ppl": 2.1344678761761866,
+            "latest_acc": 5.38194440305233
+          }
+        }
+      },
+      "p5_quant_4bit": {
+        "P5_FP32": {
+          "narrative_ppl": 1.4441856281906038,
+          "prose_ppl": 1.425750761128791,
+          "latest_acc": 7.03125,
+          "overwrite_acc": 3.9215687662363052
+        },
+        "P5_4Bit_NoDither": {
+          "narrative_ppl": 36591.59588730912,
+          "prose_ppl": 48205.492032712704,
+          "latest_acc": 0.5208333488553762,
+          "overwrite_acc": 0.9803921915590763
+        },
+        "P5_4Bit_GaussianSR": {
+          "narrative_ppl": 13003.902301192784,
+          "prose_ppl": 16638.37729299757,
+          "latest_acc": 0.2604166744276881,
+          "overwrite_acc": 0.9803921915590763
+        },
+        "P5_4Bit_ChaosSR": {
+          "narrative_ppl": 33109.90372293033,
+          "prose_ppl": 43483.48820213976,
+          "latest_acc": 0.5208333488553762,
+          "overwrite_acc": 0.9803921915590763
+        }
+      },
+      "seed": 512,
+      "lr": 0.01,
+      "sigma_0": 0.0
+    },
+    {
+      "val": 0.3915450178382002,
+      "val_traj": [
+        3.5527647858733062,
+        0.6396071071669216,
+        0.3915450178382002
+      ],
+      "ce_all": 0.38929120088234925,
+      "narrative_ppl": 1.4759342821262698,
+      "prose_ppl": 1.4582577596531514,
+      "post_ppl": 1.4558449949688994,
+      "latest_acc": 5.98958320915699,
+      "overwrite_acc": 4.901960864663124,
+      "retained_acc": 6.382978707551956,
+      "stale_echo_rate": 6.862745434045792,
+      "lag_curve": {
+        "16": {
+          "latest_acc": 31.25,
+          "narrative_ppl": 239.39286408969534,
+          "ce_all": 5.4781059852013225
+        },
+        "32": {
+          "latest_acc": 1.5625,
+          "narrative_ppl": 384.4506421407976,
+          "ce_all": 5.951815411761091
+        },
+        "48": {
+          "latest_acc": 3.125,
+          "narrative_ppl": 345.24405267478113,
+          "ce_all": 5.844251565999918
+        },
+        "64": {
+          "latest_acc": 15.625,
+          "narrative_ppl": 282.2953413564115,
+          "ce_all": 5.642953832666357
+        },
+        "96": {
+          "latest_acc": 1.5625,
+          "narrative_ppl": 211.3402502530091,
+          "ce_all": 5.353469395137333
+        },
+        "128": {
+          "latest_acc": 6.25,
+          "narrative_ppl": 10.233024207527718,
+          "ce_all": 2.3256201577353313
+        }
+      },
+      "lesion30_narrative_ppl": 1.5747141780778493,
+      "lesion30_post_ppl": 1.605346871886493,
+      "lesion30_prose_ppl": 1.5576176974703626,
+      "lesion30_latest_acc": 6.33680559694767,
+      "lesion50_narrative_ppl": 1.8553101932323095,
+      "lesion50_post_ppl": 2.0571825626161186,
+      "lesion50_prose_ppl": 1.837328439786842,
+      "lesion50_latest_acc": 6.250000124176343,
+      "p5_stage_decomp": {
+        "Stage1_MaskOnly_FrozenCrystal": {
+          "L30": {
+            "narrative_ppl": 1.5811202690860051,
+            "post_ppl": 1.612956760301478,
+            "latest_acc": 5.902777736385663
+          },
+          "L50": {
+            "narrative_ppl": 1.781669770183825,
+            "post_ppl": 1.933084509152284,
+            "latest_acc": 6.249999875823657
+          }
+        },
+        "Stage2_DetSpinorMotion_NoChaos": {
+          "L30": {
+            "narrative_ppl": 1.5650612119046121,
+            "post_ppl": 1.590289310976405,
+            "latest_acc": 6.597222139437993
+          },
+          "L50": {
+            "narrative_ppl": 1.8383251490142243,
+            "post_ppl": 2.0290441507806904,
+            "latest_acc": 6.250000124176343
+          }
+        },
+        "Stage3_Full_SNNGenesis_Chaos": {
+          "L30": {
+            "narrative_ppl": 1.5747141780778493,
+            "post_ppl": 1.605346871886493,
+            "latest_acc": 6.33680559694767
+          },
+          "L50": {
+            "narrative_ppl": 1.8553101932323095,
+            "post_ppl": 2.0571825626161186,
+            "latest_acc": 6.250000124176343
+          }
+        }
+      },
+      "p5_quant_4bit": {
+        "P5_FP32": {
+          "narrative_ppl": 1.4759342821262698,
+          "prose_ppl": 1.4582577596531514,
+          "latest_acc": 5.98958320915699,
+          "overwrite_acc": 4.901960864663124
+        },
+        "P5_4Bit_NoDither": {
+          "narrative_ppl": 3.0138335477149973,
+          "prose_ppl": 3.036197914941643,
+          "latest_acc": 4.94791679084301,
+          "overwrite_acc": 2.9411764815449715
+        },
+        "P5_4Bit_GaussianSR": {
+          "narrative_ppl": 3.1631552763857678,
+          "prose_ppl": 3.19074360748631,
+          "latest_acc": 4.687499875823657,
+          "overwrite_acc": 1.9607843831181526
+        },
+        "P5_4Bit_ChaosSR": {
+          "narrative_ppl": 3.0068479857764787,
+          "prose_ppl": 3.028760727695654,
+          "latest_acc": 5.98958320915699,
+          "overwrite_acc": 3.9215687662363052
+        }
+      },
+      "seed": 777,
+      "lr": 0.01,
+      "sigma_0": 0.0
+    }
+  ],
+  "completed": true,
+  "elapsed_sec": 5981.32
+}
