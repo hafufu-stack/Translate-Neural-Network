@@ -151,9 +151,6 @@ Translate-Neural-Network/
 │   ├── exp47_universal_neuos_guard.py            # Part X: TNN-XI Universal NeuOS Guard v2 & Bullet-Hole Spatial Test (Exp 47–49)
 │   ├── exp48_t1000_bullethole_fission.py
 │   └── exp49_v11_part10_audit.py
-├── workflow_tnn_v5_offline.py                    # Part VIII: Offline-verified batch runner for Exp 37–41
-├── workflow_tnn_v10_offline.py                   # Part IX: Offline-verified batch runner for Exp 43–46
-├── workflow_tnn_v11_offline.py                   # Part X: Offline-verified batch runner for Exp 47–49
 ├── figures/                                      # All 49 multi-panel figures (exp01–exp49)
 ├── results/                                      # Quantitative JSON logs across all TNN experiments (incl. v4–v11 multi-seed audits)
 └── data/                                         # Quantitative text summaries for SET Exp 01–06 (and local data/v5_cache/ built by prepare_v5_datasets.py)

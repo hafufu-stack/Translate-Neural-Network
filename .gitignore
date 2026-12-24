@@ -50,5 +50,6 @@ secrets/
 
 # Experiment runners (personal orchestration)
 runner*.py
+workflow*.py
 beep.py
 experiment_control.csv
