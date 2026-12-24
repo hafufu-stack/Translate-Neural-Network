@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "protocol_tag": "exp48_v11_bullethole_fission_v1",
+    "subtask": "48A",
+    "variant": "T3_Tile3D_Steric_Static",
+    "params": 63880,
+    "param_err_pct": 0.1875,
+    "epochs": 32,
+    "n_seeds": 8
+  },
+  "val_selection": {
+    "selected": {
+      "lr": 0.001
+    },
+    "grid": {
+      "1e-03": 15.4297,
+      "3e-03": 15.2344,
+      "6e-03": 14.6484
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.001,
+      "val_acc": 16.2109375,
+      "params": 63880,
+      "param_err_pct": 0.1875,
+      "intact_n16": 12.96875,
+      "intact_n4": 14.0625,
+      "crater_375_static": 12.08984375,
+      "crater_500_static": 11.7578125,
+      "intact_n16_healon": 12.96875,
+      "crater_375_healon": 12.109375,
+      "crater_500_healon": 12.3828125,
+      "wall_sec": 259.85
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.001,
+      "val_acc": 15.4296875,
+      "params": 63880,
+      "param_err_pct": 0.1875,
+      "intact_n16": 15.15625,
+      "intact_n4": 14.0625,
+      "crater_375_static": 14.375,
+      "crater_500_static": 13.6328125,
+      "intact_n16_healon": 15.15625,
+      "crater_375_healon": 13.41796875,
+      "crater_500_healon": 12.98828125,
+      "wall_sec": 258.63
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.001,
+      "val_acc": 15.0390625,
+      "params": 63880,
+      "param_err_pct": 0.1875,
+      "intact_n16": 13.28125,
+      "intact_n4": 13.28125,
+      "crater_375_static": 13.1640625,
+      "crater_500_static": 13.30078125,
+      "intact_n16_healon": 13.28125,
+      "crater_375_healon": 13.26171875,
+      "crater_500_healon": 13.18359375,
+      "wall_sec": 257.07
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.001,
+      "val_acc": 14.0625,
+      "params": 63880,
+      "param_err_pct": 0.1875,
+      "intact_n16": 10.625,
+      "intact_n4": 13.125,
+      "crater_375_static": 11.23046875,
+      "crater_500_static": 11.11328125,
+      "intact_n16_healon": 10.625,
+      "crater_375_healon": 11.5234375,
+      "crater_500_healon": 11.77734375,
+      "wall_sec": 256.83
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.001,
+      "val_acc": 14.6484375,
+      "params": 63880,
+      "param_err_pct": 0.1875,
+      "intact_n16": 10.625,
+      "intact_n4": 10.625,
+      "crater_375_static": 10.52734375,
+      "crater_500_static": 11.03515625,
+      "intact_n16_healon": 10.625,
+      "crater_375_healon": 10.64453125,
+      "crater_500_healon": 10.56640625,
+      "wall_sec": 261.57
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.001,
+      "val_acc": 15.4296875,
+      "params": 63880,
+      "param_err_pct": 0.1875,
+      "intact_n16": 10.78125,
+      "intact_n4": 10.78125,
+      "crater_375_static": 11.7578125,
+      "crater_500_static": 12.3046875,
+      "intact_n16_healon": 10.78125,
+      "crater_375_healon": 12.12890625,
+      "crater_500_healon": 11.77734375,
+      "wall_sec": 262.87
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.001,
+      "val_acc": 15.625,
+      "params": 63880,
+      "param_err_pct": 0.1875,
+      "intact_n16": 13.28125,
+      "intact_n4": 14.0625,
+      "crater_375_static": 11.9921875,
+      "crater_500_static": 12.265625,
+      "intact_n16_healon": 13.28125,
+      "crater_375_healon": 12.65625,
+      "crater_500_healon": 12.6171875,
+      "wall_sec": 263.75
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.001,
+      "val_acc": 15.0390625,
+      "params": 63880,
+      "param_err_pct": 0.1875,
+      "intact_n16": 13.28125,
+      "intact_n4": 11.71875,
+      "crater_375_static": 11.46484375,
+      "crater_500_static": 12.1484375,
+      "intact_n16_healon": 13.28125,
+      "crater_375_healon": 12.24609375,
+      "crater_500_healon": 12.12890625,
+      "wall_sec": 262.83
+    }
+  },
+  "summary": null
+}

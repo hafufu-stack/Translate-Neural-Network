@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "protocol_tag": "exp42_v9_bimodality_exactdelta_v1",
+    "task": "C",
+    "variant": "B2_WaveFormer_v8_Ref",
+    "d_model": 64,
+    "d_ff": 98,
+    "params": 128096,
+    "param_err_pct": 0.075,
+    "macs_256": 56393728,
+    "state_mem_kb_64": 117.0,
+    "state_mem_kb_1024": 1872.0,
+    "is_o1_constant": false,
+    "epochs": 28,
+    "n_seeds": 5
+  },
+  "val_selection": {
+    "selected": {
+      "lr": 0.006
+    },
+    "val_seeds": [
+      101
+    ],
+    "grid": {
+      "1e-03": {
+        "mean": 2.81,
+        "sd": 0.0,
+        "obj": 2.81
+      },
+      "3e-03": {
+        "mean": 2.4304,
+        "sd": 0.0,
+        "obj": 2.4304
+      },
+      "6e-03": {
+        "mean": 2.3293,
+        "sd": 0.0,
+        "obj": 2.3293
+      }
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.006,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_bpb": 2.1969526884502626,
+      "ce": 1.5673784613609314,
+      "bpb": 2.2612491334015896,
+      "ppl": 4.794063882147479,
+      "wall_sec": 208.66
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.006,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_bpb": 2.1972598064690407,
+      "ce": 1.5567467659711838,
+      "bpb": 2.2459108391865588,
+      "ppl": 4.743364841207675,
+      "wall_sec": 178.19
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.006,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_bpb": 2.2077194258313835,
+      "ce": 1.5678005144000053,
+      "bpb": 2.2618580272280537,
+      "ppl": 4.796087658418876,
+      "wall_sec": 178.6
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.006,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_bpb": 2.1860673260357086,
+      "ce": 1.559111937880516,
+      "bpb": 2.249323060971002,
+      "ppl": 4.754596992233768,
+      "wall_sec": 121.23
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.006,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_bpb": 2.2122428812676302,
+      "ce": 1.5743579789996147,
+      "bpb": 2.271318448886715,
+      "ppl": 4.827641175925011,
+      "wall_sec": 119.2
+    }
+  },
+  "summary": null
+}

@@ -1,0 +1,288 @@
+{
+  "meta": {
+    "protocol_tag": "exp48_v11_bullethole_fission_v1",
+    "subtask": "48B",
+    "variant": "T2_IndexFree_SetAttn_No3D",
+    "params": 63912,
+    "param_err_pct": 0.1375,
+    "epochs": 32,
+    "n_seeds": 8
+  },
+  "val_selection": {
+    "selected": {
+      "lr": 0.006
+    },
+    "grid": {
+      "1e-03": 77.3438,
+      "3e-03": 85.3516,
+      "6e-03": 87.3047
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.006,
+      "val_acc": 93.359375,
+      "params": 63912,
+      "param_err_pct": 0.1375,
+      "fission_std": {
+        "4": 94.84375,
+        "8": 94.375,
+        "16": 94.21875,
+        "24": 94.21875
+      },
+      "fission_hi": {
+        "4": 47.1875,
+        "8": 47.03125,
+        "16": 46.5625,
+        "24": 46.71875
+      },
+      "fission_gain_24_vs_4_hi": -0.46875,
+      "zone_hit_static_mean": 62.8515625,
+      "zone_hit_static_per_z": [
+        62.96875,
+        62.96875,
+        58.75,
+        66.71875
+      ],
+      "bisect_intact": 94.21875,
+      "bisect_severed": 73.28125,
+      "bisect_refused": 93.75,
+      "bisect_drop": 20.9375,
+      "bisect_recovery": 20.46875,
+      "wall_sec": 72.38
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.006,
+      "val_acc": 17.3828125,
+      "params": 63912,
+      "param_err_pct": 0.1375,
+      "fission_std": {
+        "4": 20.0,
+        "8": 20.0,
+        "16": 20.0,
+        "24": 20.0
+      },
+      "fission_hi": {
+        "4": 14.84375,
+        "8": 14.84375,
+        "16": 14.84375,
+        "24": 14.84375
+      },
+      "fission_gain_24_vs_4_hi": 0.0,
+      "zone_hit_static_mean": 20.0,
+      "zone_hit_static_per_z": [
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "bisect_intact": 20.0,
+      "bisect_severed": 20.0,
+      "bisect_refused": 20.0,
+      "bisect_drop": 0.0,
+      "bisect_recovery": 0.0,
+      "wall_sec": 72.65
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.006,
+      "val_acc": 94.7265625,
+      "params": 63912,
+      "param_err_pct": 0.1375,
+      "fission_std": {
+        "4": 95.78125,
+        "8": 95.78125,
+        "16": 95.46875,
+        "24": 95.46875
+      },
+      "fission_hi": {
+        "4": 46.875,
+        "8": 46.875,
+        "16": 47.1875,
+        "24": 47.1875
+      },
+      "fission_gain_24_vs_4_hi": 0.3125,
+      "zone_hit_static_mean": 63.671875,
+      "zone_hit_static_per_z": [
+        70.15625,
+        58.59375,
+        63.125,
+        62.8125
+      ],
+      "bisect_intact": 95.46875,
+      "bisect_severed": 95.78125,
+      "bisect_refused": 95.78125,
+      "bisect_drop": -0.3125,
+      "bisect_recovery": 0.0,
+      "wall_sec": 72.68
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.006,
+      "val_acc": 94.53125,
+      "params": 63912,
+      "param_err_pct": 0.1375,
+      "fission_std": {
+        "4": 95.15625,
+        "8": 95.46875,
+        "16": 95.46875,
+        "24": 95.46875
+      },
+      "fission_hi": {
+        "4": 45.78125,
+        "8": 45.3125,
+        "16": 45.15625,
+        "24": 45.15625
+      },
+      "fission_gain_24_vs_4_hi": -0.625,
+      "zone_hit_static_mean": 58.0859375,
+      "zone_hit_static_per_z": [
+        59.53125,
+        54.21875,
+        57.1875,
+        61.40625
+      ],
+      "bisect_intact": 95.46875,
+      "bisect_severed": 70.0,
+      "bisect_refused": 95.9375,
+      "bisect_drop": 25.46875,
+      "bisect_recovery": 25.9375,
+      "wall_sec": 72.41
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.006,
+      "val_acc": 94.3359375,
+      "params": 63912,
+      "param_err_pct": 0.1375,
+      "fission_std": {
+        "4": 95.15625,
+        "8": 96.09375,
+        "16": 95.46875,
+        "24": 95.46875
+      },
+      "fission_hi": {
+        "4": 45.46875,
+        "8": 46.40625,
+        "16": 46.5625,
+        "24": 46.40625
+      },
+      "fission_gain_24_vs_4_hi": 0.9375,
+      "zone_hit_static_mean": 49.6484375,
+      "zone_hit_static_per_z": [
+        43.4375,
+        54.0625,
+        49.84375,
+        51.25
+      ],
+      "bisect_intact": 95.46875,
+      "bisect_severed": 93.4375,
+      "bisect_refused": 95.46875,
+      "bisect_drop": 2.03125,
+      "bisect_recovery": 2.03125,
+      "wall_sec": 72.76
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.006,
+      "val_acc": 94.921875,
+      "params": 63912,
+      "param_err_pct": 0.1375,
+      "fission_std": {
+        "4": 97.34375,
+        "8": 96.875,
+        "16": 96.09375,
+        "24": 96.09375
+      },
+      "fission_hi": {
+        "4": 47.96875,
+        "8": 46.25,
+        "16": 47.03125,
+        "24": 47.03125
+      },
+      "fission_gain_24_vs_4_hi": -0.9375,
+      "zone_hit_static_mean": 46.40625,
+      "zone_hit_static_per_z": [
+        39.375,
+        47.34375,
+        48.90625,
+        50.0
+      ],
+      "bisect_intact": 96.09375,
+      "bisect_severed": 73.75,
+      "bisect_refused": 96.25,
+      "bisect_drop": 22.34375,
+      "bisect_recovery": 22.5,
+      "wall_sec": 73.27
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.006,
+      "val_acc": 98.046875,
+      "params": 63912,
+      "param_err_pct": 0.1375,
+      "fission_std": {
+        "4": 99.6875,
+        "8": 98.90625,
+        "16": 98.90625,
+        "24": 99.21875
+      },
+      "fission_hi": {
+        "4": 46.09375,
+        "8": 46.71875,
+        "16": 47.65625,
+        "24": 46.09375
+      },
+      "fission_gain_24_vs_4_hi": 0.0,
+      "zone_hit_static_mean": 33.9453125,
+      "zone_hit_static_per_z": [
+        32.65625,
+        36.40625,
+        30.0,
+        36.71875
+      ],
+      "bisect_intact": 98.90625,
+      "bisect_severed": 28.90625,
+      "bisect_refused": 98.28125,
+      "bisect_drop": 70.0,
+      "bisect_recovery": 69.375,
+      "wall_sec": 72.71
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.006,
+      "val_acc": 94.3359375,
+      "params": 63912,
+      "param_err_pct": 0.1375,
+      "fission_std": {
+        "4": 93.90625,
+        "8": 94.21875,
+        "16": 94.21875,
+        "24": 94.21875
+      },
+      "fission_hi": {
+        "4": 46.875,
+        "8": 46.875,
+        "16": 46.71875,
+        "24": 46.71875
+      },
+      "fission_gain_24_vs_4_hi": -0.15625,
+      "zone_hit_static_mean": 73.2421875,
+      "zone_hit_static_per_z": [
+        75.0,
+        71.09375,
+        79.53125,
+        67.34375
+      ],
+      "bisect_intact": 94.21875,
+      "bisect_severed": 94.0625,
+      "bisect_refused": 94.21875,
+      "bisect_drop": 0.15625,
+      "bisect_recovery": 0.15625,
+      "wall_sec": 72.29
+    }
+  },
+  "summary": null
+}

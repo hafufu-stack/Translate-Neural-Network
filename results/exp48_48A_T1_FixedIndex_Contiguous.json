@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "protocol_tag": "exp48_v11_bullethole_fission_v1",
+    "subtask": "48A",
+    "variant": "T1_FixedIndex_Contiguous",
+    "params": 64004,
+    "param_err_pct": 0.0063,
+    "epochs": 32,
+    "n_seeds": 8
+  },
+  "val_selection": {
+    "selected": {
+      "lr": 0.003
+    },
+    "grid": {
+      "1e-03": 14.0625,
+      "3e-03": 15.0391,
+      "6e-03": 15.0391
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.003,
+      "val_acc": 14.6484375,
+      "params": 64004,
+      "param_err_pct": 0.0063,
+      "intact_n16": 13.4375,
+      "intact_n4": 13.4375,
+      "crater_375_static": 11.40625,
+      "crater_500_static": 11.8359375,
+      "wall_sec": 89.56
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.003,
+      "val_acc": 11.328125,
+      "params": 64004,
+      "param_err_pct": 0.0063,
+      "intact_n16": 13.59375,
+      "intact_n4": 13.59375,
+      "crater_375_static": 13.4765625,
+      "crater_500_static": 13.4375,
+      "wall_sec": 89.7
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.003,
+      "val_acc": 15.0390625,
+      "params": 64004,
+      "param_err_pct": 0.0063,
+      "intact_n16": 13.28125,
+      "intact_n4": 13.28125,
+      "crater_375_static": 13.28125,
+      "crater_500_static": 13.28125,
+      "wall_sec": 88.46
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.003,
+      "val_acc": 15.0390625,
+      "params": 64004,
+      "param_err_pct": 0.0063,
+      "intact_n16": 13.28125,
+      "intact_n4": 13.28125,
+      "crater_375_static": 13.28125,
+      "crater_500_static": 13.28125,
+      "wall_sec": 88.87
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.003,
+      "val_acc": 15.0390625,
+      "params": 64004,
+      "param_err_pct": 0.0063,
+      "intact_n16": 13.28125,
+      "intact_n4": 13.28125,
+      "crater_375_static": 13.28125,
+      "crater_500_static": 13.28125,
+      "wall_sec": 89.61
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.003,
+      "val_acc": 12.890625,
+      "params": 64004,
+      "param_err_pct": 0.0063,
+      "intact_n16": 12.1875,
+      "intact_n4": 12.1875,
+      "crater_375_static": 12.12890625,
+      "crater_500_static": 12.79296875,
+      "wall_sec": 89.68
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.003,
+      "val_acc": 14.6484375,
+      "params": 64004,
+      "param_err_pct": 0.0063,
+      "intact_n16": 10.625,
+      "intact_n4": 10.625,
+      "crater_375_static": 10.625,
+      "crater_500_static": 10.625,
+      "wall_sec": 90.66
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.003,
+      "val_acc": 15.0390625,
+      "params": 64004,
+      "param_err_pct": 0.0063,
+      "intact_n16": 13.28125,
+      "intact_n4": 13.28125,
+      "crater_375_static": 13.28125,
+      "crater_500_static": 13.28125,
+      "wall_sec": 89.84
+    }
+  },
+  "summary": null
+}

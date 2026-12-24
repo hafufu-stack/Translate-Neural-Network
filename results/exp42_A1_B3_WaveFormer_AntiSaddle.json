@@ -1,0 +1,270 @@
+{
+  "meta": {
+    "protocol_tag": "exp42_v9_bimodality_exactdelta_v1",
+    "task": "A1",
+    "variant": "B3_WaveFormer_AntiSaddle",
+    "d_model": 64,
+    "d_ff": 118,
+    "params": 128096,
+    "param_err_pct": 0.075,
+    "macs_256": 56197120,
+    "state_mem_kb_64": 118.5,
+    "state_mem_kb_1024": 1873.5,
+    "is_o1_constant": false,
+    "epochs": 35,
+    "n_seeds": 16
+  },
+  "val_selection": {
+    "selected": {
+      "lr": 0.001
+    },
+    "val_seeds": [
+      101,
+      202
+    ],
+    "grid": {
+      "1e-03": {
+        "mean": 100.0,
+        "sd": 0.0,
+        "obj": 100.0
+      },
+      "3e-03": {
+        "mean": 100.0,
+        "sd": 0.0,
+        "obj": 100.0
+      },
+      "6e-03": {
+        "mean": 100.0,
+        "sd": 0.0,
+        "obj": 100.0
+      }
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 49.70703125,
+      "latest_acc": 47.802734375,
+      "overwrite_acc": 68.5546875,
+      "retained_acc": 27.05078125,
+      "stale_echo_rate": 10.9375,
+      "escaped_80": false,
+      "wall_sec": 96.84
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 100.0,
+      "latest_acc": 100.0,
+      "overwrite_acc": 100.0,
+      "retained_acc": 100.0,
+      "stale_echo_rate": 0.0,
+      "escaped_80": true,
+      "wall_sec": 96.27
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 49.90234375,
+      "latest_acc": 48.291015625,
+      "overwrite_acc": 70.21484375,
+      "retained_acc": 26.3671875,
+      "stale_echo_rate": 8.69140625,
+      "escaped_80": false,
+      "wall_sec": 96.3
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 50.5859375,
+      "latest_acc": 47.8515625,
+      "overwrite_acc": 69.43359375,
+      "retained_acc": 26.26953125,
+      "stale_echo_rate": 9.27734375,
+      "escaped_80": false,
+      "wall_sec": 96.56
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 96.533203125,
+      "latest_acc": 97.998046875,
+      "overwrite_acc": 98.92578125,
+      "retained_acc": 97.0703125,
+      "stale_echo_rate": 0.9765625,
+      "escaped_80": true,
+      "wall_sec": 96.2
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 100.0,
+      "latest_acc": 100.0,
+      "overwrite_acc": 100.0,
+      "retained_acc": 100.0,
+      "stale_echo_rate": 0.0,
+      "escaped_80": true,
+      "wall_sec": 96.47
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 100.0,
+      "latest_acc": 100.0,
+      "overwrite_acc": 100.0,
+      "retained_acc": 100.0,
+      "stale_echo_rate": 0.0,
+      "escaped_80": true,
+      "wall_sec": 96.75
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 100.0,
+      "latest_acc": 100.0,
+      "overwrite_acc": 100.0,
+      "retained_acc": 100.0,
+      "stale_echo_rate": 0.0,
+      "escaped_80": true,
+      "wall_sec": 96.45
+    },
+    "4096": {
+      "seed": 4096,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 48.583984375,
+      "latest_acc": 47.94921875,
+      "overwrite_acc": 70.5078125,
+      "retained_acc": 25.390625,
+      "stale_echo_rate": 8.88671875,
+      "escaped_80": false,
+      "wall_sec": 96.46
+    },
+    "8192": {
+      "seed": 8192,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 100.0,
+      "latest_acc": 100.0,
+      "overwrite_acc": 100.0,
+      "retained_acc": 100.0,
+      "stale_echo_rate": 0.0,
+      "escaped_80": true,
+      "wall_sec": 96.42
+    },
+    "111": {
+      "seed": 111,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 100.0,
+      "latest_acc": 100.0,
+      "overwrite_acc": 100.0,
+      "retained_acc": 100.0,
+      "stale_echo_rate": 0.0,
+      "escaped_80": true,
+      "wall_sec": 96.22
+    },
+    "222": {
+      "seed": 222,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 100.0,
+      "latest_acc": 100.0,
+      "overwrite_acc": 100.0,
+      "retained_acc": 100.0,
+      "stale_echo_rate": 0.0,
+      "escaped_80": true,
+      "wall_sec": 96.34
+    },
+    "333": {
+      "seed": 333,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 100.0,
+      "latest_acc": 100.0,
+      "overwrite_acc": 100.0,
+      "retained_acc": 100.0,
+      "stale_echo_rate": 0.0,
+      "escaped_80": true,
+      "wall_sec": 96.5
+    },
+    "444": {
+      "seed": 444,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 49.267578125,
+      "latest_acc": 47.900390625,
+      "overwrite_acc": 67.96875,
+      "retained_acc": 27.83203125,
+      "stale_echo_rate": 10.15625,
+      "escaped_80": false,
+      "wall_sec": 96.31
+    },
+    "555": {
+      "seed": 555,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 100.0,
+      "latest_acc": 100.0,
+      "overwrite_acc": 100.0,
+      "retained_acc": 100.0,
+      "stale_echo_rate": 0.0,
+      "escaped_80": true,
+      "wall_sec": 96.3
+    },
+    "666": {
+      "seed": 666,
+      "lr": 0.001,
+      "params": 128096,
+      "param_err_pct": 0.075,
+      "diverged": false,
+      "val_latest_acc": 100.0,
+      "latest_acc": 100.0,
+      "overwrite_acc": 100.0,
+      "retained_acc": 100.0,
+      "stale_echo_rate": 0.0,
+      "escaped_80": true,
+      "wall_sec": 96.56
+    }
+  },
+  "summary": null
+}
