@@ -1,0 +1,451 @@
+{
+  "meta": {
+    "variant": "MitoticContinuousTNN70A",
+    "params": 63995,
+    "param_err_pct": 0.0078
+  },
+  "val_selection": null,
+  "seeds": {
+    "42": {
+      "F1_Symmetric": {
+        "4": {
+          "acc": 91.7969,
+          "role_div": 0.7625,
+          "spatial_spread": 2.077,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 91.9922,
+          "role_div": 0.6497,
+          "spatial_spread": 1.7901,
+          "mass_std": 0.0
+        },
+        "16": {
+          "acc": 91.9922,
+          "role_div": 0.6075,
+          "spatial_spread": 1.6776,
+          "mass_std": 0.0
+        },
+        "24": {
+          "acc": 92.5781,
+          "role_div": 0.5956,
+          "spatial_spread": 1.648,
+          "mass_std": 0.0
+        }
+      },
+      "F2_Asymmetric": {
+        "4": {
+          "acc": 91.4062,
+          "role_div": 0.7576,
+          "spatial_spread": 2.0814,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 99.4141,
+          "role_div": 0.8421,
+          "spatial_spread": 1.861,
+          "mass_std": 0.4169
+        },
+        "16": {
+          "acc": 99.8047,
+          "role_div": 0.7884,
+          "spatial_spread": 1.8094,
+          "mass_std": 0.4028
+        },
+        "24": {
+          "acc": 99.4141,
+          "role_div": 0.744,
+          "spatial_spread": 1.7858,
+          "mass_std": 0.3756
+        }
+      },
+      "wall_sec": 55.66
+    },
+    "137": {
+      "F1_Symmetric": {
+        "4": {
+          "acc": 90.0391,
+          "role_div": 0.9269,
+          "spatial_spread": 2.0824,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 90.625,
+          "role_div": 0.7874,
+          "spatial_spread": 1.7944,
+          "mass_std": 0.0
+        },
+        "16": {
+          "acc": 90.625,
+          "role_div": 0.7381,
+          "spatial_spread": 1.6815,
+          "mass_std": 0.0
+        },
+        "24": {
+          "acc": 91.6016,
+          "role_div": 0.725,
+          "spatial_spread": 1.652,
+          "mass_std": 0.0
+        }
+      },
+      "F2_Asymmetric": {
+        "4": {
+          "acc": 89.8438,
+          "role_div": 0.9235,
+          "spatial_spread": 2.086,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 98.4375,
+          "role_div": 0.9382,
+          "spatial_spread": 1.8783,
+          "mass_std": 0.4169
+        },
+        "16": {
+          "acc": 99.8047,
+          "role_div": 0.8487,
+          "spatial_spread": 1.8092,
+          "mass_std": 0.4028
+        },
+        "24": {
+          "acc": 99.2188,
+          "role_div": 0.8319,
+          "spatial_spread": 1.7872,
+          "mass_std": 0.3756
+        }
+      },
+      "wall_sec": 52.72
+    },
+    "256": {
+      "F1_Symmetric": {
+        "4": {
+          "acc": 90.0391,
+          "role_div": 0.9872,
+          "spatial_spread": 2.0963,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 91.2109,
+          "role_div": 0.8403,
+          "spatial_spread": 1.8065,
+          "mass_std": 0.0
+        },
+        "16": {
+          "acc": 91.0156,
+          "role_div": 0.7853,
+          "spatial_spread": 1.6909,
+          "mass_std": 0.0
+        },
+        "24": {
+          "acc": 91.9922,
+          "role_div": 0.7681,
+          "spatial_spread": 1.6609,
+          "mass_std": 0.0
+        }
+      },
+      "F2_Asymmetric": {
+        "4": {
+          "acc": 89.8438,
+          "role_div": 0.9844,
+          "spatial_spread": 2.0988,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 98.6328,
+          "role_div": 0.9249,
+          "spatial_spread": 1.8728,
+          "mass_std": 0.4169
+        },
+        "16": {
+          "acc": 99.6094,
+          "role_div": 0.8114,
+          "spatial_spread": 1.8171,
+          "mass_std": 0.4028
+        },
+        "24": {
+          "acc": 99.6094,
+          "role_div": 0.7531,
+          "spatial_spread": 1.7916,
+          "mass_std": 0.3756
+        }
+      },
+      "wall_sec": 52.36
+    },
+    "512": {
+      "F1_Symmetric": {
+        "4": {
+          "acc": 89.2578,
+          "role_div": 0.9395,
+          "spatial_spread": 2.074,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 90.2344,
+          "role_div": 0.8074,
+          "spatial_spread": 1.787,
+          "mass_std": 0.0
+        },
+        "16": {
+          "acc": 90.8203,
+          "role_div": 0.756,
+          "spatial_spread": 1.6735,
+          "mass_std": 0.0
+        },
+        "24": {
+          "acc": 91.6016,
+          "role_div": 0.7393,
+          "spatial_spread": 1.6439,
+          "mass_std": 0.0
+        }
+      },
+      "F2_Asymmetric": {
+        "4": {
+          "acc": 88.8672,
+          "role_div": 0.9348,
+          "spatial_spread": 2.0782,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 98.2422,
+          "role_div": 0.8885,
+          "spatial_spread": 1.8583,
+          "mass_std": 0.4169
+        },
+        "16": {
+          "acc": 99.8047,
+          "role_div": 0.7533,
+          "spatial_spread": 1.8174,
+          "mass_std": 0.4028
+        },
+        "24": {
+          "acc": 98.8281,
+          "role_div": 0.7083,
+          "spatial_spread": 1.7904,
+          "mass_std": 0.3756
+        }
+      },
+      "wall_sec": 53.5
+    },
+    "777": {
+      "F1_Symmetric": {
+        "4": {
+          "acc": 90.8203,
+          "role_div": 1.009,
+          "spatial_spread": 2.0752,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 90.8203,
+          "role_div": 0.8567,
+          "spatial_spread": 1.7882,
+          "mass_std": 0.0
+        },
+        "16": {
+          "acc": 91.4062,
+          "role_div": 0.8033,
+          "spatial_spread": 1.6758,
+          "mass_std": 0.0
+        },
+        "24": {
+          "acc": 93.1641,
+          "role_div": 0.7879,
+          "spatial_spread": 1.6462,
+          "mass_std": 0.0
+        }
+      },
+      "F2_Asymmetric": {
+        "4": {
+          "acc": 90.625,
+          "role_div": 1.0036,
+          "spatial_spread": 2.0795,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 99.0234,
+          "role_div": 0.963,
+          "spatial_spread": 1.8598,
+          "mass_std": 0.4169
+        },
+        "16": {
+          "acc": 100.0,
+          "role_div": 0.8897,
+          "spatial_spread": 1.8124,
+          "mass_std": 0.4028
+        },
+        "24": {
+          "acc": 99.6094,
+          "role_div": 0.8653,
+          "spatial_spread": 1.7872,
+          "mass_std": 0.3756
+        }
+      },
+      "wall_sec": 52.67
+    },
+    "1024": {
+      "F1_Symmetric": {
+        "4": {
+          "acc": 93.5547,
+          "role_div": 0.9132,
+          "spatial_spread": 2.0834,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 93.9453,
+          "role_div": 0.7777,
+          "spatial_spread": 1.7955,
+          "mass_std": 0.0
+        },
+        "16": {
+          "acc": 93.3594,
+          "role_div": 0.7315,
+          "spatial_spread": 1.6827,
+          "mass_std": 0.0
+        },
+        "24": {
+          "acc": 93.75,
+          "role_div": 0.7134,
+          "spatial_spread": 1.6528,
+          "mass_std": 0.0
+        }
+      },
+      "F2_Asymmetric": {
+        "4": {
+          "acc": 93.3594,
+          "role_div": 0.9093,
+          "spatial_spread": 2.0868,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 99.2188,
+          "role_div": 0.8174,
+          "spatial_spread": 1.8601,
+          "mass_std": 0.4169
+        },
+        "16": {
+          "acc": 99.8047,
+          "role_div": 0.7615,
+          "spatial_spread": 1.8091,
+          "mass_std": 0.4028
+        },
+        "24": {
+          "acc": 98.2422,
+          "role_div": 0.7038,
+          "spatial_spread": 1.788,
+          "mass_std": 0.3756
+        }
+      },
+      "wall_sec": 51.49
+    },
+    "1337": {
+      "F1_Symmetric": {
+        "4": {
+          "acc": 88.6719,
+          "role_div": 0.8181,
+          "spatial_spread": 2.0736,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 88.8672,
+          "role_div": 0.6964,
+          "spatial_spread": 1.7869,
+          "mass_std": 0.0
+        },
+        "16": {
+          "acc": 88.8672,
+          "role_div": 0.6558,
+          "spatial_spread": 1.6741,
+          "mass_std": 0.0
+        },
+        "24": {
+          "acc": 90.0391,
+          "role_div": 0.6426,
+          "spatial_spread": 1.6443,
+          "mass_std": 0.0
+        }
+      },
+      "F2_Asymmetric": {
+        "4": {
+          "acc": 88.0859,
+          "role_div": 0.8142,
+          "spatial_spread": 2.0783,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 97.8516,
+          "role_div": 0.9015,
+          "spatial_spread": 1.8702,
+          "mass_std": 0.4169
+        },
+        "16": {
+          "acc": 99.6094,
+          "role_div": 0.812,
+          "spatial_spread": 1.8088,
+          "mass_std": 0.4028
+        },
+        "24": {
+          "acc": 99.2188,
+          "role_div": 0.7638,
+          "spatial_spread": 1.7859,
+          "mass_std": 0.3756
+        }
+      },
+      "wall_sec": 52.63
+    },
+    "2026": {
+      "F1_Symmetric": {
+        "4": {
+          "acc": 89.0625,
+          "role_div": 0.7994,
+          "spatial_spread": 2.0755,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 89.4531,
+          "role_div": 0.6808,
+          "spatial_spread": 1.7892,
+          "mass_std": 0.0
+        },
+        "16": {
+          "acc": 90.4297,
+          "role_div": 0.6385,
+          "spatial_spread": 1.677,
+          "mass_std": 0.0
+        },
+        "24": {
+          "acc": 91.4062,
+          "role_div": 0.625,
+          "spatial_spread": 1.6477,
+          "mass_std": 0.0
+        }
+      },
+      "F2_Asymmetric": {
+        "4": {
+          "acc": 88.4766,
+          "role_div": 0.7953,
+          "spatial_spread": 2.0798,
+          "mass_std": 0.0
+        },
+        "8": {
+          "acc": 98.8281,
+          "role_div": 0.7919,
+          "spatial_spread": 1.8565,
+          "mass_std": 0.4169
+        },
+        "16": {
+          "acc": 99.6094,
+          "role_div": 0.7446,
+          "spatial_spread": 1.8076,
+          "mass_std": 0.4028
+        },
+        "24": {
+          "acc": 99.6094,
+          "role_div": 0.6906,
+          "spatial_spread": 1.7856,
+          "mass_std": 0.3756
+        }
+      },
+      "wall_sec": 52.42
+    }
+  },
+  "summary": null
+}

@@ -1,0 +1,478 @@
+{
+  "meta": {
+    "protocol_tag": "exp58_v13_metrla_liquid_2d_v1",
+    "variant": "G3_CoordFree_Set_PortRebalance",
+    "params": 79267,
+    "param_err_pct": 0.9163,
+    "epochs": 26,
+    "n_seeds": 8,
+    "n_sensors": 207
+  },
+  "val_selection": {
+    "selected_lr": 0.01,
+    "val_grid_mae": {
+      "1e-03": 5.3907,
+      "3e-03": 4.3925,
+      "1e-02": 3.8047
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.01,
+      "params": 79267,
+      "param_err_pct": 0.9163,
+      "val_mae": 3.5122,
+      "evals": {
+        "G3_CoordFree_Set_PortRebalance": {
+          "intact": {
+            "mae_15m": 3.6644,
+            "mae_30m": 3.7664,
+            "mae_60m": 4.0262,
+            "mean_mae": 3.8188,
+            "rmse": 7.1109,
+            "crater_mae": 3.8188,
+            "congestion_f1": 77.9213
+          },
+          "crater_20": {
+            "mae_15m": 4.0762,
+            "mae_30m": 4.173,
+            "mae_60m": 4.4189,
+            "mean_mae": 4.2224,
+            "rmse": 7.645,
+            "crater_mae": 4.9379,
+            "congestion_f1": 75.2311
+          },
+          "crater_30": {
+            "mae_15m": 4.4226,
+            "mae_30m": 4.4995,
+            "mae_60m": 4.7034,
+            "mean_mae": 4.5416,
+            "rmse": 8.1473,
+            "crater_mae": 5.2772,
+            "congestion_f1": 72.4856
+          },
+          "random_25": {
+            "mae_15m": 3.8518,
+            "mae_30m": 3.9455,
+            "mae_60m": 4.2044,
+            "mean_mae": 4.0003,
+            "rmse": 7.3446,
+            "crater_mae": 4.0142,
+            "congestion_f1": 77.0566
+          },
+          "progressive_drift": {
+            "mae_15m": 4.5056,
+            "mae_30m": 4.5513,
+            "mae_60m": 4.6505,
+            "mean_mae": 4.569,
+            "rmse": 7.6028,
+            "crater_mae": 4.7564,
+            "congestion_f1": 76.8628
+          }
+        }
+      },
+      "wall_sec": 228.8
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.01,
+      "params": 79267,
+      "param_err_pct": 0.9163,
+      "val_mae": 3.5074,
+      "evals": {
+        "G3_CoordFree_Set_PortRebalance": {
+          "intact": {
+            "mae_15m": 3.6593,
+            "mae_30m": 3.7615,
+            "mae_60m": 3.9963,
+            "mean_mae": 3.8054,
+            "rmse": 7.0664,
+            "crater_mae": 3.8054,
+            "congestion_f1": 78.2722
+          },
+          "crater_20": {
+            "mae_15m": 4.0157,
+            "mae_30m": 4.0923,
+            "mae_60m": 4.3209,
+            "mean_mae": 4.1428,
+            "rmse": 7.5128,
+            "crater_mae": 4.7603,
+            "congestion_f1": 75.8328
+          },
+          "crater_30": {
+            "mae_15m": 4.2916,
+            "mae_30m": 4.353,
+            "mae_60m": 4.5338,
+            "mean_mae": 4.3926,
+            "rmse": 7.8775,
+            "crater_mae": 5.0073,
+            "congestion_f1": 73.8204
+          },
+          "random_25": {
+            "mae_15m": 3.786,
+            "mae_30m": 3.8843,
+            "mae_60m": 4.1085,
+            "mean_mae": 3.926,
+            "rmse": 7.2144,
+            "crater_mae": 3.8551,
+            "congestion_f1": 77.5642
+          },
+          "progressive_drift": {
+            "mae_15m": 4.4278,
+            "mae_30m": 4.505,
+            "mae_60m": 4.7964,
+            "mean_mae": 4.5762,
+            "rmse": 7.5919,
+            "crater_mae": 4.6861,
+            "congestion_f1": 77.2569
+          }
+        }
+      },
+      "wall_sec": 78.49
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.01,
+      "params": 79267,
+      "param_err_pct": 0.9163,
+      "val_mae": 3.4454,
+      "evals": {
+        "G3_CoordFree_Set_PortRebalance": {
+          "intact": {
+            "mae_15m": 3.573,
+            "mae_30m": 3.6939,
+            "mae_60m": 3.9442,
+            "mean_mae": 3.7367,
+            "rmse": 6.9841,
+            "crater_mae": 3.7367,
+            "congestion_f1": 78.7598
+          },
+          "crater_20": {
+            "mae_15m": 4.018,
+            "mae_30m": 4.1232,
+            "mae_60m": 4.3522,
+            "mean_mae": 4.1642,
+            "rmse": 7.5833,
+            "crater_mae": 4.9203,
+            "congestion_f1": 75.5247
+          },
+          "crater_30": {
+            "mae_15m": 4.3512,
+            "mae_30m": 4.4322,
+            "mae_60m": 4.6063,
+            "mean_mae": 4.463,
+            "rmse": 8.0823,
+            "crater_mae": 5.1864,
+            "congestion_f1": 72.7763
+          },
+          "random_25": {
+            "mae_15m": 3.721,
+            "mae_30m": 3.8268,
+            "mae_60m": 4.0642,
+            "mean_mae": 3.8704,
+            "rmse": 7.161,
+            "crater_mae": 3.9514,
+            "congestion_f1": 77.8532
+          },
+          "progressive_drift": {
+            "mae_15m": 4.618,
+            "mae_30m": 4.6716,
+            "mae_60m": 4.8653,
+            "mean_mae": 4.7181,
+            "rmse": 7.6813,
+            "crater_mae": 4.8533,
+            "congestion_f1": 77.0211
+          }
+        }
+      },
+      "wall_sec": 58.26
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.01,
+      "params": 79267,
+      "param_err_pct": 0.9163,
+      "val_mae": 4.4218,
+      "evals": {
+        "G3_CoordFree_Set_PortRebalance": {
+          "intact": {
+            "mae_15m": 4.5706,
+            "mae_30m": 4.6715,
+            "mae_60m": 5.0093,
+            "mean_mae": 4.7502,
+            "rmse": 8.0884,
+            "crater_mae": 4.7502,
+            "congestion_f1": 72.5491
+          },
+          "crater_20": {
+            "mae_15m": 4.7323,
+            "mae_30m": 4.8349,
+            "mae_60m": 5.1736,
+            "mean_mae": 4.9133,
+            "rmse": 8.3682,
+            "crater_mae": 5.3482,
+            "congestion_f1": 70.783
+          },
+          "crater_30": {
+            "mae_15m": 4.9555,
+            "mae_30m": 5.0397,
+            "mae_60m": 5.321,
+            "mean_mae": 5.1052,
+            "rmse": 8.6225,
+            "crater_mae": 5.5481,
+            "congestion_f1": 69.3676
+          },
+          "random_25": {
+            "mae_15m": 4.6515,
+            "mae_30m": 4.7495,
+            "mae_60m": 5.0761,
+            "mean_mae": 4.8254,
+            "rmse": 8.1524,
+            "crater_mae": 4.8553,
+            "congestion_f1": 72.6251
+          },
+          "progressive_drift": {
+            "mae_15m": 5.4723,
+            "mae_30m": 5.7251,
+            "mae_60m": 5.8895,
+            "mean_mae": 5.6952,
+            "rmse": 8.6635,
+            "crater_mae": 5.719,
+            "congestion_f1": 71.8871
+          }
+        }
+      },
+      "wall_sec": 58.34
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.01,
+      "params": 79267,
+      "param_err_pct": 0.9163,
+      "val_mae": 3.579,
+      "evals": {
+        "G3_CoordFree_Set_PortRebalance": {
+          "intact": {
+            "mae_15m": 3.7371,
+            "mae_30m": 3.8346,
+            "mae_60m": 4.0521,
+            "mean_mae": 3.8744,
+            "rmse": 7.2348,
+            "crater_mae": 3.8744,
+            "congestion_f1": 77.583
+          },
+          "crater_20": {
+            "mae_15m": 4.1518,
+            "mae_30m": 4.2379,
+            "mae_60m": 4.4299,
+            "mean_mae": 4.273,
+            "rmse": 7.7274,
+            "crater_mae": 5.0015,
+            "congestion_f1": 75.0467
+          },
+          "crater_30": {
+            "mae_15m": 4.4122,
+            "mae_30m": 4.477,
+            "mae_60m": 4.6348,
+            "mean_mae": 4.5078,
+            "rmse": 8.1129,
+            "crater_mae": 5.1689,
+            "congestion_f1": 72.9972
+          },
+          "random_25": {
+            "mae_15m": 3.869,
+            "mae_30m": 3.9572,
+            "mae_60m": 4.1532,
+            "mean_mae": 3.9929,
+            "rmse": 7.3798,
+            "crater_mae": 4.1672,
+            "congestion_f1": 77.1044
+          },
+          "progressive_drift": {
+            "mae_15m": 4.6099,
+            "mae_30m": 4.598,
+            "mae_60m": 4.8352,
+            "mean_mae": 4.6809,
+            "rmse": 7.7339,
+            "crater_mae": 4.8961,
+            "congestion_f1": 76.6029
+          }
+        }
+      },
+      "wall_sec": 58.23
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.01,
+      "params": 79267,
+      "param_err_pct": 0.9163,
+      "val_mae": 3.4924,
+      "evals": {
+        "G3_CoordFree_Set_PortRebalance": {
+          "intact": {
+            "mae_15m": 3.649,
+            "mae_30m": 3.7598,
+            "mae_60m": 4.004,
+            "mean_mae": 3.804,
+            "rmse": 7.0776,
+            "crater_mae": 3.804,
+            "congestion_f1": 78.182
+          },
+          "crater_20": {
+            "mae_15m": 4.1351,
+            "mae_30m": 4.2397,
+            "mae_60m": 4.4662,
+            "mean_mae": 4.2801,
+            "rmse": 7.6806,
+            "crater_mae": 4.9391,
+            "congestion_f1": 75.3569
+          },
+          "crater_30": {
+            "mae_15m": 4.4777,
+            "mae_30m": 4.5694,
+            "mae_60m": 4.7526,
+            "mean_mae": 4.5996,
+            "rmse": 8.1674,
+            "crater_mae": 5.328,
+            "congestion_f1": 72.5073
+          },
+          "random_25": {
+            "mae_15m": 3.7972,
+            "mae_30m": 3.9125,
+            "mae_60m": 4.1449,
+            "mean_mae": 3.9513,
+            "rmse": 7.2523,
+            "crater_mae": 3.9231,
+            "congestion_f1": 77.4717
+          },
+          "progressive_drift": {
+            "mae_15m": 4.4827,
+            "mae_30m": 4.5384,
+            "mae_60m": 4.7754,
+            "mean_mae": 4.5986,
+            "rmse": 7.5909,
+            "crater_mae": 4.6584,
+            "congestion_f1": 76.9978
+          }
+        }
+      },
+      "wall_sec": 57.75
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.01,
+      "params": 79267,
+      "param_err_pct": 0.9163,
+      "val_mae": 3.5711,
+      "evals": {
+        "G3_CoordFree_Set_PortRebalance": {
+          "intact": {
+            "mae_15m": 3.7424,
+            "mae_30m": 3.838,
+            "mae_60m": 4.0334,
+            "mean_mae": 3.8711,
+            "rmse": 7.2567,
+            "crater_mae": 3.8711,
+            "congestion_f1": 77.3587
+          },
+          "crater_20": {
+            "mae_15m": 4.2632,
+            "mae_30m": 4.3311,
+            "mae_60m": 4.5021,
+            "mean_mae": 4.3652,
+            "rmse": 7.7894,
+            "crater_mae": 4.9739,
+            "congestion_f1": 74.8807
+          },
+          "crater_30": {
+            "mae_15m": 4.5924,
+            "mae_30m": 4.6437,
+            "mae_60m": 4.7813,
+            "mean_mae": 4.6723,
+            "rmse": 8.1684,
+            "crater_mae": 5.265,
+            "congestion_f1": 72.9024
+          },
+          "random_25": {
+            "mae_15m": 3.8693,
+            "mae_30m": 3.9667,
+            "mae_60m": 4.1624,
+            "mean_mae": 3.9993,
+            "rmse": 7.4193,
+            "crater_mae": 4.1097,
+            "congestion_f1": 76.6043
+          },
+          "progressive_drift": {
+            "mae_15m": 4.5465,
+            "mae_30m": 4.7174,
+            "mae_60m": 4.982,
+            "mean_mae": 4.7483,
+            "rmse": 7.7471,
+            "crater_mae": 4.8584,
+            "congestion_f1": 76.348
+          }
+        }
+      },
+      "wall_sec": 58.42
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.01,
+      "params": 79267,
+      "param_err_pct": 0.9163,
+      "val_mae": 3.5531,
+      "evals": {
+        "G3_CoordFree_Set_PortRebalance": {
+          "intact": {
+            "mae_15m": 3.6975,
+            "mae_30m": 3.8007,
+            "mae_60m": 4.0417,
+            "mean_mae": 3.8464,
+            "rmse": 7.1102,
+            "crater_mae": 3.8464,
+            "congestion_f1": 78.0788
+          },
+          "crater_20": {
+            "mae_15m": 4.1134,
+            "mae_30m": 4.2022,
+            "mae_60m": 4.4234,
+            "mean_mae": 4.2461,
+            "rmse": 7.6356,
+            "crater_mae": 4.9535,
+            "congestion_f1": 75.6054
+          },
+          "crater_30": {
+            "mae_15m": 4.4668,
+            "mae_30m": 4.5398,
+            "mae_60m": 4.7269,
+            "mean_mae": 4.5777,
+            "rmse": 8.1099,
+            "crater_mae": 5.2946,
+            "congestion_f1": 72.9968
+          },
+          "random_25": {
+            "mae_15m": 3.8562,
+            "mae_30m": 3.9374,
+            "mae_60m": 4.1879,
+            "mean_mae": 3.9936,
+            "rmse": 7.2541,
+            "crater_mae": 3.9888,
+            "congestion_f1": 77.5823
+          },
+          "progressive_drift": {
+            "mae_15m": 4.7609,
+            "mae_30m": 4.7764,
+            "mae_60m": 5.0052,
+            "mean_mae": 4.8474,
+            "rmse": 7.7249,
+            "crater_mae": 5.0172,
+            "congestion_f1": 76.6035
+          }
+        }
+      },
+      "wall_sec": 58.36
+    }
+  },
+  "summary": null
+}

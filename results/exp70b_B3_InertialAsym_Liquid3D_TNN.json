@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "variant": "B3_InertialAsym_Liquid3D_TNN",
+    "params": 64099,
+    "param_err_pct": 0.1547
+  },
+  "val_selection": null,
+  "seeds": {
+    "42": {
+      "intact_fwd_dist": 3.0885,
+      "intact_slit_cleared_pct": 100.0,
+      "severed25_fwd_dist": 2.6814,
+      "severed25_slit_cleared_pct": 100.0,
+      "severed25_retention_pct": 86.819,
+      "inertia_std": 0.2451,
+      "min_height": 0.531,
+      "wall_sec": 34.93
+    },
+    "137": {
+      "intact_fwd_dist": 3.0875,
+      "intact_slit_cleared_pct": 100.0,
+      "severed25_fwd_dist": 2.7016,
+      "severed25_slit_cleared_pct": 100.0,
+      "severed25_retention_pct": 87.499,
+      "inertia_std": 0.2431,
+      "min_height": 0.6026,
+      "wall_sec": 25.65
+    },
+    "256": {
+      "intact_fwd_dist": 2.8603,
+      "intact_slit_cleared_pct": 100.0,
+      "severed25_fwd_dist": 2.4252,
+      "severed25_slit_cleared_pct": 100.0,
+      "severed25_retention_pct": 84.789,
+      "inertia_std": 0.2465,
+      "min_height": 0.8194,
+      "wall_sec": 25.64
+    },
+    "512": {
+      "intact_fwd_dist": 3.0339,
+      "intact_slit_cleared_pct": 100.0,
+      "severed25_fwd_dist": 2.6468,
+      "severed25_slit_cleared_pct": 100.0,
+      "severed25_retention_pct": 87.241,
+      "inertia_std": 0.2428,
+      "min_height": 0.6165,
+      "wall_sec": 25.73
+    },
+    "777": {
+      "intact_fwd_dist": 3.2248,
+      "intact_slit_cleared_pct": 100.0,
+      "severed25_fwd_dist": 2.8551,
+      "severed25_slit_cleared_pct": 100.0,
+      "severed25_retention_pct": 88.536,
+      "inertia_std": 0.2472,
+      "min_height": 0.5825,
+      "wall_sec": 25.69
+    },
+    "1024": {
+      "intact_fwd_dist": 2.913,
+      "intact_slit_cleared_pct": 100.0,
+      "severed25_fwd_dist": 2.5003,
+      "severed25_slit_cleared_pct": 100.0,
+      "severed25_retention_pct": 85.833,
+      "inertia_std": 0.2438,
+      "min_height": 0.4854,
+      "wall_sec": 25.78
+    },
+    "1337": {
+      "intact_fwd_dist": 2.5865,
+      "intact_slit_cleared_pct": 100.0,
+      "severed25_fwd_dist": 2.2262,
+      "severed25_slit_cleared_pct": 100.0,
+      "severed25_retention_pct": 86.072,
+      "inertia_std": 0.2452,
+      "min_height": 1.126,
+      "wall_sec": 25.77
+    },
+    "2026": {
+      "intact_fwd_dist": 3.1603,
+      "intact_slit_cleared_pct": 100.0,
+      "severed25_fwd_dist": 2.7669,
+      "severed25_slit_cleared_pct": 100.0,
+      "severed25_retention_pct": 87.552,
+      "inertia_std": 0.2451,
+      "min_height": 0.5854,
+      "wall_sec": 25.75
+    }
+  },
+  "summary": null
+}

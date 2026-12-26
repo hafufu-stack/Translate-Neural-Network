@@ -1,0 +1,358 @@
+{
+  "meta": {
+    "protocol_tag": "exp59_v13_3deeg_fusion_v1",
+    "variant": "E4_LiquidTNN_3D_Base_HGv4",
+    "params": 64206,
+    "param_err_pct": 0.3219,
+    "epochs": 36,
+    "n_seeds": 8,
+    "n_channels": 64
+  },
+  "val_selection": {
+    "selected_lr": 0.01,
+    "val_grid_f1": {
+      "1e-03": 39.8964,
+      "3e-03": 37.831,
+      "1e-02": 41.9165
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.01,
+      "params": 64206,
+      "param_err_pct": 0.3219,
+      "val_f1": 39.0981,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E4_LiquidTNN_3D_HealOFF_HGv4": {
+          "intact": {
+            "acc": 39.8693,
+            "macro_f1": 39.6394
+          },
+          "silent_crater": {
+            "acc": 39.3791,
+            "macro_f1": 38.7771
+          },
+          "stealth_crater": {
+            "acc": 39.3791,
+            "macro_f1": 38.7697
+          }
+        },
+        "E5_LiquidTNN_3D_HealON_HGv4": {
+          "intact": {
+            "acc": 42.4837,
+            "macro_f1": 41.9309
+          },
+          "silent_crater": {
+            "acc": 37.7451,
+            "macro_f1": 37.1232
+          },
+          "stealth_crater": {
+            "acc": 37.9085,
+            "macro_f1": 37.2898
+          }
+        }
+      },
+      "wall_sec": 17.76
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.01,
+      "params": 64206,
+      "param_err_pct": 0.3219,
+      "val_f1": 44.2404,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E4_LiquidTNN_3D_HealOFF_HGv4": {
+          "intact": {
+            "acc": 45.098,
+            "macro_f1": 42.6501
+          },
+          "silent_crater": {
+            "acc": 44.1176,
+            "macro_f1": 40.803
+          },
+          "stealth_crater": {
+            "acc": 44.6078,
+            "macro_f1": 41.161
+          }
+        },
+        "E5_LiquidTNN_3D_HealON_HGv4": {
+          "intact": {
+            "acc": 44.4444,
+            "macro_f1": 41.4611
+          },
+          "silent_crater": {
+            "acc": 43.4641,
+            "macro_f1": 40.9389
+          },
+          "stealth_crater": {
+            "acc": 43.6274,
+            "macro_f1": 41.1045
+          }
+        }
+      },
+      "wall_sec": 17.36
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.01,
+      "params": 64206,
+      "param_err_pct": 0.3219,
+      "val_f1": 40.5731,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E4_LiquidTNN_3D_HealOFF_HGv4": {
+          "intact": {
+            "acc": 45.7516,
+            "macro_f1": 41.6388
+          },
+          "silent_crater": {
+            "acc": 45.2614,
+            "macro_f1": 39.0624
+          },
+          "stealth_crater": {
+            "acc": 45.2614,
+            "macro_f1": 39.0191
+          }
+        },
+        "E5_LiquidTNN_3D_HealON_HGv4": {
+          "intact": {
+            "acc": 47.0588,
+            "macro_f1": 42.4014
+          },
+          "silent_crater": {
+            "acc": 46.5686,
+            "macro_f1": 41.9054
+          },
+          "stealth_crater": {
+            "acc": 46.5686,
+            "macro_f1": 41.9054
+          }
+        }
+      },
+      "wall_sec": 17.91
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.01,
+      "params": 64206,
+      "param_err_pct": 0.3219,
+      "val_f1": 37.9981,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E4_LiquidTNN_3D_HealOFF_HGv4": {
+          "intact": {
+            "acc": 41.8301,
+            "macro_f1": 39.8592
+          },
+          "silent_crater": {
+            "acc": 37.4183,
+            "macro_f1": 35.5191
+          },
+          "stealth_crater": {
+            "acc": 37.4183,
+            "macro_f1": 35.4986
+          }
+        },
+        "E5_LiquidTNN_3D_HealON_HGv4": {
+          "intact": {
+            "acc": 43.1373,
+            "macro_f1": 41.1547
+          },
+          "silent_crater": {
+            "acc": 40.0327,
+            "macro_f1": 37.28
+          },
+          "stealth_crater": {
+            "acc": 39.8693,
+            "macro_f1": 37.1666
+          }
+        }
+      },
+      "wall_sec": 17.6
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.01,
+      "params": 64206,
+      "param_err_pct": 0.3219,
+      "val_f1": 40.7949,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E4_LiquidTNN_3D_HealOFF_HGv4": {
+          "intact": {
+            "acc": 40.5229,
+            "macro_f1": 39.3489
+          },
+          "silent_crater": {
+            "acc": 38.3987,
+            "macro_f1": 36.5935
+          },
+          "stealth_crater": {
+            "acc": 38.0719,
+            "macro_f1": 36.212
+          }
+        },
+        "E5_LiquidTNN_3D_HealON_HGv4": {
+          "intact": {
+            "acc": 41.1765,
+            "macro_f1": 39.9991
+          },
+          "silent_crater": {
+            "acc": 37.4183,
+            "macro_f1": 34.7196
+          },
+          "stealth_crater": {
+            "acc": 37.5817,
+            "macro_f1": 35.0452
+          }
+        }
+      },
+      "wall_sec": 17.6
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.01,
+      "params": 64206,
+      "param_err_pct": 0.3219,
+      "val_f1": 38.989,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E4_LiquidTNN_3D_HealOFF_HGv4": {
+          "intact": {
+            "acc": 39.8693,
+            "macro_f1": 32.4553
+          },
+          "silent_crater": {
+            "acc": 41.1765,
+            "macro_f1": 34.1166
+          },
+          "stealth_crater": {
+            "acc": 41.1765,
+            "macro_f1": 34.1166
+          }
+        },
+        "E5_LiquidTNN_3D_HealON_HGv4": {
+          "intact": {
+            "acc": 39.8693,
+            "macro_f1": 32.8546
+          },
+          "silent_crater": {
+            "acc": 40.0327,
+            "macro_f1": 33.156
+          },
+          "stealth_crater": {
+            "acc": 40.0327,
+            "macro_f1": 32.994
+          }
+        }
+      },
+      "wall_sec": 13.86
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.01,
+      "params": 64206,
+      "param_err_pct": 0.3219,
+      "val_f1": 39.3457,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E4_LiquidTNN_3D_HealOFF_HGv4": {
+          "intact": {
+            "acc": 43.1373,
+            "macro_f1": 37.6325
+          },
+          "silent_crater": {
+            "acc": 43.3007,
+            "macro_f1": 38.3294
+          },
+          "stealth_crater": {
+            "acc": 43.6275,
+            "macro_f1": 38.7782
+          }
+        },
+        "E5_LiquidTNN_3D_HealON_HGv4": {
+          "intact": {
+            "acc": 43.1373,
+            "macro_f1": 38.3275
+          },
+          "silent_crater": {
+            "acc": 45.4248,
+            "macro_f1": 39.3069
+          },
+          "stealth_crater": {
+            "acc": 45.4248,
+            "macro_f1": 39.3069
+          }
+        }
+      },
+      "wall_sec": 13.87
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.01,
+      "params": 64206,
+      "param_err_pct": 0.3219,
+      "val_f1": 40.8124,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E4_LiquidTNN_3D_HealOFF_HGv4": {
+          "intact": {
+            "acc": 42.4837,
+            "macro_f1": 38.4021
+          },
+          "silent_crater": {
+            "acc": 41.8301,
+            "macro_f1": 38.2977
+          },
+          "stealth_crater": {
+            "acc": 41.8301,
+            "macro_f1": 38.2977
+          }
+        },
+        "E5_LiquidTNN_3D_HealON_HGv4": {
+          "intact": {
+            "acc": 42.4837,
+            "macro_f1": 38.7669
+          },
+          "silent_crater": {
+            "acc": 40.5229,
+            "macro_f1": 35.2598
+          },
+          "stealth_crater": {
+            "acc": 41.1765,
+            "macro_f1": 35.9968
+          }
+        }
+      },
+      "wall_sec": 14.08
+    }
+  },
+  "summary": null
+}

@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "protocol_tag": "exp51_v12_detachable_probe_v1",
+    "variant": "P3_Morpho3D_SplitTally_Probe",
+    "params": 64104,
+    "param_err_pct": 0.1625,
+    "n_keys": 6,
+    "n_vals": 8,
+    "chance_acc_pct": 12.5,
+    "epochs": 36,
+    "n_seeds": 8
+  },
+  "val_selection": {
+    "selected_lr": 0.01,
+    "val_grid_acc": {
+      "1e-03": 36.1979,
+      "3e-03": 36.4909,
+      "1e-02": 36.9792
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.01,
+      "params": 64104,
+      "param_err_pct": 0.1625,
+      "val_refusion_acc": 84.7982,
+      "legit_refusion_acc": 85.3027,
+      "adversary_leak_acc": 23.5189,
+      "fake_body_refusion_acc": 13.4603,
+      "secret_protection_margin": 61.7839,
+      "anchor_perturb_curve": {
+        "0.00": 85.3027,
+        "0.05": 85.0423,
+        "0.20": 74.3001,
+        "0.50": 50.0977,
+        "1.00": 33.3333
+      },
+      "wall_sec": 85.35
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.01,
+      "params": 64104,
+      "param_err_pct": 0.1625,
+      "val_refusion_acc": 85.8073,
+      "legit_refusion_acc": 85.8724,
+      "adversary_leak_acc": 20.1986,
+      "fake_body_refusion_acc": 13.4928,
+      "secret_protection_margin": 65.6738,
+      "anchor_perturb_curve": {
+        "0.00": 85.8724,
+        "0.05": 85.1725,
+        "0.20": 68.571,
+        "0.50": 45.6868,
+        "1.00": 31.2826
+      },
+      "wall_sec": 83.36
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.01,
+      "params": 64104,
+      "param_err_pct": 0.1625,
+      "val_refusion_acc": 85.6771,
+      "legit_refusion_acc": 86.3444,
+      "adversary_leak_acc": 24.5768,
+      "fake_body_refusion_acc": 14.0951,
+      "secret_protection_margin": 61.7676,
+      "anchor_perturb_curve": {
+        "0.00": 86.3444,
+        "0.05": 85.8887,
+        "0.20": 73.9583,
+        "0.50": 49.7233,
+        "1.00": 33.8867
+      },
+      "wall_sec": 85.92
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.01,
+      "params": 64104,
+      "param_err_pct": 0.1625,
+      "val_refusion_acc": 83.5286,
+      "legit_refusion_acc": 84.2448,
+      "adversary_leak_acc": 22.998,
+      "fake_body_refusion_acc": 13.7533,
+      "secret_protection_margin": 61.2467,
+      "anchor_perturb_curve": {
+        "0.00": 84.2448,
+        "0.05": 83.903,
+        "0.20": 74.235,
+        "0.50": 49.8698,
+        "1.00": 33.8053
+      },
+      "wall_sec": 82.33
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.01,
+      "params": 64104,
+      "param_err_pct": 0.1625,
+      "val_refusion_acc": 88.5091,
+      "legit_refusion_acc": 88.6882,
+      "adversary_leak_acc": 23.5026,
+      "fake_body_refusion_acc": 13.2812,
+      "secret_protection_margin": 65.1855,
+      "anchor_perturb_curve": {
+        "0.00": 88.6882,
+        "0.05": 88.3138,
+        "0.20": 77.2949,
+        "0.50": 50.8464,
+        "1.00": 32.8776
+      },
+      "wall_sec": 84.4
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.01,
+      "params": 64104,
+      "param_err_pct": 0.1625,
+      "val_refusion_acc": 85.8073,
+      "legit_refusion_acc": 85.9375,
+      "adversary_leak_acc": 24.1048,
+      "fake_body_refusion_acc": 14.974,
+      "secret_protection_margin": 61.8327,
+      "anchor_perturb_curve": {
+        "0.00": 85.9375,
+        "0.05": 85.612,
+        "0.20": 71.1914,
+        "0.50": 44.8079,
+        "1.00": 30.5176
+      },
+      "wall_sec": 86.24
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.01,
+      "params": 64104,
+      "param_err_pct": 0.1625,
+      "val_refusion_acc": 88.6068,
+      "legit_refusion_acc": 88.4115,
+      "adversary_leak_acc": 21.9238,
+      "fake_body_refusion_acc": 13.7695,
+      "secret_protection_margin": 66.4876,
+      "anchor_perturb_curve": {
+        "0.00": 88.4115,
+        "0.05": 87.4512,
+        "0.20": 68.8314,
+        "0.50": 43.0013,
+        "1.00": 28.8411
+      },
+      "wall_sec": 82.63
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.01,
+      "params": 64104,
+      "param_err_pct": 0.1625,
+      "val_refusion_acc": 84.4401,
+      "legit_refusion_acc": 85.2702,
+      "adversary_leak_acc": 22.4121,
+      "fake_body_refusion_acc": 13.8346,
+      "secret_protection_margin": 62.8581,
+      "anchor_perturb_curve": {
+        "0.00": 85.2702,
+        "0.05": 84.8958,
+        "0.20": 69.6777,
+        "0.50": 42.7083,
+        "1.00": 29.3132
+      },
+      "wall_sec": 84.65
+    }
+  },
+  "summary": null
+}

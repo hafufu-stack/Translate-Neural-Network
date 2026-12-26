@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "target": {
+      "model": "gpt2",
+      "family": "GPT2",
+      "task_id": 3,
+      "task_name": "T4_Rosetta_NL_PY_BC",
+      "mid_probe_val_acc_pct": 22.222,
+      "output_val_acc_pct": 0.0,
+      "val_suppression_gap_pt": 22.222
+    }
+  },
+  "val_selection": null,
+  "seeds": {
+    "42": {
+      "base_acc_pct": 0.0,
+      "self_rescue_acc_pct": 60.0,
+      "wall_sec": 8.3
+    },
+    "137": {
+      "base_acc_pct": 0.0,
+      "self_rescue_acc_pct": 53.3333,
+      "wall_sec": 8.38
+    },
+    "256": {
+      "base_acc_pct": 0.0,
+      "self_rescue_acc_pct": 56.6667,
+      "wall_sec": 8.51
+    },
+    "512": {
+      "base_acc_pct": 0.0,
+      "self_rescue_acc_pct": 53.3333,
+      "wall_sec": 8.57
+    },
+    "777": {
+      "base_acc_pct": 0.0,
+      "self_rescue_acc_pct": 53.3333,
+      "wall_sec": 8.37
+    },
+    "1024": {
+      "base_acc_pct": 0.0,
+      "self_rescue_acc_pct": 50.0,
+      "wall_sec": 8.27
+    },
+    "1337": {
+      "base_acc_pct": 0.0,
+      "self_rescue_acc_pct": 43.3333,
+      "wall_sec": 8.28
+    },
+    "2026": {
+      "base_acc_pct": 0.0,
+      "self_rescue_acc_pct": 53.3333,
+      "wall_sec": 8.34
+    }
+  },
+  "summary": null
+}

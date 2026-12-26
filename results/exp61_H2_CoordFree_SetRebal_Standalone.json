@@ -1,0 +1,239 @@
+{
+  "meta": {
+    "variant": "H2_CoordFree_SetRebal_Standalone",
+    "params": 79979,
+    "param_err_pct": 0.0262
+  },
+  "val_selection": {
+    "selected": "lr=1.0e-02",
+    "selected_lr": 0.01,
+    "grid": {
+      "1.0e-03": {
+        "mean": -6.4254,
+        "sd": 0.0235,
+        "obj": -6.4313
+      },
+      "3.0e-03": {
+        "mean": -5.8328,
+        "sd": 0.0641,
+        "obj": -5.8488
+      },
+      "1.0e-02": {
+        "mean": -5.09,
+        "sd": 0.0901,
+        "obj": -5.1125
+      }
+    }
+  },
+  "seeds": {
+    "42": {
+      "val_mae": 3.69,
+      "eval_61a": {
+        "Default": {
+          "intact": {
+            "mean_mae": 4.0321,
+            "crater_mae": 4.0321,
+            "intact_region_mae": 4.0321
+          },
+          "crater_30_blackout": {
+            "mean_mae": 4.5979,
+            "crater_mae": 5.1365,
+            "intact_region_mae": 4.3706
+          },
+          "crater_30_stealth": {
+            "mean_mae": 4.5487,
+            "crater_mae": 5.1736,
+            "intact_region_mae": 4.2852
+          }
+        }
+      },
+      "kriging_unseen30_mae": 10.0209,
+      "params": 79979,
+      "param_err_pct": 0.0262,
+      "wall_sec": 248.28
+    },
+    "137": {
+      "val_mae": 3.7543,
+      "eval_61a": {
+        "Default": {
+          "intact": {
+            "mean_mae": 4.0801,
+            "crater_mae": 4.0801,
+            "intact_region_mae": 4.0801
+          },
+          "crater_30_blackout": {
+            "mean_mae": 4.624,
+            "crater_mae": 5.0507,
+            "intact_region_mae": 4.4446
+          },
+          "crater_30_stealth": {
+            "mean_mae": 4.5183,
+            "crater_mae": 4.9638,
+            "intact_region_mae": 4.3312
+          }
+        }
+      },
+      "kriging_unseen30_mae": 8.957,
+      "params": 79979,
+      "param_err_pct": 0.0262,
+      "wall_sec": 247.98
+    },
+    "256": {
+      "val_mae": 3.6595,
+      "eval_61a": {
+        "Default": {
+          "intact": {
+            "mean_mae": 3.9707,
+            "crater_mae": 3.9707,
+            "intact_region_mae": 3.9707
+          },
+          "crater_30_blackout": {
+            "mean_mae": 4.4462,
+            "crater_mae": 4.937,
+            "intact_region_mae": 4.2395
+          },
+          "crater_30_stealth": {
+            "mean_mae": 4.4078,
+            "crater_mae": 4.9453,
+            "intact_region_mae": 4.1819
+          }
+        }
+      },
+      "kriging_unseen30_mae": 9.2982,
+      "params": 79979,
+      "param_err_pct": 0.0262,
+      "wall_sec": 243.44
+    },
+    "512": {
+      "val_mae": 3.7055,
+      "eval_61a": {
+        "Default": {
+          "intact": {
+            "mean_mae": 4.0121,
+            "crater_mae": 4.0121,
+            "intact_region_mae": 4.0121
+          },
+          "crater_30_blackout": {
+            "mean_mae": 4.4819,
+            "crater_mae": 4.934,
+            "intact_region_mae": 4.2921
+          },
+          "crater_30_stealth": {
+            "mean_mae": 4.4788,
+            "crater_mae": 5.0179,
+            "intact_region_mae": 4.2522
+          }
+        }
+      },
+      "kriging_unseen30_mae": 8.6088,
+      "params": 79979,
+      "param_err_pct": 0.0262,
+      "wall_sec": 239.04
+    },
+    "777": {
+      "val_mae": 3.6915,
+      "eval_61a": {
+        "Default": {
+          "intact": {
+            "mean_mae": 4.0083,
+            "crater_mae": 4.0083,
+            "intact_region_mae": 4.0083
+          },
+          "crater_30_blackout": {
+            "mean_mae": 4.5184,
+            "crater_mae": 5.0432,
+            "intact_region_mae": 4.2972
+          },
+          "crater_30_stealth": {
+            "mean_mae": 4.4779,
+            "crater_mae": 5.0622,
+            "intact_region_mae": 4.2318
+          }
+        }
+      },
+      "kriging_unseen30_mae": 9.0244,
+      "params": 79979,
+      "param_err_pct": 0.0262,
+      "wall_sec": 73.27
+    },
+    "1024": {
+      "val_mae": 3.6638,
+      "eval_61a": {
+        "Default": {
+          "intact": {
+            "mean_mae": 3.9858,
+            "crater_mae": 3.9858,
+            "intact_region_mae": 3.9858
+          },
+          "crater_30_blackout": {
+            "mean_mae": 4.511,
+            "crater_mae": 5.0818,
+            "intact_region_mae": 4.2701
+          },
+          "crater_30_stealth": {
+            "mean_mae": 4.456,
+            "crater_mae": 5.0698,
+            "intact_region_mae": 4.1973
+          }
+        }
+      },
+      "kriging_unseen30_mae": 9.1944,
+      "params": 79979,
+      "param_err_pct": 0.0262,
+      "wall_sec": 72.49
+    },
+    "1337": {
+      "val_mae": 3.6568,
+      "eval_61a": {
+        "Default": {
+          "intact": {
+            "mean_mae": 3.9866,
+            "crater_mae": 3.9866,
+            "intact_region_mae": 3.9866
+          },
+          "crater_30_blackout": {
+            "mean_mae": 4.5797,
+            "crater_mae": 5.164,
+            "intact_region_mae": 4.3327
+          },
+          "crater_30_stealth": {
+            "mean_mae": 4.5108,
+            "crater_mae": 5.1269,
+            "intact_region_mae": 4.2508
+          }
+        }
+      },
+      "kriging_unseen30_mae": 9.7883,
+      "params": 79979,
+      "param_err_pct": 0.0262,
+      "wall_sec": 72.36
+    },
+    "2026": {
+      "val_mae": 3.6998,
+      "eval_61a": {
+        "Default": {
+          "intact": {
+            "mean_mae": 4.0333,
+            "crater_mae": 4.0333,
+            "intact_region_mae": 4.0333
+          },
+          "crater_30_blackout": {
+            "mean_mae": 4.4805,
+            "crater_mae": 4.9393,
+            "intact_region_mae": 4.2881
+          },
+          "crater_30_stealth": {
+            "mean_mae": 4.4966,
+            "crater_mae": 5.074,
+            "intact_region_mae": 4.2537
+          }
+        }
+      },
+      "kriging_unseen30_mae": 8.7421,
+      "params": 79979,
+      "param_err_pct": 0.0262,
+      "wall_sec": 72.38
+    }
+  },
+  "summary": null
+}

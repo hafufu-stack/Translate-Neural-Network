@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "rtag": "78A_SameFamily_Qwen05B",
+    "recipient": "Qwen2.5-0.5B",
+    "smoke": false
+  },
+  "val_selection": null,
+  "seeds": {
+    "42": {
+      "T0_Base_Unmodified": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T1_NoDonor_SelfRescue": {
+        "acc_4c_pct": 26.6667,
+        "freegen_pct": 0.0
+      },
+      "T2_Shuffled_Donor": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T3_Linear_Procrustes_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "T4_TNN_ExactDelta_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "wall_sec": 22.95
+    },
+    "137": {
+      "T0_Base_Unmodified": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T1_NoDonor_SelfRescue": {
+        "acc_4c_pct": 26.6667,
+        "freegen_pct": 0.0
+      },
+      "T2_Shuffled_Donor": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T3_Linear_Procrustes_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "T4_TNN_ExactDelta_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "wall_sec": 21.3
+    },
+    "256": {
+      "T0_Base_Unmodified": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T1_NoDonor_SelfRescue": {
+        "acc_4c_pct": 26.6667,
+        "freegen_pct": 0.0
+      },
+      "T2_Shuffled_Donor": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T3_Linear_Procrustes_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "T4_TNN_ExactDelta_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "wall_sec": 21.23
+    },
+    "512": {
+      "T0_Base_Unmodified": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T1_NoDonor_SelfRescue": {
+        "acc_4c_pct": 26.6667,
+        "freegen_pct": 0.0
+      },
+      "T2_Shuffled_Donor": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T3_Linear_Procrustes_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "T4_TNN_ExactDelta_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "wall_sec": 21.42
+    },
+    "777": {
+      "T0_Base_Unmodified": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T1_NoDonor_SelfRescue": {
+        "acc_4c_pct": 26.6667,
+        "freegen_pct": 0.0
+      },
+      "T2_Shuffled_Donor": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T3_Linear_Procrustes_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "T4_TNN_ExactDelta_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "wall_sec": 21.65
+    },
+    "1024": {
+      "T0_Base_Unmodified": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T1_NoDonor_SelfRescue": {
+        "acc_4c_pct": 26.6667,
+        "freegen_pct": 0.0
+      },
+      "T2_Shuffled_Donor": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T3_Linear_Procrustes_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "T4_TNN_ExactDelta_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "wall_sec": 21.67
+    },
+    "1337": {
+      "T0_Base_Unmodified": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T1_NoDonor_SelfRescue": {
+        "acc_4c_pct": 26.6667,
+        "freegen_pct": 0.0
+      },
+      "T2_Shuffled_Donor": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T3_Linear_Procrustes_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "T4_TNN_ExactDelta_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "wall_sec": 21.49
+    },
+    "2026": {
+      "T0_Base_Unmodified": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T1_NoDonor_SelfRescue": {
+        "acc_4c_pct": 26.6667,
+        "freegen_pct": 0.0
+      },
+      "T2_Shuffled_Donor": {
+        "acc_4c_pct": 30.0,
+        "freegen_pct": 0.0
+      },
+      "T3_Linear_Procrustes_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "T4_TNN_ExactDelta_Bridge": {
+        "acc_4c_pct": 100.0,
+        "freegen_pct": 96.6667
+      },
+      "wall_sec": 21.38
+    }
+  },
+  "summary": null
+}

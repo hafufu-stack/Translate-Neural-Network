@@ -1,0 +1,911 @@
+{
+  "meta": {
+    "variant": "R2_CoordFree_DeltaSet",
+    "params": 127742,
+    "param_err_pct": 0.2016
+  },
+  "val_selection": {
+    "selected": "lr=6.0e-03",
+    "selected_lr": 0.006,
+    "grid": {
+      "1.0e-03": {
+        "mean": 42.5232,
+        "sd": 3.9512,
+        "obj": 41.5354
+      },
+      "3.0e-03": {
+        "mean": 50.4985,
+        "sd": 1.7554,
+        "obj": 50.0596
+      },
+      "6.0e-03": {
+        "mean": 51.6134,
+        "sd": 3.4649,
+        "obj": 50.7471
+      }
+    }
+  },
+  "seeds": {
+    "42": {
+      "val_score": 82.3914,
+      "tok_acc": 93.8281,
+      "exact_seq_acc": 40.3125,
+      "exec_acc": 73.2813,
+      "op_acc": 99.8438,
+      "decompile_acc": 91.9531,
+      "compile_acc": 94.1406,
+      "atlas": {
+        "layer_modality_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layer_op_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "l0_op_sil": 0.0,
+        "l3_op_sil": 0.0,
+        "op_convergence_gain": 0.0,
+        "l3_semantic_over_modality": 0.0
+      },
+      "cliques": {
+        "by_layer": [
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 2274,
+            "real_euler": 3,
+            "real_counts": [
+              16,
+              84,
+              269,
+              564,
+              786,
+              672,
+              252,
+              0
+            ],
+            "null_d_max_mean": 4.2,
+            "null_k3_plus_mean": 86.467,
+            "k3_zscore_vs_null": 53.8513
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 3896,
+            "real_euler": -41,
+            "real_counts": [
+              16,
+              84,
+              315,
+              844,
+              1444,
+              1248,
+              360,
+              0
+            ],
+            "null_d_max_mean": 4.2,
+            "null_k3_plus_mean": 94.133,
+            "k3_zscore_vs_null": 103.023
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 5065,
+            "real_euler": 28,
+            "real_counts": [
+              16,
+              84,
+              307,
+              850,
+              1629,
+              1788,
+              798,
+              0
+            ],
+            "null_d_max_mean": 4.067,
+            "null_k3_plus_mean": 88.067,
+            "k3_zscore_vs_null": 138.781
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 7954,
+            "real_euler": 109,
+            "real_counts": [
+              16,
+              84,
+              343,
+              1060,
+              2298,
+              3000,
+              1596,
+              0
+            ],
+            "null_d_max_mean": 4.0,
+            "null_k3_plus_mean": 76.067,
+            "k3_zscore_vs_null": 279.7419
+          }
+        ],
+        "l3_d_max": 6,
+        "l3_k3_plus": 7954,
+        "l3_null_k3_plus": 76.067,
+        "l3_k3_zscore": 279.7419
+      },
+      "params": 127742,
+      "param_err_pct": 0.2016,
+      "wall_sec": 47.35
+    },
+    "137": {
+      "val_score": 92.5598,
+      "tok_acc": 98.1836,
+      "exact_seq_acc": 73.4375,
+      "exec_acc": 87.8125,
+      "op_acc": 100.0,
+      "decompile_acc": 96.25,
+      "compile_acc": 97.8906,
+      "atlas": {
+        "layer_modality_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layer_op_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "l0_op_sil": 0.0,
+        "l3_op_sil": 0.0,
+        "op_convergence_gain": 0.0,
+        "l3_semantic_over_modality": 0.0
+      },
+      "cliques": {
+        "by_layer": [
+          {
+            "real_d_max": 7,
+            "real_k3_plus": 14246,
+            "real_euler": -28,
+            "real_counts": [
+              16,
+              84,
+              334,
+              1096,
+              2692,
+              4494,
+              4284,
+              1680
+            ],
+            "null_d_max_mean": 4.067,
+            "null_k3_plus_mean": 77.533,
+            "k3_zscore_vs_null": 437.6097
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 8124,
+            "real_euler": -64,
+            "real_counts": [
+              16,
+              84,
+              352,
+              1116,
+              2448,
+              3120,
+              1440,
+              0
+            ],
+            "null_d_max_mean": 4.067,
+            "null_k3_plus_mean": 80.733,
+            "k3_zscore_vs_null": 398.8673
+          },
+          {
+            "real_d_max": 4,
+            "real_k3_plus": 1140,
+            "real_euler": 208,
+            "real_counts": [
+              16,
+              84,
+              276,
+              570,
+              570,
+              0,
+              0,
+              0
+            ],
+            "null_d_max_mean": 4.0,
+            "null_k3_plus_mean": 85.867,
+            "k3_zscore_vs_null": 41.9318
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 2340,
+            "real_euler": -20,
+            "real_counts": [
+              16,
+              84,
+              296,
+              681,
+              928,
+              613,
+              118,
+              0
+            ],
+            "null_d_max_mean": 4.0,
+            "null_k3_plus_mean": 90.733,
+            "k3_zscore_vs_null": 74.4896
+          }
+        ],
+        "l3_d_max": 6,
+        "l3_k3_plus": 2340,
+        "l3_null_k3_plus": 90.733,
+        "l3_k3_zscore": 74.4896
+      },
+      "params": 127742,
+      "param_err_pct": 0.2016,
+      "wall_sec": 48.71
+    },
+    "256": {
+      "val_score": 90.6738,
+      "tok_acc": 95.9863,
+      "exact_seq_acc": 52.6563,
+      "exec_acc": 89.375,
+      "op_acc": 100.0,
+      "decompile_acc": 96.0156,
+      "compile_acc": 94.6875,
+      "atlas": {
+        "layer_modality_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layer_op_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "l0_op_sil": 0.0,
+        "l3_op_sil": 0.0,
+        "op_convergence_gain": 0.0,
+        "l3_semantic_over_modality": 0.0
+      },
+      "cliques": {
+        "by_layer": [
+          {
+            "real_d_max": 5,
+            "real_k3_plus": 3084,
+            "real_euler": -338,
+            "real_counts": [
+              16,
+              84,
+              294,
+              744,
+              1260,
+              1080,
+              0,
+              0
+            ],
+            "null_d_max_mean": 4.067,
+            "null_k3_plus_mean": 84.4,
+            "k3_zscore_vs_null": 114.5157
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 7072,
+            "real_euler": -407,
+            "real_counts": [
+              16,
+              84,
+              349,
+              1096,
+              2352,
+              2784,
+              840,
+              0
+            ],
+            "null_d_max_mean": 3.933,
+            "null_k3_plus_mean": 85.267,
+            "k3_zscore_vs_null": 213.4701
+          },
+          {
+            "real_d_max": 5,
+            "real_k3_plus": 4488,
+            "real_euler": -576,
+            "real_counts": [
+              16,
+              84,
+              332,
+              960,
+              1824,
+              1704,
+              0,
+              0
+            ],
+            "null_d_max_mean": 4.067,
+            "null_k3_plus_mean": 85.8,
+            "k3_zscore_vs_null": 207.4493
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 5080,
+            "real_euler": 43,
+            "real_counts": [
+              16,
+              84,
+              329,
+              919,
+              1681,
+              1730,
+              750,
+              0
+            ],
+            "null_d_max_mean": 4.0,
+            "null_k3_plus_mean": 78.467,
+            "k3_zscore_vs_null": 179.845
+          }
+        ],
+        "l3_d_max": 6,
+        "l3_k3_plus": 5080,
+        "l3_null_k3_plus": 78.467,
+        "l3_k3_zscore": 179.845
+      },
+      "params": 127742,
+      "param_err_pct": 0.2016,
+      "wall_sec": 47.85
+    },
+    "512": {
+      "val_score": 88.8428,
+      "tok_acc": 91.8262,
+      "exact_seq_acc": 37.0313,
+      "exec_acc": 88.2812,
+      "op_acc": 100.0,
+      "decompile_acc": 89.0625,
+      "compile_acc": 91.0937,
+      "atlas": {
+        "layer_modality_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layer_op_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "l0_op_sil": 0.0,
+        "l3_op_sil": 0.0,
+        "op_convergence_gain": 0.0,
+        "l3_semantic_over_modality": 0.0
+      },
+      "cliques": {
+        "by_layer": [
+          {
+            "real_d_max": 5,
+            "real_k3_plus": 1410,
+            "real_euler": -50,
+            "real_counts": [
+              16,
+              84,
+              268,
+              530,
+              580,
+              300,
+              0,
+              0
+            ],
+            "null_d_max_mean": 4.0,
+            "null_k3_plus_mean": 76.0,
+            "k3_zscore_vs_null": 57.3607
+          },
+          {
+            "real_d_max": 7,
+            "real_k3_plus": 3496,
+            "real_euler": 29,
+            "real_counts": [
+              16,
+              84,
+              301,
+              714,
+              1094,
+              1052,
+              552,
+              84
+            ],
+            "null_d_max_mean": 4.067,
+            "null_k3_plus_mean": 85.6,
+            "k3_zscore_vs_null": 106.2067
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 4327,
+            "real_euler": -38,
+            "real_counts": [
+              16,
+              84,
+              321,
+              865,
+              1514,
+              1444,
+              504,
+              0
+            ],
+            "null_d_max_mean": 4.0,
+            "null_k3_plus_mean": 85.6,
+            "k3_zscore_vs_null": 96.7862
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 8046,
+            "real_euler": 142,
+            "real_counts": [
+              16,
+              84,
+              336,
+              1038,
+              2280,
+              3048,
+              1680,
+              0
+            ],
+            "null_d_max_mean": 3.933,
+            "null_k3_plus_mean": 65.733,
+            "k3_zscore_vs_null": 317.1704
+          }
+        ],
+        "l3_d_max": 6,
+        "l3_k3_plus": 8046,
+        "l3_null_k3_plus": 65.733,
+        "l3_k3_zscore": 317.1704
+      },
+      "params": 127742,
+      "param_err_pct": 0.2016,
+      "wall_sec": 47.27
+    },
+    "777": {
+      "val_score": 90.6799,
+      "tok_acc": 96.1914,
+      "exact_seq_acc": 52.9688,
+      "exec_acc": 88.4375,
+      "op_acc": 100.0,
+      "decompile_acc": 93.8281,
+      "compile_acc": 96.4844,
+      "atlas": {
+        "layer_modality_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layer_op_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "l0_op_sil": 0.0,
+        "l3_op_sil": 0.0,
+        "op_convergence_gain": 0.0,
+        "l3_semantic_over_modality": 0.0
+      },
+      "cliques": {
+        "by_layer": [
+          {
+            "real_d_max": 7,
+            "real_k3_plus": 2612,
+            "real_euler": 3,
+            "real_counts": [
+              16,
+              84,
+              273,
+              586,
+              822,
+              725,
+              383,
+              96
+            ],
+            "null_d_max_mean": 4.0,
+            "null_k3_plus_mean": 79.0,
+            "k3_zscore_vs_null": 52.8594
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 11280,
+            "real_euler": 532,
+            "real_counts": [
+              16,
+              84,
+              360,
+              1200,
+              2880,
+              4320,
+              2880,
+              0
+            ],
+            "null_d_max_mean": 3.867,
+            "null_k3_plus_mean": 73.467,
+            "k3_zscore_vs_null": 330.9385
+          },
+          {
+            "real_d_max": 5,
+            "real_k3_plus": 2700,
+            "real_euler": -180,
+            "real_counts": [
+              16,
+              84,
+              296,
+              738,
+              1146,
+              816,
+              0,
+              0
+            ],
+            "null_d_max_mean": 3.933,
+            "null_k3_plus_mean": 78.4,
+            "k3_zscore_vs_null": 97.2221
+          },
+          {
+            "real_d_max": 7,
+            "real_k3_plus": 5013,
+            "real_euler": -7,
+            "real_counts": [
+              16,
+              84,
+              302,
+              764,
+              1331,
+              1531,
+              1055,
+              332
+            ],
+            "null_d_max_mean": 3.867,
+            "null_k3_plus_mean": 70.533,
+            "k3_zscore_vs_null": 162.0342
+          }
+        ],
+        "l3_d_max": 7,
+        "l3_k3_plus": 5013,
+        "l3_null_k3_plus": 70.533,
+        "l3_k3_zscore": 162.0342
+      },
+      "params": 127742,
+      "param_err_pct": 0.2016,
+      "wall_sec": 50.22
+    },
+    "1024": {
+      "val_score": 83.5022,
+      "tok_acc": 87.5586,
+      "exact_seq_acc": 4.0625,
+      "exec_acc": 80.3125,
+      "op_acc": 100.0,
+      "decompile_acc": 85.0781,
+      "compile_acc": 87.9687,
+      "atlas": {
+        "layer_modality_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layer_op_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "l0_op_sil": 0.0,
+        "l3_op_sil": 0.0,
+        "op_convergence_gain": 0.0,
+        "l3_semantic_over_modality": 0.0
+      },
+      "cliques": {
+        "by_layer": [
+          {
+            "real_d_max": 5,
+            "real_k3_plus": 1782,
+            "real_euler": -35,
+            "real_counts": [
+              16,
+              84,
+              275,
+              592,
+              770,
+              420,
+              0,
+              0
+            ],
+            "null_d_max_mean": 3.867,
+            "null_k3_plus_mean": 82.333,
+            "k3_zscore_vs_null": 48.6281
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 4984,
+            "real_euler": -233,
+            "real_counts": [
+              16,
+              84,
+              331,
+              940,
+              1764,
+              1800,
+              480,
+              0
+            ],
+            "null_d_max_mean": 4.067,
+            "null_k3_plus_mean": 74.733,
+            "k3_zscore_vs_null": 157.3785
+          },
+          {
+            "real_d_max": 7,
+            "real_k3_plus": 7035,
+            "real_euler": -40,
+            "real_counts": [
+              16,
+              84,
+              323,
+              925,
+              1870,
+              2380,
+              1500,
+              360
+            ],
+            "null_d_max_mean": 3.867,
+            "null_k3_plus_mean": 81.067,
+            "k3_zscore_vs_null": 204.7494
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 2068,
+            "real_euler": -35,
+            "real_counts": [
+              16,
+              84,
+              273,
+              602,
+              818,
+              552,
+              96,
+              0
+            ],
+            "null_d_max_mean": 4.0,
+            "null_k3_plus_mean": 75.6,
+            "k3_zscore_vs_null": 57.7263
+          }
+        ],
+        "l3_d_max": 6,
+        "l3_k3_plus": 2068,
+        "l3_null_k3_plus": 75.6,
+        "l3_k3_zscore": 57.7263
+      },
+      "params": 127742,
+      "param_err_pct": 0.2016,
+      "wall_sec": 48.12
+    },
+    "1337": {
+      "val_score": 90.1855,
+      "tok_acc": 95.4004,
+      "exact_seq_acc": 49.2188,
+      "exec_acc": 89.0625,
+      "op_acc": 100.0,
+      "decompile_acc": 91.4844,
+      "compile_acc": 95.1563,
+      "atlas": {
+        "layer_modality_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layer_op_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "l0_op_sil": 0.0,
+        "l3_op_sil": 0.0,
+        "op_convergence_gain": 0.0,
+        "l3_semantic_over_modality": 0.0
+      },
+      "cliques": {
+        "by_layer": [
+          {
+            "real_d_max": 5,
+            "real_k3_plus": 1342,
+            "real_euler": 98,
+            "real_counts": [
+              16,
+              84,
+              268,
+              542,
+              620,
+              180,
+              0,
+              0
+            ],
+            "null_d_max_mean": 3.933,
+            "null_k3_plus_mean": 73.133,
+            "k3_zscore_vs_null": 37.9077
+          },
+          {
+            "real_d_max": 5,
+            "real_k3_plus": 2443,
+            "real_euler": -251,
+            "real_counts": [
+              16,
+              84,
+              280,
+              643,
+              990,
+              810,
+              0,
+              0
+            ],
+            "null_d_max_mean": 4.0,
+            "null_k3_plus_mean": 85.933,
+            "k3_zscore_vs_null": 54.6061
+          },
+          {
+            "real_d_max": 7,
+            "real_k3_plus": 7099,
+            "real_euler": -262,
+            "real_counts": [
+              16,
+              84,
+              341,
+              1027,
+              2118,
+              2538,
+              1164,
+              252
+            ],
+            "null_d_max_mean": 3.867,
+            "null_k3_plus_mean": 76.667,
+            "k3_zscore_vs_null": 287.9337
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 11348,
+            "real_euler": 629,
+            "real_counts": [
+              16,
+              84,
+              357,
+              1184,
+              2844,
+              4320,
+              3000,
+              0
+            ],
+            "null_d_max_mean": 3.933,
+            "null_k3_plus_mean": 78.667,
+            "k3_zscore_vs_null": 369.1204
+          }
+        ],
+        "l3_d_max": 6,
+        "l3_k3_plus": 11348,
+        "l3_null_k3_plus": 78.667,
+        "l3_k3_zscore": 369.1204
+      },
+      "params": 127742,
+      "param_err_pct": 0.2016,
+      "wall_sec": 50.27
+    },
+    "2026": {
+      "val_score": 89.3372,
+      "tok_acc": 97.4805,
+      "exact_seq_acc": 63.75,
+      "exec_acc": 84.375,
+      "op_acc": 100.0,
+      "decompile_acc": 96.4063,
+      "compile_acc": 97.1875,
+      "atlas": {
+        "layer_modality_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "layer_op_sil": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "l0_op_sil": 0.0,
+        "l3_op_sil": 0.0,
+        "op_convergence_gain": 0.0,
+        "l3_semantic_over_modality": 0.0
+      },
+      "cliques": {
+        "by_layer": [
+          {
+            "real_d_max": 5,
+            "real_k3_plus": 2746,
+            "real_euler": -211,
+            "real_counts": [
+              16,
+              84,
+              283,
+              686,
+              1160,
+              900,
+              0,
+              0
+            ],
+            "null_d_max_mean": 4.067,
+            "null_k3_plus_mean": 72.4,
+            "k3_zscore_vs_null": 155.1455
+          },
+          {
+            "real_d_max": 4,
+            "real_k3_plus": 932,
+            "real_euler": 126,
+            "real_counts": [
+              16,
+              84,
+              266,
+              502,
+              430,
+              0,
+              0,
+              0
+            ],
+            "null_d_max_mean": 4.067,
+            "null_k3_plus_mean": 70.333,
+            "k3_zscore_vs_null": 51.1348
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 4824,
+            "real_euler": -155,
+            "real_counts": [
+              16,
+              84,
+              329,
+              932,
+              1724,
+              1688,
+              480,
+              0
+            ],
+            "null_d_max_mean": 4.067,
+            "null_k3_plus_mean": 92.133,
+            "k3_zscore_vs_null": 154.6439
+          },
+          {
+            "real_d_max": 6,
+            "real_k3_plus": 5945,
+            "real_euler": 127,
+            "real_counts": [
+              16,
+              84,
+              334,
+              962,
+              1853,
+              2080,
+              1050,
+              0
+            ],
+            "null_d_max_mean": 4.0,
+            "null_k3_plus_mean": 75.6,
+            "k3_zscore_vs_null": 263.1727
+          }
+        ],
+        "l3_d_max": 6,
+        "l3_k3_plus": 5945,
+        "l3_null_k3_plus": 75.6,
+        "l3_k3_zscore": 263.1727
+      },
+      "params": 127742,
+      "param_err_pct": 0.2016,
+      "wall_sec": 49.93
+    }
+  },
+  "summary": null
+}

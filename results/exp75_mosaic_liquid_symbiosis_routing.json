@@ -1,0 +1,480 @@
+{
+  "experiment": "exp75_mosaic_liquid_symbiosis_routing",
+  "timestamp": "2026-12-27 01:36:21",
+  "smoke": false,
+  "n_seeds": 8,
+  "fast_backbone": "Qwen2.5-0.5B",
+  "largest_model": "Llama-3.2-3B",
+  "target_gflops_budget": 119.042,
+  "trained_metas": {
+    "M6_Mosaic_3D_Liquid_Symbiosis": {
+      "params": 64007,
+      "param_err_pct": 0.0109
+    },
+    "M4_CoordFree_MLPRouter_EqualFLOPs": {
+      "params": 64046,
+      "param_err_pct": 0.0719
+    }
+  },
+  "systems": {
+    "M1_Fast_Backbone_Single": {
+      "acc_pct": 74.4444,
+      "oracle_gap_closed_vs_m1_pct": 0.0,
+      "oracle_gap_closed_vs_m2_pct": -19.048,
+      "mean_gflops": 26.135,
+      "mean_latency_ms": 1.916,
+      "flops_vs_m2_ratio": 0.1581,
+      "bb_regression_rate_pct": 0.0,
+      "bb_rescue_rate_pct": 0.0,
+      "specialist_call_rate_pct": 0.0
+    },
+    "M2_Largest_Single_Model": {
+      "acc_pct": 76.6667,
+      "oracle_gap_closed_vs_m1_pct": 16.0,
+      "oracle_gap_closed_vs_m2_pct": 0.0,
+      "mean_gflops": 165.336,
+      "mean_latency_ms": 7.576,
+      "flops_vs_m2_ratio": 1.0,
+      "bb_regression_rate_pct": 6.716,
+      "bb_rescue_rate_pct": 28.261,
+      "specialist_call_rate_pct": 100.0
+    },
+    "M3_Confidence_Cascade_EqualFLOPs": {
+      "acc_pct": {
+        "n": 8,
+        "mean": 77.6389,
+        "sd": 0.257192823716814,
+        "median": 77.7778,
+        "iqr": 0.13889999999999247,
+        "min": 77.2222,
+        "max": 77.7778
+      },
+      "gap_m1": {
+        "n": 8,
+        "mean": 23.0,
+        "sd": 1.8516401995451028,
+        "median": 24.0,
+        "iqr": 1.0,
+        "min": 20.0,
+        "max": 24.0
+      },
+      "gap_m2": {
+        "n": 8,
+        "mean": 8.333499999999999,
+        "sd": 2.204377657558445,
+        "median": 9.524,
+        "iqr": 1.1905000000000001,
+        "min": 4.762,
+        "max": 9.524
+      },
+      "mean_gflops": {
+        "n": 8,
+        "mean": 68.043,
+        "sd": 11.195180034282608,
+        "median": 74.358,
+        "iqr": 8.955499999999986,
+        "min": 50.017,
+        "max": 74.817
+      },
+      "mean_latency_ms": {
+        "n": 8,
+        "mean": 3.83575,
+        "sd": 0.5128268295856382,
+        "median": 4.125,
+        "iqr": 0.4099999999999997,
+        "min": 3.01,
+        "max": 4.146
+      },
+      "reg_rate": {
+        "n": 8,
+        "mean": 0.746,
+        "sd": 0.0,
+        "median": 0.746,
+        "iqr": 0.0,
+        "min": 0.746,
+        "max": 0.746
+      },
+      "call_rate": {
+        "n": 8,
+        "mean": 25.34375,
+        "sd": 6.771756340017813,
+        "median": 29.165,
+        "iqr": 5.415000000000003,
+        "min": 14.44,
+        "max": 29.44
+      }
+    },
+    "M4_CoordFree_MLPRouter_EqualFLOPs": {
+      "acc_pct": {
+        "n": 8,
+        "mean": 83.2638875,
+        "sd": 0.4636160216555471,
+        "median": 83.3333,
+        "iqr": 0.6944000000000017,
+        "min": 82.7778,
+        "max": 83.8889
+      },
+      "gap_m1": {
+        "n": 8,
+        "mean": 63.5,
+        "sd": 3.3380918415851206,
+        "median": 64.0,
+        "iqr": 5.0,
+        "min": 60.0,
+        "max": 68.0
+      },
+      "gap_m2": {
+        "n": 8,
+        "mean": 56.54775,
+        "sd": 3.973998337407086,
+        "median": 57.143,
+        "iqr": 5.952500000000001,
+        "min": 52.381,
+        "max": 61.905
+      },
+      "mean_gflops": {
+        "n": 8,
+        "mean": 73.44675000000001,
+        "sd": 9.6084291231338,
+        "median": 76.4645,
+        "iqr": 8.053250000000006,
+        "min": 56.903,
+        "max": 82.955
+      },
+      "mean_latency_ms": {
+        "n": 8,
+        "mean": 4.124375,
+        "sd": 0.453886372659187,
+        "median": 4.269,
+        "iqr": 0.36599999999999966,
+        "min": 3.344,
+        "max": 4.585
+      },
+      "reg_rate": {
+        "n": 8,
+        "mean": 0.839375,
+        "sd": 0.26410438277317555,
+        "median": 0.746,
+        "iqr": 0.0,
+        "min": 0.746,
+        "max": 1.493
+      },
+      "call_rate": {
+        "n": 8,
+        "mean": 45.9025,
+        "sd": 4.83571460223675,
+        "median": 47.5,
+        "iqr": 3.615000000000002,
+        "min": 37.22,
+        "max": 50.56
+      }
+    },
+    "M5_Full_Pool_SeqLogProb_Ensemble": {
+      "acc_pct": 78.8889,
+      "oracle_gap_closed_vs_m1_pct": 32.0,
+      "oracle_gap_closed_vs_m2_pct": 19.047,
+      "mean_gflops": 630.623,
+      "mean_latency_ms": 30.063,
+      "flops_vs_m2_ratio": 3.8142,
+      "bb_regression_rate_pct": 4.478,
+      "bb_rescue_rate_pct": 30.435,
+      "specialist_call_rate_pct": 100.0
+    },
+    "M6_Mosaic_3D_Liquid_Symbiosis": {
+      "acc_pct": {
+        "n": 8,
+        "mean": 82.916675,
+        "sd": 0.8783949010228004,
+        "median": 83.05555,
+        "iqr": 0.9721750000000071,
+        "min": 81.6667,
+        "max": 83.8889
+      },
+      "gap_m1": {
+        "n": 8,
+        "mean": 61.0,
+        "sd": 6.324555320336759,
+        "median": 62.0,
+        "iqr": 7.0,
+        "min": 52.0,
+        "max": 68.0
+      },
+      "gap_m2": {
+        "n": 8,
+        "mean": 53.5715,
+        "sd": 7.5293831088609116,
+        "median": 54.762,
+        "iqr": 8.3335,
+        "min": 42.857,
+        "max": 61.905
+      },
+      "mean_gflops": {
+        "n": 8,
+        "mean": 66.50087500000001,
+        "sd": 7.674411218691076,
+        "median": 70.612,
+        "iqr": 8.427,
+        "min": 54.257,
+        "max": 72.406
+      },
+      "mean_latency_ms": {
+        "n": 8,
+        "mean": 3.8209999999999997,
+        "sd": 0.36789206491656135,
+        "median": 4.015499999999999,
+        "iqr": 0.4005000000000001,
+        "min": 3.232,
+        "max": 4.093
+      },
+      "reg_rate": {
+        "n": 8,
+        "mean": 0.746,
+        "sd": 0.0,
+        "median": 0.746,
+        "iqr": 0.0,
+        "min": 0.746,
+        "max": 0.746
+      },
+      "call_rate": {
+        "n": 8,
+        "mean": 36.52875,
+        "sd": 5.756949682154357,
+        "median": 39.165,
+        "iqr": 6.112499999999997,
+        "min": 27.22,
+        "max": 41.11
+      }
+    },
+    "M7_Oracle_Upper_Bound": {
+      "acc_pct": 88.3333,
+      "oracle_gap_closed_vs_m1_pct": 100.0,
+      "oracle_gap_closed_vs_m2_pct": 100.0,
+      "mean_gflops": 28.512,
+      "mean_latency_ms": 2.001,
+      "flops_vs_m2_ratio": 0.1724,
+      "bb_regression_rate_pct": 0.0,
+      "bb_rescue_rate_pct": 54.348,
+      "specialist_call_rate_pct": 38.33
+    }
+  },
+  "m6_organ_dispatch_pct": {
+    "gpt2": 2.71,
+    "Qwen2.5-0.5B": 63.47,
+    "TinyLlama-1.1B": 5.9,
+    "Llama-3.2-1B": 0.35,
+    "Qwen2.5-1.5B": 7.29,
+    "gpt2-xl": 1.04,
+    "phi-2": 10.69,
+    "Llama-3.2-3B": 8.54
+  },
+  "contrasts": {
+    "Acc_M6Symbiosis_vs_M1Backbone": {
+      "n": 8,
+      "mean_a": 82.916675,
+      "sd_a": 0.8783949010228004,
+      "median_a": 83.05555,
+      "iqr_a": 0.9721750000000071,
+      "mean_b": 74.4444,
+      "sd_b": 0.0,
+      "median_b": 74.4444,
+      "iqr_b": 0.0,
+      "mean_diff": 8.472275,
+      "sd_diff": 0.8783949010228004,
+      "ci95": [
+        7.737918485292079,
+        9.20663151470792
+      ],
+      "t_stat": 27.280682515809616,
+      "p_t": 2.2810692926787587e-08,
+      "p_wilcoxon": 0.0078125,
+      "cohen_dz": 9.64517780116313,
+      "p_tost": 0.9999999727511851,
+      "equiv_margin": 1.0,
+      "wins_a": 8,
+      "wins_b": 0,
+      "ties": 0,
+      "sd_ratio": 878394901022.8004,
+      "r_uv": 1.0,
+      "t_pm": 77459666.92414834,
+      "p_pm": 3.125000000000023e-46,
+      "p_holm": 1.1405346463393793e-07
+    },
+    "Acc_M6Symbiosis_vs_M2Largest": {
+      "n": 8,
+      "mean_a": 82.916675,
+      "sd_a": 0.8783949010228004,
+      "median_a": 83.05555,
+      "iqr_a": 0.9721750000000071,
+      "mean_b": 76.6667,
+      "sd_b": 0.0,
+      "median_b": 76.6667,
+      "iqr_b": 0.0,
+      "mean_diff": 6.249974999999996,
+      "sd_diff": 0.8783949010228004,
+      "ci95": [
+        5.515618485292075,
+        6.984331514707916
+      ],
+      "t_stat": 20.124887790675714,
+      "p_t": 1.8727683229323546e-07,
+      "p_wilcoxon": 0.0078125,
+      "cohen_dz": 7.115222313702577,
+      "p_tost": 0.9999996895774509,
+      "equiv_margin": 1.0,
+      "wins_a": 8,
+      "wins_b": 0,
+      "ties": 0,
+      "sd_ratio": 878394901022.8004,
+      "r_uv": 1.0,
+      "t_pm": 77459666.92414834,
+      "p_pm": 3.125000000000023e-46,
+      "p_holm": 5.618304968797063e-07
+    },
+    "Acc_M6Symbiosis_vs_M3CascadeEqualFLOPs": {
+      "n": 8,
+      "mean_a": 82.916675,
+      "sd_a": 0.8783949010228004,
+      "median_a": 83.05555,
+      "iqr_a": 0.9721750000000071,
+      "mean_b": 77.6389,
+      "sd_b": 0.257192823716814,
+      "median_b": 77.7778,
+      "iqr_b": 0.13889999999999247,
+      "mean_diff": 5.277775000000002,
+      "sd_diff": 0.6639853499889892,
+      "ci95": [
+        4.722669355753581,
+        5.832880644246423
+      ],
+      "t_stat": 22.48212549953832,
+      "p_t": 8.716202363867325e-08,
+      "p_wilcoxon": 0.0078125,
+      "cohen_dz": 7.948631698105271,
+      "p_tost": 0.9999998145097565,
+      "equiv_margin": 1.0,
+      "wins_a": 8,
+      "wins_b": 0,
+      "ties": 0,
+      "sd_ratio": 3.415316525277432,
+      "r_uv": 0.9561727440783997,
+      "t_pm": 7.999010068394612,
+      "p_pm": 0.00020360426406375128,
+      "p_holm": 3.48648094554693e-07
+    },
+    "Acc_M6Symbiosis_vs_M4MLPRouterEqualFLOPs": {
+      "n": 8,
+      "mean_a": 82.916675,
+      "sd_a": 0.8783949010228004,
+      "median_a": 83.05555,
+      "iqr_a": 0.9721750000000071,
+      "mean_b": 83.2638875,
+      "sd_b": 0.4636160216555471,
+      "median_b": 83.3333,
+      "iqr_b": 0.6944000000000017,
+      "mean_diff": -0.3472124999999977,
+      "sd_diff": 0.8366330180935313,
+      "ci95": [
+        -1.0466552068523987,
+        0.35223020685240325
+      ],
+      "t_stat": -1.1738303794043428,
+      "p_t": 0.27884912569130044,
+      "p_wilcoxon": 0.453125,
+      "cohen_dz": -0.41501171061979425,
+      "p_tost": 0.0315428105611331,
+      "equiv_margin": 1.0,
+      "wins_a": 2,
+      "wins_b": 5,
+      "ties": 1,
+      "sd_ratio": 1.8946603654595475,
+      "r_uv": 0.5896710841829638,
+      "t_pm": 1.788404517678025,
+      "p_pm": 0.12392633334521486,
+      "p_holm": 0.5576982513826009
+    },
+    "RegRate_M6Symbiosis_vs_M4MLPRouter": {
+      "n": 8,
+      "mean_a": 0.746,
+      "sd_a": 0.0,
+      "median_a": 0.746,
+      "iqr_a": 0.0,
+      "mean_b": 0.839375,
+      "sd_b": 0.26410438277317555,
+      "median_b": 0.746,
+      "iqr_b": 0.0,
+      "mean_diff": -0.09337500000000001,
+      "sd_diff": 0.26410438277317555,
+      "ci95": [
+        -0.31417178949247626,
+        0.12742178949247626
+      ],
+      "t_stat": -1.0,
+      "p_t": 0.3506166628202075,
+      "p_wilcoxon": 1.0,
+      "cohen_dz": -0.35355339059327373,
+      "p_tost": 1.2987373501240506e-05,
+      "equiv_margin": 1.0,
+      "wins_a": 0,
+      "wins_b": 1,
+      "ties": 7,
+      "sd_ratio": 0.0,
+      "r_uv": -0.9999999999999998,
+      "t_pm": -77459666.92414832,
+      "p_pm": 3.125000000000023e-46,
+      "p_holm": 0.5576982513826009
+    },
+    "FLOPs_M6Symbiosis_vs_M2Largest": {
+      "n": 8,
+      "mean_a": 66.50087500000001,
+      "sd_a": 7.674411218691076,
+      "median_a": 70.612,
+      "iqr_a": 8.427,
+      "mean_b": 165.336,
+      "sd_b": 0.0,
+      "median_b": 165.336,
+      "iqr_b": 0.0,
+      "mean_diff": -98.835125,
+      "sd_diff": 7.6744112186910725,
+      "ci95": [
+        -105.25109334001552,
+        -92.4191566599845
+      ],
+      "t_stat": -36.42597985195785,
+      "p_t": 3.0534213121865476e-09,
+      "p_wilcoxon": 0.0078125,
+      "cohen_dz": -12.878528682341974,
+      "p_tost": 0.9999999978081934,
+      "equiv_margin": 5.0,
+      "wins_a": 0,
+      "wins_b": 8,
+      "ties": 0,
+      "sd_ratio": 7674411218691.076,
+      "r_uv": 0.9999999999999999,
+      "t_pm": 77459666.92414832,
+      "p_pm": 3.125000000000023e-46,
+      "p_holm": 1.8320527873119286e-08
+    }
+  },
+  "idle_gpu_profile": {
+    "M4_CoordFree_MLPRouter": {
+      "eager_ms": 0.3229,
+      "cudagraph_ms": 0.0375,
+      "cudagraph_ok": true,
+      "cudagraph_max_abs_diff": 0.0,
+      "cudagraph_err": "",
+      "speedup": 8.604,
+      "peak_vram_mb": 17.54,
+      "tokens_per_sec": 11085943.0
+    },
+    "M6_Mosaic_3D_Liquid_Symbiosis": {
+      "eager_ms": 1.0642,
+      "cudagraph_ms": 0.0807,
+      "cudagraph_ok": true,
+      "cudagraph_max_abs_diff": 0.0,
+      "cudagraph_err": "",
+      "speedup": 13.191,
+      "peak_vram_mb": 35.81,
+      "tokens_per_sec": 5156172.6
+    }
+  }
+}

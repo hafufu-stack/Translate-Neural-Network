@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "protocol_tag": "exp59_v13_3deeg_fusion_v1",
+    "variant": "E2_Spatial3D_Transformer",
+    "params": 64027,
+    "param_err_pct": 0.0422,
+    "epochs": 36,
+    "n_seeds": 8,
+    "n_channels": 64
+  },
+  "val_selection": {
+    "selected_lr": 0.01,
+    "val_grid_f1": {
+      "1e-03": 36.9197,
+      "3e-03": 37.7706,
+      "1e-02": 42.5533
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.01,
+      "params": 64027,
+      "param_err_pct": 0.0422,
+      "val_f1": 38.5364,
+      "guard_cal": {},
+      "evals": {
+        "E2_Spatial3D_Transformer": {
+          "intact": {
+            "acc": 42.4837,
+            "macro_f1": 40.0991
+          },
+          "silent_crater": {
+            "acc": 37.9085,
+            "macro_f1": 33.5796
+          },
+          "stealth_crater": {
+            "acc": 42.3203,
+            "macro_f1": 32.813
+          }
+        }
+      },
+      "wall_sec": 6.38
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.01,
+      "params": 64027,
+      "param_err_pct": 0.0422,
+      "val_f1": 38.41,
+      "guard_cal": {},
+      "evals": {
+        "E2_Spatial3D_Transformer": {
+          "intact": {
+            "acc": 42.4837,
+            "macro_f1": 31.6298
+          },
+          "silent_crater": {
+            "acc": 38.5621,
+            "macro_f1": 32.6319
+          },
+          "stealth_crater": {
+            "acc": 48.5294,
+            "macro_f1": 23.2343
+          }
+        }
+      },
+      "wall_sec": 6.38
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.01,
+      "params": 64027,
+      "param_err_pct": 0.0422,
+      "val_f1": 38.9257,
+      "guard_cal": {},
+      "evals": {
+        "E2_Spatial3D_Transformer": {
+          "intact": {
+            "acc": 38.5621,
+            "macro_f1": 36.0721
+          },
+          "silent_crater": {
+            "acc": 32.5163,
+            "macro_f1": 29.7852
+          },
+          "stealth_crater": {
+            "acc": 41.0131,
+            "macro_f1": 31.1814
+          }
+        }
+      },
+      "wall_sec": 6.48
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.01,
+      "params": 64027,
+      "param_err_pct": 0.0422,
+      "val_f1": 38.1766,
+      "guard_cal": {},
+      "evals": {
+        "E2_Spatial3D_Transformer": {
+          "intact": {
+            "acc": 41.1765,
+            "macro_f1": 38.0691
+          },
+          "silent_crater": {
+            "acc": 36.1111,
+            "macro_f1": 34.008
+          },
+          "stealth_crater": {
+            "acc": 43.9543,
+            "macro_f1": 31.2389
+          }
+        }
+      },
+      "wall_sec": 6.62
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.01,
+      "params": 64027,
+      "param_err_pct": 0.0422,
+      "val_f1": 38.054,
+      "guard_cal": {},
+      "evals": {
+        "E2_Spatial3D_Transformer": {
+          "intact": {
+            "acc": 43.1373,
+            "macro_f1": 35.5421
+          },
+          "silent_crater": {
+            "acc": 41.3398,
+            "macro_f1": 34.1944
+          },
+          "stealth_crater": {
+            "acc": 41.5033,
+            "macro_f1": 30.8316
+          }
+        }
+      },
+      "wall_sec": 6.46
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.01,
+      "params": 64027,
+      "param_err_pct": 0.0422,
+      "val_f1": 38.9918,
+      "guard_cal": {},
+      "evals": {
+        "E2_Spatial3D_Transformer": {
+          "intact": {
+            "acc": 44.4444,
+            "macro_f1": 33.4195
+          },
+          "silent_crater": {
+            "acc": 43.6275,
+            "macro_f1": 35.3937
+          },
+          "stealth_crater": {
+            "acc": 45.4248,
+            "macro_f1": 29.7322
+          }
+        }
+      },
+      "wall_sec": 6.57
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.01,
+      "params": 64027,
+      "param_err_pct": 0.0422,
+      "val_f1": 40.7547,
+      "guard_cal": {},
+      "evals": {
+        "E2_Spatial3D_Transformer": {
+          "intact": {
+            "acc": 37.9085,
+            "macro_f1": 32.8227
+          },
+          "silent_crater": {
+            "acc": 33.8235,
+            "macro_f1": 29.931
+          },
+          "stealth_crater": {
+            "acc": 35.9477,
+            "macro_f1": 31.3845
+          }
+        }
+      },
+      "wall_sec": 6.72
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.01,
+      "params": 64027,
+      "param_err_pct": 0.0422,
+      "val_f1": 38.407,
+      "guard_cal": {},
+      "evals": {
+        "E2_Spatial3D_Transformer": {
+          "intact": {
+            "acc": 46.4052,
+            "macro_f1": 38.4822
+          },
+          "silent_crater": {
+            "acc": 40.5229,
+            "macro_f1": 35.6755
+          },
+          "stealth_crater": {
+            "acc": 49.183,
+            "macro_f1": 22.3848
+          }
+        }
+      },
+      "wall_sec": 5.91
+    }
+  },
+  "summary": null
+}

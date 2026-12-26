@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "protocol_tag": "exp55_v12_rebalance_16zone_shuffled_v1",
+    "sub": "55B",
+    "variant": "T2_SetNo3D_16Z",
+    "params": 63960,
+    "param_err_pct": 0.0625,
+    "epochs": 34,
+    "n_seeds": 8
+  },
+  "val_selection": {
+    "selected_lr": 0.001,
+    "val_grid": {
+      "1e-03": 100.0,
+      "3e-03": 100.0,
+      "1e-02": 100.0
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.001,
+      "params": 63960,
+      "param_err_pct": 0.0625,
+      "val_acc": 98.0469,
+      "intact_acc": 100.0,
+      "crater_static_overall_acc": 92.6562,
+      "crater_static_target_acc": 72.4835,
+      "crater_heal_overall_acc": 24.5625,
+      "crater_heal_target_acc": 25.5435,
+      "wall_sec": 45.73
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.001,
+      "params": 63960,
+      "param_err_pct": 0.0625,
+      "val_acc": 100.0,
+      "intact_acc": 99.75,
+      "crater_static_overall_acc": 90.1875,
+      "crater_static_target_acc": 61.2679,
+      "crater_heal_overall_acc": 40.2812,
+      "crater_heal_target_acc": 25.9043,
+      "wall_sec": 45.78
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.001,
+      "params": 63960,
+      "param_err_pct": 0.0625,
+      "val_acc": 100.0,
+      "intact_acc": 99.75,
+      "crater_static_overall_acc": 90.9375,
+      "crater_static_target_acc": 66.5277,
+      "crater_heal_overall_acc": 60.5938,
+      "crater_heal_target_acc": 25.1282,
+      "wall_sec": 45.46
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.001,
+      "params": 63960,
+      "param_err_pct": 0.0625,
+      "val_acc": 98.0469,
+      "intact_acc": 99.625,
+      "crater_static_overall_acc": 96.25,
+      "crater_static_target_acc": 84.8534,
+      "crater_heal_overall_acc": 32.75,
+      "crater_heal_target_acc": 36.5384,
+      "wall_sec": 45.82
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.001,
+      "params": 63960,
+      "param_err_pct": 0.0625,
+      "val_acc": 99.8047,
+      "intact_acc": 99.875,
+      "crater_static_overall_acc": 87.6562,
+      "crater_static_target_acc": 50.1289,
+      "crater_heal_overall_acc": 44.6875,
+      "crater_heal_target_acc": 25.1163,
+      "wall_sec": 45.7
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.001,
+      "params": 63960,
+      "param_err_pct": 0.0625,
+      "val_acc": 100.0,
+      "intact_acc": 99.875,
+      "crater_static_overall_acc": 98.0,
+      "crater_static_target_acc": 93.8077,
+      "crater_heal_overall_acc": 24.5625,
+      "crater_heal_target_acc": 25.3472,
+      "wall_sec": 45.72
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.001,
+      "params": 63960,
+      "param_err_pct": 0.0625,
+      "val_acc": 97.4609,
+      "intact_acc": 99.75,
+      "crater_static_overall_acc": 88.9375,
+      "crater_static_target_acc": 56.9964,
+      "crater_heal_overall_acc": 25.5938,
+      "crater_heal_target_acc": 25.0189,
+      "wall_sec": 45.63
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.001,
+      "params": 63960,
+      "param_err_pct": 0.0625,
+      "val_acc": 100.0,
+      "intact_acc": 100.0,
+      "crater_static_overall_acc": 99.1875,
+      "crater_static_target_acc": 96.993,
+      "crater_heal_overall_acc": 27.3125,
+      "crater_heal_target_acc": 27.4194,
+      "wall_sec": 45.55
+    }
+  },
+  "summary": null
+}

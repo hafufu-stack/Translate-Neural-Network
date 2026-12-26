@@ -1,0 +1,946 @@
+{
+  "meta": {
+    "model": "Qwen2.5-0.5B",
+    "smoke": false
+  },
+  "val_selection": null,
+  "seeds": {
+    "42": {
+      "patch_kb_each": 90.0,
+      "modes": {
+        "B1_Dynamic_Sidecar_Ref": {
+          "stack_acc_curve": {
+            "1": 37.5,
+            "2": 22.9167,
+            "4": 65.625,
+            "6": 70.8333,
+            "8": 64.0625,
+            "10": 58.75
+          },
+          "acc_10patch_pct": 58.75,
+          "wt2_delta_ppl": 14.0352,
+          "latency_ms": 28.1398
+        },
+        "B2_Standard_FP16_LoRA_Merge": {
+          "stack_acc_curve": {
+            "1": 37.5,
+            "2": 22.9167,
+            "4": 67.7083,
+            "6": 69.4445,
+            "8": 65.625,
+            "10": 62.0833
+          },
+          "acc_10patch_pct": 62.0833,
+          "wt2_delta_ppl": 23.2768,
+          "latency_ms": 26.4001,
+          "rollback_reverse": {
+            "corrupted_words": 1617962,
+            "total_words": 4358144,
+            "corrupted_word_pct": 37.125024,
+            "max_abs_diff": 0.00018310546875,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "1a7021b80c6517fb"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2156350,
+            "total_words": 4358144,
+            "corrupted_word_pct": 49.478631,
+            "max_abs_diff": 0.000244140625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "4023d65c2206c861"
+          }
+        },
+        "B3_Nullspace_FP16_Bake": {
+          "stack_acc_curve": {
+            "1": 37.5,
+            "2": 22.9167,
+            "4": 65.625,
+            "6": 70.8333,
+            "8": 64.0625,
+            "10": 58.75
+          },
+          "acc_10patch_pct": 58.75,
+          "wt2_delta_ppl": 14.0383,
+          "latency_ms": 26.5022,
+          "rollback_reverse": {
+            "corrupted_words": 1644857,
+            "total_words": 4358144,
+            "corrupted_word_pct": 37.742144,
+            "max_abs_diff": 0.00030517578125,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "4de65cee8e27afb6"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2181018,
+            "total_words": 4358144,
+            "corrupted_word_pct": 50.044652,
+            "max_abs_diff": 0.00030517578125,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "60a1cb20be4c30c5"
+          }
+        },
+        "B4_Nullspace_BFP16_Int16_Ledger_Bake": {
+          "stack_acc_curve": {
+            "1": 37.5,
+            "2": 22.9167,
+            "4": 65.625,
+            "6": 70.8333,
+            "8": 64.0625,
+            "10": 58.75
+          },
+          "acc_10patch_pct": 58.75,
+          "wt2_delta_ppl": 14.0376,
+          "latency_ms": 26.6026,
+          "speedup_vs_b1_sidecar": 1.058,
+          "rollback_reverse": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 10530
+          },
+          "rollback_perm": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 10530
+          }
+        }
+      },
+      "wall_sec": 68.66
+    },
+    "137": {
+      "patch_kb_each": 90.0,
+      "modes": {
+        "B1_Dynamic_Sidecar_Ref": {
+          "stack_acc_curve": {
+            "1": 62.5,
+            "2": 35.4166,
+            "4": 65.625,
+            "6": 68.75,
+            "8": 64.0625,
+            "10": 62.5
+          },
+          "acc_10patch_pct": 62.5,
+          "wt2_delta_ppl": 11.6606,
+          "latency_ms": 28.0707
+        },
+        "B2_Standard_FP16_LoRA_Merge": {
+          "stack_acc_curve": {
+            "1": 62.5,
+            "2": 35.4166,
+            "4": 65.625,
+            "6": 66.6667,
+            "8": 68.2292,
+            "10": 59.1667
+          },
+          "acc_10patch_pct": 59.1667,
+          "wt2_delta_ppl": 14.0362,
+          "latency_ms": 26.5971,
+          "rollback_reverse": {
+            "corrupted_words": 1603717,
+            "total_words": 4358144,
+            "corrupted_word_pct": 36.798165,
+            "max_abs_diff": 0.000244140625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "44c8df771297f957"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2109507,
+            "total_words": 4358144,
+            "corrupted_word_pct": 48.403793,
+            "max_abs_diff": 0.000244140625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "c755d0a873f509f7"
+          }
+        },
+        "B3_Nullspace_FP16_Bake": {
+          "stack_acc_curve": {
+            "1": 62.5,
+            "2": 35.4166,
+            "4": 65.625,
+            "6": 68.75,
+            "8": 64.0625,
+            "10": 62.5
+          },
+          "acc_10patch_pct": 62.5,
+          "wt2_delta_ppl": 11.6548,
+          "latency_ms": 26.5629,
+          "rollback_reverse": {
+            "corrupted_words": 1613312,
+            "total_words": 4358144,
+            "corrupted_word_pct": 37.018327,
+            "max_abs_diff": 0.00018310546875,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "3042d15094f30343"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2133726,
+            "total_words": 4358144,
+            "corrupted_word_pct": 48.959511,
+            "max_abs_diff": 0.000244140625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "18502736b6df6026"
+          }
+        },
+        "B4_Nullspace_BFP16_Int16_Ledger_Bake": {
+          "stack_acc_curve": {
+            "1": 62.5,
+            "2": 29.1667,
+            "4": 65.625,
+            "6": 68.75,
+            "8": 64.0625,
+            "10": 62.5
+          },
+          "acc_10patch_pct": 62.5,
+          "wt2_delta_ppl": 11.6594,
+          "latency_ms": 26.8501,
+          "speedup_vs_b1_sidecar": 1.045,
+          "rollback_reverse": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 11104
+          },
+          "rollback_perm": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 11104
+          }
+        }
+      },
+      "wall_sec": 68.76
+    },
+    "256": {
+      "patch_kb_each": 90.0,
+      "modes": {
+        "B1_Dynamic_Sidecar_Ref": {
+          "stack_acc_curve": {
+            "1": 37.5,
+            "2": 22.9167,
+            "4": 62.5,
+            "6": 68.75,
+            "8": 65.1042,
+            "10": 58.75
+          },
+          "acc_10patch_pct": 58.75,
+          "wt2_delta_ppl": 8.4353,
+          "latency_ms": 28.5332
+        },
+        "B2_Standard_FP16_LoRA_Merge": {
+          "stack_acc_curve": {
+            "1": 25.0,
+            "2": 35.4167,
+            "4": 58.3333,
+            "6": 68.0555,
+            "8": 63.5417,
+            "10": 61.6667
+          },
+          "acc_10patch_pct": 61.6667,
+          "wt2_delta_ppl": 16.3783,
+          "latency_ms": 26.8693,
+          "rollback_reverse": {
+            "corrupted_words": 1612230,
+            "total_words": 4358144,
+            "corrupted_word_pct": 36.9935,
+            "max_abs_diff": 0.00018310546875,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "74c963d71e324110"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2146307,
+            "total_words": 4358144,
+            "corrupted_word_pct": 49.248189,
+            "max_abs_diff": 0.000244140625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "4bb8a676dd57b04d"
+          }
+        },
+        "B3_Nullspace_FP16_Bake": {
+          "stack_acc_curve": {
+            "1": 37.5,
+            "2": 22.9167,
+            "4": 62.5,
+            "6": 68.75,
+            "8": 65.1042,
+            "10": 58.75
+          },
+          "acc_10patch_pct": 58.75,
+          "wt2_delta_ppl": 8.4321,
+          "latency_ms": 26.821,
+          "rollback_reverse": {
+            "corrupted_words": 1616628,
+            "total_words": 4358144,
+            "corrupted_word_pct": 37.094415,
+            "max_abs_diff": 0.00018310546875,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "b5b1e408dcdb0368"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2155968,
+            "total_words": 4358144,
+            "corrupted_word_pct": 49.469866,
+            "max_abs_diff": 0.0003662109375,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "02c03c12aa9400b0"
+          }
+        },
+        "B4_Nullspace_BFP16_Int16_Ledger_Bake": {
+          "stack_acc_curve": {
+            "1": 37.5,
+            "2": 22.9167,
+            "4": 62.5,
+            "6": 68.75,
+            "8": 66.1458,
+            "10": 58.75
+          },
+          "acc_10patch_pct": 58.75,
+          "wt2_delta_ppl": 8.4432,
+          "latency_ms": 26.7282,
+          "speedup_vs_b1_sidecar": 1.068,
+          "rollback_reverse": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 10875
+          },
+          "rollback_perm": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 10875
+          }
+        }
+      },
+      "wall_sec": 68.47
+    },
+    "512": {
+      "patch_kb_each": 90.0,
+      "modes": {
+        "B1_Dynamic_Sidecar_Ref": {
+          "stack_acc_curve": {
+            "1": 50.0,
+            "2": 29.1667,
+            "4": 65.625,
+            "6": 66.6667,
+            "8": 67.1875,
+            "10": 63.75
+          },
+          "acc_10patch_pct": 63.75,
+          "wt2_delta_ppl": 6.4317,
+          "latency_ms": 28.5856
+        },
+        "B2_Standard_FP16_LoRA_Merge": {
+          "stack_acc_curve": {
+            "1": 37.5,
+            "2": 27.0833,
+            "4": 60.4167,
+            "6": 65.9722,
+            "8": 61.9792,
+            "10": 58.3333
+          },
+          "acc_10patch_pct": 58.3333,
+          "wt2_delta_ppl": 15.8329,
+          "latency_ms": 26.6589,
+          "rollback_reverse": {
+            "corrupted_words": 1639855,
+            "total_words": 4358144,
+            "corrupted_word_pct": 37.627371,
+            "max_abs_diff": 0.00018310546875,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "cf0061e51c2d5376"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2123214,
+            "total_words": 4358144,
+            "corrupted_word_pct": 48.718308,
+            "max_abs_diff": 0.000244140625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "2e97d142218fa610"
+          }
+        },
+        "B3_Nullspace_FP16_Bake": {
+          "stack_acc_curve": {
+            "1": 50.0,
+            "2": 33.3333,
+            "4": 65.625,
+            "6": 66.6667,
+            "8": 67.1875,
+            "10": 63.75
+          },
+          "acc_10patch_pct": 63.75,
+          "wt2_delta_ppl": 6.4236,
+          "latency_ms": 26.684,
+          "rollback_reverse": {
+            "corrupted_words": 1622037,
+            "total_words": 4358144,
+            "corrupted_word_pct": 37.218527,
+            "max_abs_diff": 0.00018310546875,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "52c8c9789d17061e"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2098064,
+            "total_words": 4358144,
+            "corrupted_word_pct": 48.141227,
+            "max_abs_diff": 0.00030517578125,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "37cf9b1ccb6893cf"
+          }
+        },
+        "B4_Nullspace_BFP16_Int16_Ledger_Bake": {
+          "stack_acc_curve": {
+            "1": 50.0,
+            "2": 33.3333,
+            "4": 65.625,
+            "6": 66.6667,
+            "8": 67.1875,
+            "10": 63.75
+          },
+          "acc_10patch_pct": 63.75,
+          "wt2_delta_ppl": 6.43,
+          "latency_ms": 26.945,
+          "speedup_vs_b1_sidecar": 1.061,
+          "rollback_reverse": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 10713
+          },
+          "rollback_perm": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 10713
+          }
+        }
+      },
+      "wall_sec": 69.15
+    },
+    "777": {
+      "patch_kb_each": 90.0,
+      "modes": {
+        "B1_Dynamic_Sidecar_Ref": {
+          "stack_acc_curve": {
+            "1": 62.5,
+            "2": 35.4166,
+            "4": 65.625,
+            "6": 72.9167,
+            "8": 67.1875,
+            "10": 63.75
+          },
+          "acc_10patch_pct": 63.75,
+          "wt2_delta_ppl": 11.2285,
+          "latency_ms": 28.5467
+        },
+        "B2_Standard_FP16_LoRA_Merge": {
+          "stack_acc_curve": {
+            "1": 50.0,
+            "2": 29.1667,
+            "4": 61.4583,
+            "6": 70.1389,
+            "8": 65.1042,
+            "10": 59.5833
+          },
+          "acc_10patch_pct": 59.5833,
+          "wt2_delta_ppl": 24.2624,
+          "latency_ms": 26.9193,
+          "rollback_reverse": {
+            "corrupted_words": 1646491,
+            "total_words": 4358144,
+            "corrupted_word_pct": 37.779637,
+            "max_abs_diff": 0.000244140625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "808bc1ee526cac76"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2213687,
+            "total_words": 4358144,
+            "corrupted_word_pct": 50.79426,
+            "max_abs_diff": 0.000244140625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "4b0fd2189c024768"
+          }
+        },
+        "B3_Nullspace_FP16_Bake": {
+          "stack_acc_curve": {
+            "1": 62.5,
+            "2": 35.4166,
+            "4": 65.625,
+            "6": 72.9167,
+            "8": 67.1875,
+            "10": 63.75
+          },
+          "acc_10patch_pct": 63.75,
+          "wt2_delta_ppl": 11.2309,
+          "latency_ms": 26.8374,
+          "rollback_reverse": {
+            "corrupted_words": 1643733,
+            "total_words": 4358144,
+            "corrupted_word_pct": 37.716354,
+            "max_abs_diff": 0.000152587890625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "1174a478b5284ffe"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2222357,
+            "total_words": 4358144,
+            "corrupted_word_pct": 50.993198,
+            "max_abs_diff": 0.000244140625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "c17f763c22e9a854"
+          }
+        },
+        "B4_Nullspace_BFP16_Int16_Ledger_Bake": {
+          "stack_acc_curve": {
+            "1": 62.5,
+            "2": 35.4166,
+            "4": 65.625,
+            "6": 72.9167,
+            "8": 67.1875,
+            "10": 63.75
+          },
+          "acc_10patch_pct": 63.75,
+          "wt2_delta_ppl": 11.2322,
+          "latency_ms": 26.7248,
+          "speedup_vs_b1_sidecar": 1.068,
+          "rollback_reverse": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 10716
+          },
+          "rollback_perm": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 10716
+          }
+        }
+      },
+      "wall_sec": 68.93
+    },
+    "1024": {
+      "patch_kb_each": 90.0,
+      "modes": {
+        "B1_Dynamic_Sidecar_Ref": {
+          "stack_acc_curve": {
+            "1": 50.0,
+            "2": 29.1667,
+            "4": 62.5,
+            "6": 68.75,
+            "8": 64.0625,
+            "10": 60.0
+          },
+          "acc_10patch_pct": 60.0,
+          "wt2_delta_ppl": 8.2965,
+          "latency_ms": 28.4763
+        },
+        "B2_Standard_FP16_LoRA_Merge": {
+          "stack_acc_curve": {
+            "1": 37.5,
+            "2": 22.9167,
+            "4": 58.3333,
+            "6": 70.1389,
+            "8": 65.625,
+            "10": 60.4167
+          },
+          "acc_10patch_pct": 60.4167,
+          "wt2_delta_ppl": 13.9365,
+          "latency_ms": 27.2212,
+          "rollback_reverse": {
+            "corrupted_words": 1639084,
+            "total_words": 4358144,
+            "corrupted_word_pct": 37.60968,
+            "max_abs_diff": 0.00018310546875,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "b31eebc234be9677"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2185802,
+            "total_words": 4358144,
+            "corrupted_word_pct": 50.154424,
+            "max_abs_diff": 0.000244140625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "e4dc2a36dc9e5843"
+          }
+        },
+        "B3_Nullspace_FP16_Bake": {
+          "stack_acc_curve": {
+            "1": 50.0,
+            "2": 29.1667,
+            "4": 62.5,
+            "6": 68.75,
+            "8": 64.0625,
+            "10": 60.0
+          },
+          "acc_10patch_pct": 60.0,
+          "wt2_delta_ppl": 8.2949,
+          "latency_ms": 26.757,
+          "rollback_reverse": {
+            "corrupted_words": 1634619,
+            "total_words": 4358144,
+            "corrupted_word_pct": 37.507228,
+            "max_abs_diff": 0.000152587890625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "45083ac6b8339dfa"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2180311,
+            "total_words": 4358144,
+            "corrupted_word_pct": 50.02843,
+            "max_abs_diff": 0.000244140625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "dc887d592813b5c0"
+          }
+        },
+        "B4_Nullspace_BFP16_Int16_Ledger_Bake": {
+          "stack_acc_curve": {
+            "1": 50.0,
+            "2": 29.1667,
+            "4": 62.5,
+            "6": 68.75,
+            "8": 64.0625,
+            "10": 60.0
+          },
+          "acc_10patch_pct": 60.0,
+          "wt2_delta_ppl": 8.2927,
+          "latency_ms": 26.885,
+          "speedup_vs_b1_sidecar": 1.059,
+          "rollback_reverse": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 11342
+          },
+          "rollback_perm": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 11342
+          }
+        }
+      },
+      "wall_sec": 68.98
+    },
+    "1337": {
+      "patch_kb_each": 90.0,
+      "modes": {
+        "B1_Dynamic_Sidecar_Ref": {
+          "stack_acc_curve": {
+            "1": 50.0,
+            "2": 47.9167,
+            "4": 68.75,
+            "6": 70.8333,
+            "8": 64.0625,
+            "10": 62.5
+          },
+          "acc_10patch_pct": 62.5,
+          "wt2_delta_ppl": 8.1468,
+          "latency_ms": 28.2045
+        },
+        "B2_Standard_FP16_LoRA_Merge": {
+          "stack_acc_curve": {
+            "1": 50.0,
+            "2": 45.8333,
+            "4": 68.75,
+            "6": 72.9167,
+            "8": 64.0625,
+            "10": 61.25
+          },
+          "acc_10patch_pct": 61.25,
+          "wt2_delta_ppl": 10.4359,
+          "latency_ms": 26.7586,
+          "rollback_reverse": {
+            "corrupted_words": 1589896,
+            "total_words": 4358144,
+            "corrupted_word_pct": 36.481034,
+            "max_abs_diff": 0.000152587890625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "61b0a577e2f0f922"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2097984,
+            "total_words": 4358144,
+            "corrupted_word_pct": 48.139391,
+            "max_abs_diff": 0.00030517578125,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "6ffae23bd76b54db"
+          }
+        },
+        "B3_Nullspace_FP16_Bake": {
+          "stack_acc_curve": {
+            "1": 50.0,
+            "2": 47.9167,
+            "4": 68.75,
+            "6": 70.8333,
+            "8": 64.0625,
+            "10": 62.5
+          },
+          "acc_10patch_pct": 62.5,
+          "wt2_delta_ppl": 8.1392,
+          "latency_ms": 27.0185,
+          "rollback_reverse": {
+            "corrupted_words": 1604818,
+            "total_words": 4358144,
+            "corrupted_word_pct": 36.823428,
+            "max_abs_diff": 0.000244140625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "4101dd5642fba48c"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2120737,
+            "total_words": 4358144,
+            "corrupted_word_pct": 48.661471,
+            "max_abs_diff": 0.000244140625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "aebefa6201ef14f3"
+          }
+        },
+        "B4_Nullspace_BFP16_Int16_Ledger_Bake": {
+          "stack_acc_curve": {
+            "1": 50.0,
+            "2": 47.9167,
+            "4": 68.75,
+            "6": 70.8333,
+            "8": 64.0625,
+            "10": 62.5
+          },
+          "acc_10patch_pct": 62.5,
+          "wt2_delta_ppl": 8.1416,
+          "latency_ms": 26.5814,
+          "speedup_vs_b1_sidecar": 1.061,
+          "rollback_reverse": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 11273
+          },
+          "rollback_perm": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 11273
+          }
+        }
+      },
+      "wall_sec": 68.94
+    },
+    "2026": {
+      "patch_kb_each": 90.0,
+      "modes": {
+        "B1_Dynamic_Sidecar_Ref": {
+          "stack_acc_curve": {
+            "1": 62.5,
+            "2": 35.4166,
+            "4": 68.75,
+            "6": 76.3889,
+            "8": 67.1875,
+            "10": 62.9167
+          },
+          "acc_10patch_pct": 62.9167,
+          "wt2_delta_ppl": 9.1275,
+          "latency_ms": 28.5819
+        },
+        "B2_Standard_FP16_LoRA_Merge": {
+          "stack_acc_curve": {
+            "1": 62.5,
+            "2": 35.4166,
+            "4": 66.6667,
+            "6": 67.3611,
+            "8": 63.0208,
+            "10": 59.1667
+          },
+          "acc_10patch_pct": 59.1667,
+          "wt2_delta_ppl": 19.0355,
+          "latency_ms": 26.7513,
+          "rollback_reverse": {
+            "corrupted_words": 1649894,
+            "total_words": 4358144,
+            "corrupted_word_pct": 37.857721,
+            "max_abs_diff": 0.000152587890625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "fc379581ea4d7d79"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2150221,
+            "total_words": 4358144,
+            "corrupted_word_pct": 49.337998,
+            "max_abs_diff": 0.0003662109375,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "cc8bb678ad749e40"
+          }
+        },
+        "B3_Nullspace_FP16_Bake": {
+          "stack_acc_curve": {
+            "1": 62.5,
+            "2": 35.4166,
+            "4": 68.75,
+            "6": 76.3889,
+            "8": 67.1875,
+            "10": 63.75
+          },
+          "acc_10patch_pct": 63.75,
+          "wt2_delta_ppl": 9.1219,
+          "latency_ms": 26.9922,
+          "rollback_reverse": {
+            "corrupted_words": 1650171,
+            "total_words": 4358144,
+            "corrupted_word_pct": 37.864077,
+            "max_abs_diff": 0.000152587890625,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "58195b584c40fba3"
+          },
+          "rollback_perm": {
+            "corrupted_words": 2141628,
+            "total_words": 4358144,
+            "corrupted_word_pct": 49.140827,
+            "max_abs_diff": 0.00030517578125,
+            "sha256_match": false,
+            "sha256_orig": "877fe1d4aec40318",
+            "sha256_after": "1bafe6b3351a0400"
+          }
+        },
+        "B4_Nullspace_BFP16_Int16_Ledger_Bake": {
+          "stack_acc_curve": {
+            "1": 62.5,
+            "2": 35.4166,
+            "4": 68.75,
+            "6": 76.3889,
+            "8": 67.1875,
+            "10": 62.9167
+          },
+          "acc_10patch_pct": 62.9167,
+          "wt2_delta_ppl": 9.1258,
+          "latency_ms": 26.8163,
+          "speedup_vs_b1_sidecar": 1.066,
+          "rollback_reverse": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 11567
+          },
+          "rollback_perm": {
+            "ledger_corrupted_words": 0,
+            "ledger_sha256_match": true,
+            "corrupted_words": 0,
+            "total_words": 4358144,
+            "corrupted_word_pct": 0.0,
+            "max_abs_diff": 0.0,
+            "sha256_match": true,
+            "overflow_events": 0,
+            "max_abs_grid_peak": 11567
+          }
+        }
+      },
+      "wall_sec": 68.72
+    }
+  },
+  "summary": null
+}

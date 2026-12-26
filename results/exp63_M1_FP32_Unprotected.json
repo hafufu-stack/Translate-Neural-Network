@@ -1,0 +1,634 @@
+{
+  "mode": "M1_FP32_Unprotected",
+  "memory": {
+    "bytes": 497759232,
+    "mb": 474.7,
+    "overhead_vs_16b_pct": 100.0
+  },
+  "seeds": {
+    "42": {
+      "seu": {
+        "0": {
+          "ppl": 52.0304,
+          "acc_pct": 31.4093,
+          "catastrophic": 0.0
+        },
+        "1e-06": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu2": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu4": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      }
+    },
+    "137": {
+      "seu": {
+        "0": {
+          "ppl": 52.0304,
+          "acc_pct": 31.4093,
+          "catastrophic": 0.0
+        },
+        "1e-06": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu2": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu4": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      }
+    },
+    "256": {
+      "seu": {
+        "0": {
+          "ppl": 52.0304,
+          "acc_pct": 31.4093,
+          "catastrophic": 0.0
+        },
+        "1e-06": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu2": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu4": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      }
+    },
+    "512": {
+      "seu": {
+        "0": {
+          "ppl": 52.0304,
+          "acc_pct": 31.4093,
+          "catastrophic": 0.0
+        },
+        "1e-06": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu2": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu4": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      }
+    },
+    "777": {
+      "seu": {
+        "0": {
+          "ppl": 52.0304,
+          "acc_pct": 31.4093,
+          "catastrophic": 0.0
+        },
+        "1e-06": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu2": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu4": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 0.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      }
+    },
+    "1024": {
+      "seu": {
+        "0": {
+          "ppl": 52.0304,
+          "acc_pct": 31.4093,
+          "catastrophic": 0.0
+        },
+        "1e-06": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu2": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu4": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 0.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      }
+    },
+    "1337": {
+      "seu": {
+        "0": {
+          "ppl": 52.0304,
+          "acc_pct": 31.4093,
+          "catastrophic": 0.0
+        },
+        "1e-06": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu2": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu4": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      }
+    },
+    "2026": {
+      "seu": {
+        "0": {
+          "ppl": 52.0304,
+          "acc_pct": 31.4093,
+          "catastrophic": 0.0
+        },
+        "1e-06": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu2": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      },
+      "mcu4": {
+        "1e-05": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 0.0
+        },
+        "1e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "5e-04": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        },
+        "2e-03": {
+          "ppl": 1000000.0,
+          "acc_pct": 0.0,
+          "catastrophic": 1.0
+        }
+      }
+    }
+  }
+}

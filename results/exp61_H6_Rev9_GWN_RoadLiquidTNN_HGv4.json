@@ -1,0 +1,375 @@
+{
+  "meta": {
+    "variant": "H6_Rev9_GWN_RoadLiquidTNN_HGv4",
+    "params": 79993,
+    "param_err_pct": 0.0087
+  },
+  "val_selection": {
+    "selected": "lr=1.0e-02",
+    "selected_lr": 0.01,
+    "grid": {
+      "1.0e-03": {
+        "mean": -3.7541,
+        "sd": 0.0052,
+        "obj": -3.7555
+      },
+      "3.0e-03": {
+        "mean": -3.6946,
+        "sd": 0.0031,
+        "obj": -3.6954
+      },
+      "1.0e-02": {
+        "mean": -3.6435,
+        "sd": 0.0091,
+        "obj": -3.6458
+      }
+    }
+  },
+  "seeds": {
+    "42": {
+      "val_mae": 3.2653,
+      "eval_61a": {
+        "HealOFF": {
+          "intact": {
+            "mean_mae": 3.5211,
+            "crater_mae": 3.5211,
+            "intact_region_mae": 3.5211
+          },
+          "crater_30_blackout": {
+            "mean_mae": 6.051,
+            "crater_mae": 9.1058,
+            "intact_region_mae": 4.7506
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.5776,
+            "crater_mae": 8.8577,
+            "intact_region_mae": 4.18
+          }
+        },
+        "HealON": {
+          "intact": {
+            "mean_mae": 3.5246,
+            "crater_mae": 3.5246,
+            "intact_region_mae": 3.5246
+          },
+          "crater_30_blackout": {
+            "mean_mae": 5.9467,
+            "crater_mae": 8.846,
+            "intact_region_mae": 4.7127
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.5813,
+            "crater_mae": 8.8216,
+            "intact_region_mae": 4.2007
+          }
+        }
+      },
+      "kriging_unseen30_mae": 7.9909,
+      "params": 79993,
+      "param_err_pct": 0.0087,
+      "wall_sec": 336.03
+    },
+    "137": {
+      "val_mae": 3.2734,
+      "eval_61a": {
+        "HealOFF": {
+          "intact": {
+            "mean_mae": 3.5406,
+            "crater_mae": 3.5406,
+            "intact_region_mae": 3.5406
+          },
+          "crater_30_blackout": {
+            "mean_mae": 6.0976,
+            "crater_mae": 9.2719,
+            "intact_region_mae": 4.7449
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.7047,
+            "crater_mae": 8.9415,
+            "intact_region_mae": 4.3257
+          }
+        },
+        "HealON": {
+          "intact": {
+            "mean_mae": 3.5449,
+            "crater_mae": 3.5449,
+            "intact_region_mae": 3.5449
+          },
+          "crater_30_blackout": {
+            "mean_mae": 5.9729,
+            "crater_mae": 9.0374,
+            "intact_region_mae": 4.6664
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.708,
+            "crater_mae": 8.8738,
+            "intact_region_mae": 4.3591
+          }
+        }
+      },
+      "kriging_unseen30_mae": 8.4246,
+      "params": 79993,
+      "param_err_pct": 0.0087,
+      "wall_sec": 335.09
+    },
+    "256": {
+      "val_mae": 3.2887,
+      "eval_61a": {
+        "HealOFF": {
+          "intact": {
+            "mean_mae": 3.5796,
+            "crater_mae": 3.5796,
+            "intact_region_mae": 3.5796
+          },
+          "crater_30_blackout": {
+            "mean_mae": 6.0912,
+            "crater_mae": 9.0379,
+            "intact_region_mae": 4.8346
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.6365,
+            "crater_mae": 8.7586,
+            "intact_region_mae": 4.3065
+          }
+        },
+        "HealON": {
+          "intact": {
+            "mean_mae": 3.5813,
+            "crater_mae": 3.5813,
+            "intact_region_mae": 3.5813
+          },
+          "crater_30_blackout": {
+            "mean_mae": 5.9773,
+            "crater_mae": 8.8083,
+            "intact_region_mae": 4.7707
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.6342,
+            "crater_mae": 8.7482,
+            "intact_region_mae": 4.3077
+          }
+        }
+      },
+      "kriging_unseen30_mae": 8.4983,
+      "params": 79993,
+      "param_err_pct": 0.0087,
+      "wall_sec": 320.98
+    },
+    "512": {
+      "val_mae": 3.253,
+      "eval_61a": {
+        "HealOFF": {
+          "intact": {
+            "mean_mae": 3.5173,
+            "crater_mae": 3.5173,
+            "intact_region_mae": 3.5173
+          },
+          "crater_30_blackout": {
+            "mean_mae": 5.9584,
+            "crater_mae": 8.9413,
+            "intact_region_mae": 4.6883
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.5697,
+            "crater_mae": 8.788,
+            "intact_region_mae": 4.1983
+          }
+        },
+        "HealON": {
+          "intact": {
+            "mean_mae": 3.5199,
+            "crater_mae": 3.5199,
+            "intact_region_mae": 3.5199
+          },
+          "crater_30_blackout": {
+            "mean_mae": 5.838,
+            "crater_mae": 8.7187,
+            "intact_region_mae": 4.6113
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.5841,
+            "crater_mae": 8.8053,
+            "intact_region_mae": 4.2114
+          }
+        }
+      },
+      "kriging_unseen30_mae": 8.7907,
+      "params": 79993,
+      "param_err_pct": 0.0087,
+      "wall_sec": 247.37
+    },
+    "777": {
+      "val_mae": 3.2722,
+      "eval_61a": {
+        "HealOFF": {
+          "intact": {
+            "mean_mae": 3.5424,
+            "crater_mae": 3.5424,
+            "intact_region_mae": 3.5424
+          },
+          "crater_30_blackout": {
+            "mean_mae": 6.019,
+            "crater_mae": 9.4346,
+            "intact_region_mae": 4.5628
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.6663,
+            "crater_mae": 8.9553,
+            "intact_region_mae": 4.2649
+          }
+        },
+        "HealON": {
+          "intact": {
+            "mean_mae": 3.5456,
+            "crater_mae": 3.5456,
+            "intact_region_mae": 3.5456
+          },
+          "crater_30_blackout": {
+            "mean_mae": 5.8801,
+            "crater_mae": 9.0942,
+            "intact_region_mae": 4.5104
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.6814,
+            "crater_mae": 8.9659,
+            "intact_region_mae": 4.2817
+          }
+        }
+      },
+      "kriging_unseen30_mae": 8.5625,
+      "params": 79993,
+      "param_err_pct": 0.0087,
+      "wall_sec": 206.27
+    },
+    "1024": {
+      "val_mae": 3.2632,
+      "eval_61a": {
+        "HealOFF": {
+          "intact": {
+            "mean_mae": 3.5139,
+            "crater_mae": 3.5139,
+            "intact_region_mae": 3.5139
+          },
+          "crater_30_blackout": {
+            "mean_mae": 6.1885,
+            "crater_mae": 9.689,
+            "intact_region_mae": 4.6968
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.6304,
+            "crater_mae": 9.0787,
+            "intact_region_mae": 4.1607
+          }
+        },
+        "HealON": {
+          "intact": {
+            "mean_mae": 3.5177,
+            "crater_mae": 3.5177,
+            "intact_region_mae": 3.5177
+          },
+          "crater_30_blackout": {
+            "mean_mae": 6.0398,
+            "crater_mae": 9.4334,
+            "intact_region_mae": 4.5936
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.6384,
+            "crater_mae": 9.0794,
+            "intact_region_mae": 4.1719
+          }
+        }
+      },
+      "kriging_unseen30_mae": 8.4718,
+      "params": 79993,
+      "param_err_pct": 0.0087,
+      "wall_sec": 207.07
+    },
+    "1337": {
+      "val_mae": 3.2541,
+      "eval_61a": {
+        "HealOFF": {
+          "intact": {
+            "mean_mae": 3.5116,
+            "crater_mae": 3.5116,
+            "intact_region_mae": 3.5116
+          },
+          "crater_30_blackout": {
+            "mean_mae": 6.1218,
+            "crater_mae": 9.4573,
+            "intact_region_mae": 4.7
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.638,
+            "crater_mae": 8.9745,
+            "intact_region_mae": 4.2161
+          }
+        },
+        "HealON": {
+          "intact": {
+            "mean_mae": 3.5144,
+            "crater_mae": 3.5144,
+            "intact_region_mae": 3.5144
+          },
+          "crater_30_blackout": {
+            "mean_mae": 5.9996,
+            "crater_mae": 9.1639,
+            "intact_region_mae": 4.6515
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.6468,
+            "crater_mae": 8.9723,
+            "intact_region_mae": 4.2297
+          }
+        }
+      },
+      "kriging_unseen30_mae": 8.231,
+      "params": 79993,
+      "param_err_pct": 0.0087,
+      "wall_sec": 206.84
+    },
+    "2026": {
+      "val_mae": 3.248,
+      "eval_61a": {
+        "HealOFF": {
+          "intact": {
+            "mean_mae": 3.4961,
+            "crater_mae": 3.4961,
+            "intact_region_mae": 3.4961
+          },
+          "crater_30_blackout": {
+            "mean_mae": 6.3229,
+            "crater_mae": 9.1601,
+            "intact_region_mae": 5.1134
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.5945,
+            "crater_mae": 8.8039,
+            "intact_region_mae": 4.2272
+          }
+        },
+        "HealON": {
+          "intact": {
+            "mean_mae": 3.5005,
+            "crater_mae": 3.5005,
+            "intact_region_mae": 3.5005
+          },
+          "crater_30_blackout": {
+            "mean_mae": 6.1827,
+            "crater_mae": 8.9182,
+            "intact_region_mae": 5.017
+          },
+          "crater_30_stealth": {
+            "mean_mae": 5.6237,
+            "crater_mae": 8.869,
+            "intact_region_mae": 4.2413
+          }
+        }
+      },
+      "kriging_unseen30_mae": 8.9834,
+      "params": 79993,
+      "param_err_pct": 0.0087,
+      "wall_sec": 207.22
+    }
+  },
+  "summary": null
+}

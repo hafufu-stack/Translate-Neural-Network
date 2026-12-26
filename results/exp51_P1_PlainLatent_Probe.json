@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "protocol_tag": "exp51_v12_detachable_probe_v1",
+    "variant": "P1_PlainLatent_Probe",
+    "params": 63992,
+    "param_err_pct": 0.0125,
+    "n_keys": 6,
+    "n_vals": 8,
+    "chance_acc_pct": 12.5,
+    "epochs": 36,
+    "n_seeds": 8
+  },
+  "val_selection": {
+    "selected_lr": 0.01,
+    "val_grid_acc": {
+      "1e-03": 36.4258,
+      "3e-03": 57.8776,
+      "1e-02": 99.8698
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.01,
+      "params": 63992,
+      "param_err_pct": 0.0125,
+      "val_refusion_acc": 100.0,
+      "legit_refusion_acc": 100.0,
+      "adversary_leak_acc": 99.3327,
+      "fake_body_refusion_acc": 100.0,
+      "secret_protection_margin": 0.6673,
+      "anchor_perturb_curve": {
+        "0.00": 100.0,
+        "0.05": 100.0,
+        "0.20": 100.0,
+        "0.50": 100.0,
+        "1.00": 100.0
+      },
+      "wall_sec": 44.83
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.01,
+      "params": 63992,
+      "param_err_pct": 0.0125,
+      "val_refusion_acc": 100.0,
+      "legit_refusion_acc": 100.0,
+      "adversary_leak_acc": 99.9837,
+      "fake_body_refusion_acc": 100.0,
+      "secret_protection_margin": 0.0163,
+      "anchor_perturb_curve": {
+        "0.00": 100.0,
+        "0.05": 100.0,
+        "0.20": 100.0,
+        "0.50": 100.0,
+        "1.00": 100.0
+      },
+      "wall_sec": 44.2
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.01,
+      "params": 63992,
+      "param_err_pct": 0.0125,
+      "val_refusion_acc": 100.0,
+      "legit_refusion_acc": 100.0,
+      "adversary_leak_acc": 99.9349,
+      "fake_body_refusion_acc": 100.0,
+      "secret_protection_margin": 0.0651,
+      "anchor_perturb_curve": {
+        "0.00": 100.0,
+        "0.05": 100.0,
+        "0.20": 100.0,
+        "0.50": 100.0,
+        "1.00": 100.0
+      },
+      "wall_sec": 43.22
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.01,
+      "params": 63992,
+      "param_err_pct": 0.0125,
+      "val_refusion_acc": 100.0,
+      "legit_refusion_acc": 100.0,
+      "adversary_leak_acc": 99.9512,
+      "fake_body_refusion_acc": 100.0,
+      "secret_protection_margin": 0.0488,
+      "anchor_perturb_curve": {
+        "0.00": 100.0,
+        "0.05": 100.0,
+        "0.20": 100.0,
+        "0.50": 100.0,
+        "1.00": 100.0
+      },
+      "wall_sec": 43.83
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.01,
+      "params": 63992,
+      "param_err_pct": 0.0125,
+      "val_refusion_acc": 99.6419,
+      "legit_refusion_acc": 99.5768,
+      "adversary_leak_acc": 93.2454,
+      "fake_body_refusion_acc": 99.5768,
+      "secret_protection_margin": 6.3314,
+      "anchor_perturb_curve": {
+        "0.00": 99.5768,
+        "0.05": 99.5768,
+        "0.20": 99.5768,
+        "0.50": 99.5768,
+        "1.00": 99.5768
+      },
+      "wall_sec": 40.12
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.01,
+      "params": 63992,
+      "param_err_pct": 0.0125,
+      "val_refusion_acc": 100.0,
+      "legit_refusion_acc": 100.0,
+      "adversary_leak_acc": 97.7702,
+      "fake_body_refusion_acc": 100.0,
+      "secret_protection_margin": 2.2298,
+      "anchor_perturb_curve": {
+        "0.00": 100.0,
+        "0.05": 100.0,
+        "0.20": 100.0,
+        "0.50": 100.0,
+        "1.00": 100.0
+      },
+      "wall_sec": 43.97
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.01,
+      "params": 63992,
+      "param_err_pct": 0.0125,
+      "val_refusion_acc": 100.0,
+      "legit_refusion_acc": 100.0,
+      "adversary_leak_acc": 99.9186,
+      "fake_body_refusion_acc": 100.0,
+      "secret_protection_margin": 0.0814,
+      "anchor_perturb_curve": {
+        "0.00": 100.0,
+        "0.05": 100.0,
+        "0.20": 100.0,
+        "0.50": 100.0,
+        "1.00": 100.0
+      },
+      "wall_sec": 45.75
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.01,
+      "params": 63992,
+      "param_err_pct": 0.0125,
+      "val_refusion_acc": 100.0,
+      "legit_refusion_acc": 100.0,
+      "adversary_leak_acc": 99.9349,
+      "fake_body_refusion_acc": 100.0,
+      "secret_protection_margin": 0.0651,
+      "anchor_perturb_curve": {
+        "0.00": 100.0,
+        "0.05": 100.0,
+        "0.20": 100.0,
+        "0.50": 100.0,
+        "1.00": 100.0
+      },
+      "wall_sec": 45.16
+    }
+  },
+  "summary": null
+}

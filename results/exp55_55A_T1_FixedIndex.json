@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "protocol_tag": "exp55_v12_rebalance_16zone_shuffled_v1",
+    "sub": "55A",
+    "variant": "T1_FixedIndex",
+    "params": 64020,
+    "param_err_pct": 0.0312,
+    "epochs": 34,
+    "n_seeds": 8
+  },
+  "val_selection": {
+    "selected_lr": 0.003,
+    "val_grid": {
+      "1e-03": 81.875,
+      "3e-03": 96.25,
+      "1e-02": 17.3438
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.003,
+      "params": 64020,
+      "param_err_pct": 0.0312,
+      "val_acc": 100.0,
+      "intact_acc": 99.75,
+      "zone_hit_static_acc": 26.0625,
+      "wall_sec": 66.47
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.003,
+      "params": 64020,
+      "param_err_pct": 0.0312,
+      "val_acc": 100.0,
+      "intact_acc": 99.875,
+      "zone_hit_static_acc": 25.0625,
+      "wall_sec": 66.31
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.003,
+      "params": 64020,
+      "param_err_pct": 0.0312,
+      "val_acc": 99.6875,
+      "intact_acc": 99.875,
+      "zone_hit_static_acc": 25.8438,
+      "wall_sec": 66.21
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.003,
+      "params": 64020,
+      "param_err_pct": 0.0312,
+      "val_acc": 16.875,
+      "intact_acc": 17.875,
+      "zone_hit_static_acc": 17.875,
+      "wall_sec": 66.38
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.003,
+      "params": 64020,
+      "param_err_pct": 0.0312,
+      "val_acc": 100.0,
+      "intact_acc": 99.75,
+      "zone_hit_static_acc": 25.3438,
+      "wall_sec": 66.18
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.003,
+      "params": 64020,
+      "param_err_pct": 0.0312,
+      "val_acc": 100.0,
+      "intact_acc": 100.0,
+      "zone_hit_static_acc": 26.7188,
+      "wall_sec": 66.17
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.003,
+      "params": 64020,
+      "param_err_pct": 0.0312,
+      "val_acc": 19.375,
+      "intact_acc": 15.75,
+      "zone_hit_static_acc": 15.75,
+      "wall_sec": 66.46
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.003,
+      "params": 64020,
+      "param_err_pct": 0.0312,
+      "val_acc": 17.1875,
+      "intact_acc": 17.25,
+      "zone_hit_static_acc": 17.25,
+      "wall_sec": 66.21
+    }
+  },
+  "summary": null
+}

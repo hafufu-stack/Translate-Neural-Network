@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "protocol_tag": "exp50_v12_comprypto_firewall_v1",
+    "task": "StructuredLog",
+    "variant": "MC3_MorphoDelta_O1_Comprypto",
+    "params": 64216,
+    "param_err_pct": 0.3375,
+    "state_bytes_o1": 29440,
+    "seq_len": 256,
+    "epochs": 22,
+    "n_seeds": 8
+  },
+  "val_selection": {
+    "selected_lr": 0.01,
+    "val_grid_bpb": {
+      "1e-03": 1.3883,
+      "3e-03": 1.2568,
+      "1e-02": 1.2454
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.01,
+      "params": 64216,
+      "param_err_pct": 0.3375,
+      "state_bytes_o1": 29440,
+      "val_nll_bpb": 1.2443,
+      "test_nll_bpb": 1.2443,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.373,
+      "compression_ratio": 5.8265,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.7288,
+        "chi2_p": 0.6881,
+        "monobit_p": 0.4393,
+        "block_freq_p": 0.7019,
+        "runs_p": 0.389
+      },
+      "firewall_blade_ber_pct": 33.9417,
+      "firewall_perturb1e4_ber_pct": 30.78,
+      "neural_only_blade_ber_pct": 31.0547,
+      "gradient_inversion": {
+        "init_key_rmse": 0.9832,
+        "diff_ablation_final_rmse": 0.2554,
+        "diff_ablation_key_recovery_pct": 74.02,
+        "irrev_mc3_final_rmse": 0.9829,
+        "irrev_mc3_key_recovery_pct": 0.04,
+        "irrev_min_ciphertext_ber_pct": 43.18
+      },
+      "wall_sec": 156.48
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.01,
+      "params": 64216,
+      "param_err_pct": 0.3375,
+      "state_bytes_o1": 29440,
+      "val_nll_bpb": 1.245,
+      "test_nll_bpb": 1.2451,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.3711,
+      "compression_ratio": 5.8348,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.7401,
+        "chi2_p": 0.8943,
+        "monobit_p": 0.6889,
+        "block_freq_p": 0.6878,
+        "runs_p": 0.048
+      },
+      "firewall_blade_ber_pct": 38.916,
+      "firewall_perturb1e4_ber_pct": 26.4923,
+      "neural_only_blade_ber_pct": 32.9712,
+      "gradient_inversion": {
+        "init_key_rmse": 0.7326,
+        "diff_ablation_final_rmse": 0.3015,
+        "diff_ablation_key_recovery_pct": 58.84,
+        "irrev_mc3_final_rmse": 0.7331,
+        "irrev_mc3_key_recovery_pct": -0.06,
+        "irrev_min_ciphertext_ber_pct": 43.47
+      },
+      "wall_sec": 161.4
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.01,
+      "params": 64216,
+      "param_err_pct": 0.3375,
+      "state_bytes_o1": 29440,
+      "val_nll_bpb": 1.2371,
+      "test_nll_bpb": 1.237,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.3672,
+      "compression_ratio": 5.8514,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.7156,
+        "chi2_p": 0.6623,
+        "monobit_p": 0.8726,
+        "block_freq_p": 0.9696,
+        "runs_p": 0.3097
+      },
+      "firewall_blade_ber_pct": 33.5754,
+      "firewall_perturb1e4_ber_pct": 35.3058,
+      "neural_only_blade_ber_pct": 33.3008,
+      "gradient_inversion": {
+        "init_key_rmse": 1.0115,
+        "diff_ablation_final_rmse": 0.2825,
+        "diff_ablation_key_recovery_pct": 72.07,
+        "irrev_mc3_final_rmse": 1.011,
+        "irrev_mc3_key_recovery_pct": 0.04,
+        "irrev_min_ciphertext_ber_pct": 41.76
+      },
+      "wall_sec": 159.83
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.01,
+      "params": 64216,
+      "param_err_pct": 0.3375,
+      "state_bytes_o1": 29440,
+      "val_nll_bpb": 1.245,
+      "test_nll_bpb": 1.2449,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.377,
+      "compression_ratio": 5.8099,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.7041,
+        "chi2_p": 0.3925,
+        "monobit_p": 0.7292,
+        "block_freq_p": 0.5347,
+        "runs_p": 0.7912
+      },
+      "firewall_blade_ber_pct": 37.2803,
+      "firewall_perturb1e4_ber_pct": 31.5216,
+      "neural_only_blade_ber_pct": 40.0391,
+      "gradient_inversion": {
+        "init_key_rmse": 0.9108,
+        "diff_ablation_final_rmse": 0.3521,
+        "diff_ablation_key_recovery_pct": 61.34,
+        "irrev_mc3_final_rmse": 0.9096,
+        "irrev_mc3_key_recovery_pct": 0.14,
+        "irrev_min_ciphertext_ber_pct": 45.17
+      },
+      "wall_sec": 159.6
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.01,
+      "params": 64216,
+      "param_err_pct": 0.3375,
+      "state_bytes_o1": 29440,
+      "val_nll_bpb": 1.2375,
+      "test_nll_bpb": 1.2369,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.3633,
+      "compression_ratio": 5.8682,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.7095,
+        "chi2_p": 0.705,
+        "monobit_p": 0.789,
+        "block_freq_p": 0.6645,
+        "runs_p": 0.3912
+      },
+      "firewall_blade_ber_pct": 37.1429,
+      "firewall_perturb1e4_ber_pct": 32.1625,
+      "neural_only_blade_ber_pct": 25.9644,
+      "gradient_inversion": {
+        "init_key_rmse": 1.1672,
+        "diff_ablation_final_rmse": 0.4176,
+        "diff_ablation_key_recovery_pct": 64.22,
+        "irrev_mc3_final_rmse": 1.1676,
+        "irrev_mc3_key_recovery_pct": -0.04,
+        "irrev_min_ciphertext_ber_pct": 45.35
+      },
+      "wall_sec": 161.26
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.01,
+      "params": 64216,
+      "param_err_pct": 0.3375,
+      "state_bytes_o1": 29440,
+      "val_nll_bpb": 1.2349,
+      "test_nll_bpb": 1.2343,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.3672,
+      "compression_ratio": 5.8514,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.6671,
+        "chi2_p": 0.0499,
+        "monobit_p": 0.3098,
+        "block_freq_p": 0.2542,
+        "runs_p": 0.1003
+      },
+      "firewall_blade_ber_pct": 40.1062,
+      "firewall_perturb1e4_ber_pct": 32.4249,
+      "neural_only_blade_ber_pct": 33.6304,
+      "gradient_inversion": {
+        "init_key_rmse": 0.7581,
+        "diff_ablation_final_rmse": 0.2509,
+        "diff_ablation_key_recovery_pct": 66.9,
+        "irrev_mc3_final_rmse": 0.7591,
+        "irrev_mc3_key_recovery_pct": -0.12,
+        "irrev_min_ciphertext_ber_pct": 44.89
+      },
+      "wall_sec": 149.74
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.01,
+      "params": 64216,
+      "param_err_pct": 0.3375,
+      "state_bytes_o1": 29440,
+      "val_nll_bpb": 1.2442,
+      "test_nll_bpb": 1.2444,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.375,
+      "compression_ratio": 5.8182,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.7274,
+        "chi2_p": 0.7194,
+        "monobit_p": 0.1658,
+        "block_freq_p": 0.2539,
+        "runs_p": 0.1822
+      },
+      "firewall_blade_ber_pct": 39.7308,
+      "firewall_perturb1e4_ber_pct": 34.0393,
+      "neural_only_blade_ber_pct": 36.4502,
+      "gradient_inversion": {
+        "init_key_rmse": 1.1024,
+        "diff_ablation_final_rmse": 0.1896,
+        "diff_ablation_key_recovery_pct": 82.81,
+        "irrev_mc3_final_rmse": 1.1018,
+        "irrev_mc3_key_recovery_pct": 0.06,
+        "irrev_min_ciphertext_ber_pct": 41.48
+      },
+      "wall_sec": 159.4
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.01,
+      "params": 64216,
+      "param_err_pct": 0.3375,
+      "state_bytes_o1": 29440,
+      "val_nll_bpb": 1.2455,
+      "test_nll_bpb": 1.2458,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.373,
+      "compression_ratio": 5.8265,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.7319,
+        "chi2_p": 0.8322,
+        "monobit_p": 0.8729,
+        "block_freq_p": 0.5311,
+        "runs_p": 0.3508
+      },
+      "firewall_blade_ber_pct": 35.2112,
+      "firewall_perturb1e4_ber_pct": 30.5328,
+      "neural_only_blade_ber_pct": 24.7925,
+      "gradient_inversion": {
+        "init_key_rmse": 1.0297,
+        "diff_ablation_final_rmse": 0.2227,
+        "diff_ablation_key_recovery_pct": 78.37,
+        "irrev_mc3_final_rmse": 1.0309,
+        "irrev_mc3_key_recovery_pct": -0.11,
+        "irrev_min_ciphertext_ber_pct": 43.47
+      },
+      "wall_sec": 155.57
+    }
+  },
+  "summary": null
+}

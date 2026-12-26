@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "adapter_params": 6246,
+    "adapter_kb": 24.4,
+    "cartridge_params": 6245,
+    "cartridge_kb": 24.39
+  },
+  "val_selection": null,
+  "seeds": {
+    "42": {
+      "teacher_acc": 26.3672,
+      "C1_Student_Standalone": 31.8359,
+      "C2_Logit_Distill": 29.4922,
+      "C3_NonSpatial_Adapter": 27.7344,
+      "C4_TNN3D_Thought_Cartridge": 30.6641,
+      "wall_sec": 45.17
+    },
+    "137": {
+      "teacher_acc": 24.6094,
+      "C1_Student_Standalone": 26.3672,
+      "C2_Logit_Distill": 28.125,
+      "C3_NonSpatial_Adapter": 28.5156,
+      "C4_TNN3D_Thought_Cartridge": 29.1016,
+      "wall_sec": 44.69
+    },
+    "256": {
+      "teacher_acc": 23.4375,
+      "C1_Student_Standalone": 26.3672,
+      "C2_Logit_Distill": 28.9062,
+      "C3_NonSpatial_Adapter": 26.5625,
+      "C4_TNN3D_Thought_Cartridge": 28.125,
+      "wall_sec": 44.75
+    },
+    "512": {
+      "teacher_acc": 26.7578,
+      "C1_Student_Standalone": 30.8594,
+      "C2_Logit_Distill": 31.25,
+      "C3_NonSpatial_Adapter": 25.5859,
+      "C4_TNN3D_Thought_Cartridge": 29.6875,
+      "wall_sec": 45.24
+    },
+    "777": {
+      "teacher_acc": 23.8281,
+      "C1_Student_Standalone": 29.6875,
+      "C2_Logit_Distill": 29.8828,
+      "C3_NonSpatial_Adapter": 29.1016,
+      "C4_TNN3D_Thought_Cartridge": 26.5625,
+      "wall_sec": 44.74
+    },
+    "1024": {
+      "teacher_acc": 25.5859,
+      "C1_Student_Standalone": 27.3438,
+      "C2_Logit_Distill": 29.2969,
+      "C3_NonSpatial_Adapter": 32.6172,
+      "C4_TNN3D_Thought_Cartridge": 31.6406,
+      "wall_sec": 45.15
+    },
+    "1337": {
+      "teacher_acc": 28.7109,
+      "C1_Student_Standalone": 27.1484,
+      "C2_Logit_Distill": 28.9062,
+      "C3_NonSpatial_Adapter": 25.5859,
+      "C4_TNN3D_Thought_Cartridge": 29.6875,
+      "wall_sec": 44.69
+    },
+    "2026": {
+      "teacher_acc": 24.6094,
+      "C1_Student_Standalone": 29.2969,
+      "C2_Logit_Distill": 29.6875,
+      "C3_NonSpatial_Adapter": 27.9297,
+      "C4_TNN3D_Thought_Cartridge": 28.3203,
+      "wall_sec": 45.2
+    }
+  },
+  "summary": null
+}

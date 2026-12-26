@@ -1,0 +1,244 @@
+{
+  "timestamp": "2026-12-27 01:15:19",
+  "smoke": false,
+  "n_items": 720,
+  "pool": [
+    {
+      "short": "gpt2",
+      "repo_id": "gpt2",
+      "family": "GPT2",
+      "est_params_b": 0.124,
+      "arch": "GPT2LMHeadModel",
+      "n_layers": 12,
+      "hidden_size": 768,
+      "vocab_size": 50257,
+      "digits_5_toks": 2,
+      "digit_scheme": "multi_digit_chunk",
+      "quantile_layers": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ]
+    },
+    {
+      "short": "Qwen2.5-0.5B",
+      "repo_id": "Qwen/Qwen2.5-0.5B",
+      "family": "Qwen",
+      "est_params_b": 0.494,
+      "arch": "Qwen2ForCausalLM",
+      "n_layers": 24,
+      "hidden_size": 896,
+      "vocab_size": 151936,
+      "digits_5_toks": 5,
+      "digit_scheme": "single_digit",
+      "quantile_layers": [
+        0,
+        6,
+        12,
+        18,
+        24
+      ]
+    },
+    {
+      "short": "TinyLlama-1.1B",
+      "repo_id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "family": "TinyLlama",
+      "est_params_b": 1.1,
+      "arch": "LlamaForCausalLM",
+      "n_layers": 22,
+      "hidden_size": 2048,
+      "vocab_size": 32000,
+      "digits_5_toks": 6,
+      "digit_scheme": "single_digit",
+      "quantile_layers": [
+        0,
+        6,
+        11,
+        16,
+        22
+      ]
+    },
+    {
+      "short": "Llama-3.2-1B",
+      "repo_id": "meta-llama/Llama-3.2-1B",
+      "family": "Llama",
+      "est_params_b": 1.236,
+      "arch": "LlamaForCausalLM",
+      "n_layers": 16,
+      "hidden_size": 2048,
+      "vocab_size": 128256,
+      "digits_5_toks": 2,
+      "digit_scheme": "multi_digit_chunk",
+      "quantile_layers": [
+        0,
+        4,
+        8,
+        12,
+        16
+      ]
+    },
+    {
+      "short": "Qwen2.5-1.5B",
+      "repo_id": "Qwen/Qwen2.5-1.5B",
+      "family": "Qwen",
+      "est_params_b": 1.544,
+      "arch": "Qwen2ForCausalLM",
+      "n_layers": 28,
+      "hidden_size": 1536,
+      "vocab_size": 151936,
+      "digits_5_toks": 5,
+      "digit_scheme": "single_digit",
+      "quantile_layers": [
+        0,
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "short": "gpt2-xl",
+      "repo_id": "gpt2-xl",
+      "family": "GPT2",
+      "est_params_b": 1.558,
+      "arch": "GPT2LMHeadModel",
+      "n_layers": 48,
+      "hidden_size": 1600,
+      "vocab_size": 50257,
+      "digits_5_toks": 2,
+      "digit_scheme": "multi_digit_chunk",
+      "quantile_layers": [
+        0,
+        12,
+        24,
+        36,
+        48
+      ]
+    },
+    {
+      "short": "phi-2",
+      "repo_id": "microsoft/phi-2",
+      "family": "Phi",
+      "est_params_b": 2.78,
+      "arch": "PhiForCausalLM",
+      "n_layers": 32,
+      "hidden_size": 2560,
+      "vocab_size": 51200,
+      "digits_5_toks": 2,
+      "digit_scheme": "multi_digit_chunk",
+      "quantile_layers": [
+        0,
+        8,
+        16,
+        24,
+        32
+      ]
+    },
+    {
+      "short": "Llama-3.2-3B",
+      "repo_id": "meta-llama/Llama-3.2-3B",
+      "family": "Llama",
+      "est_params_b": 3.213,
+      "arch": "LlamaForCausalLM",
+      "n_layers": 28,
+      "hidden_size": 3072,
+      "vocab_size": 128256,
+      "digits_5_toks": 2,
+      "digit_scheme": "multi_digit_chunk",
+      "quantile_layers": [
+        0,
+        7,
+        14,
+        21,
+        28
+      ]
+    }
+  ],
+  "fast_backbone_idx": 1,
+  "fast_backbone_short": "Qwen2.5-0.5B",
+  "largest_model_idx": 7,
+  "largest_model_short": "Llama-3.2-3B",
+  "selected_transplant_pairs": [
+    {
+      "donor": "Qwen2.5-0.5B",
+      "donor_family": "Qwen",
+      "recipient": "gpt2",
+      "recipient_family": "GPT2",
+      "cross_family": true,
+      "task_id": 0,
+      "task_name": "T1_Carry_Arithmetic",
+      "donor_val_acc_pct": 100.0,
+      "recipient_val_acc_pct": 5.556,
+      "val_gap_pt": 94.444
+    },
+    {
+      "donor": "Qwen2.5-0.5B",
+      "donor_family": "Qwen",
+      "recipient": "gpt2",
+      "recipient_family": "GPT2",
+      "cross_family": true,
+      "task_id": 5,
+      "task_name": "T6_Factual_Entity_Recall",
+      "donor_val_acc_pct": 100.0,
+      "recipient_val_acc_pct": 33.333,
+      "val_gap_pt": 66.667
+    },
+    {
+      "donor": "Qwen2.5-1.5B",
+      "donor_family": "Qwen",
+      "recipient": "gpt2",
+      "recipient_family": "GPT2",
+      "cross_family": true,
+      "task_id": 1,
+      "task_name": "T2_Opcode_Magnitude_Compare",
+      "donor_val_acc_pct": 94.444,
+      "recipient_val_acc_pct": 27.778,
+      "val_gap_pt": 66.666
+    },
+    {
+      "donor": "Qwen2.5-0.5B",
+      "donor_family": "Qwen",
+      "recipient": "Llama-3.2-1B",
+      "recipient_family": "Llama",
+      "cross_family": true,
+      "task_id": 0,
+      "task_name": "T1_Carry_Arithmetic",
+      "donor_val_acc_pct": 100.0,
+      "recipient_val_acc_pct": 44.444,
+      "val_gap_pt": 55.556
+    }
+  ],
+  "selected_type2_suppression_targets": [
+    {
+      "model": "gpt2-xl",
+      "family": "GPT2",
+      "task_id": 0,
+      "task_name": "T1_Carry_Arithmetic",
+      "mid_probe_val_acc_pct": 38.889,
+      "output_val_acc_pct": 5.556,
+      "val_suppression_gap_pt": 33.333
+    },
+    {
+      "model": "gpt2",
+      "family": "GPT2",
+      "task_id": 3,
+      "task_name": "T4_Rosetta_NL_PY_BC",
+      "mid_probe_val_acc_pct": 22.222,
+      "output_val_acc_pct": 0.0,
+      "val_suppression_gap_pt": 22.222
+    },
+    {
+      "model": "gpt2-xl",
+      "family": "GPT2",
+      "task_id": 3,
+      "task_name": "T4_Rosetta_NL_PY_BC",
+      "mid_probe_val_acc_pct": 27.778,
+      "output_val_acc_pct": 5.556,
+      "val_suppression_gap_pt": 22.222
+    }
+  ],
+  "cache_total_mb": 99.91,
+  "max_peak_vram_gb": 6.402
+}

@@ -1,0 +1,884 @@
+{
+  "experiment": "Exp78_Fictional_World_Knowledge_Transfer",
+  "timestamp": "2026-12-27 04:18:24",
+  "smoke": false,
+  "n_seeds": 8,
+  "n_train_facts": 30,
+  "n_eval_facts": 30,
+  "disjoint_target_vocab_verified": true,
+  "donor_audit": {
+    "donor": "Qwen2.5-0.5B",
+    "eval_4choice_pct": 100.0,
+    "eval_freegen_pct": 96.6667
+  },
+  "recipients": {
+    "78A_SameFamily_Qwen05B": {
+      "recipient": "Qwen2.5-0.5B",
+      "inj_block": -1,
+      "procrustes_train_r2": 0.8604,
+      "peak_vram_gb": 0.963,
+      "conditions": {
+        "T0_Base_Unmodified": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 30.0,
+            "sd": 0.0,
+            "median": 30.0,
+            "iqr": 0.0,
+            "min": 30.0,
+            "max": 30.0
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 0.0,
+            "sd": 0.0,
+            "median": 0.0,
+            "iqr": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "T1_NoDonor_SelfRescue": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 26.6667,
+            "sd": 0.0,
+            "median": 26.6667,
+            "iqr": 0.0,
+            "min": 26.6667,
+            "max": 26.6667
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 0.0,
+            "sd": 0.0,
+            "median": 0.0,
+            "iqr": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "T2_Shuffled_Donor": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 30.0,
+            "sd": 0.0,
+            "median": 30.0,
+            "iqr": 0.0,
+            "min": 30.0,
+            "max": 30.0
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 0.0,
+            "sd": 0.0,
+            "median": 0.0,
+            "iqr": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "T3_Linear_Procrustes_Bridge": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 100.0,
+            "sd": 0.0,
+            "median": 100.0,
+            "iqr": 0.0,
+            "min": 100.0,
+            "max": 100.0
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 96.6667,
+            "sd": 0.0,
+            "median": 96.6667,
+            "iqr": 0.0,
+            "min": 96.6667,
+            "max": 96.6667
+          }
+        },
+        "T4_TNN_ExactDelta_Bridge": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 100.0,
+            "sd": 0.0,
+            "median": 100.0,
+            "iqr": 0.0,
+            "min": 100.0,
+            "max": 100.0
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 96.6667,
+            "sd": 0.0,
+            "median": 96.6667,
+            "iqr": 0.0,
+            "min": 96.6667,
+            "max": 96.6667
+          }
+        }
+      },
+      "seed_vectors": {
+        "T0_Base_Unmodified": {
+          "acc_4c": [
+            30.0,
+            30.0,
+            30.0,
+            30.0,
+            30.0,
+            30.0,
+            30.0,
+            30.0
+          ],
+          "freegen": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "T1_NoDonor_SelfRescue": {
+          "acc_4c": [
+            26.6667,
+            26.6667,
+            26.6667,
+            26.6667,
+            26.6667,
+            26.6667,
+            26.6667,
+            26.6667
+          ],
+          "freegen": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "T2_Shuffled_Donor": {
+          "acc_4c": [
+            30.0,
+            30.0,
+            30.0,
+            30.0,
+            30.0,
+            30.0,
+            30.0,
+            30.0
+          ],
+          "freegen": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "T3_Linear_Procrustes_Bridge": {
+          "acc_4c": [
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0
+          ],
+          "freegen": [
+            96.6667,
+            96.6667,
+            96.6667,
+            96.6667,
+            96.6667,
+            96.6667,
+            96.6667,
+            96.6667
+          ]
+        },
+        "T4_TNN_ExactDelta_Bridge": {
+          "acc_4c": [
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0
+          ],
+          "freegen": [
+            96.6667,
+            96.6667,
+            96.6667,
+            96.6667,
+            96.6667,
+            96.6667,
+            96.6667,
+            96.6667
+          ]
+        }
+      }
+    },
+    "78B1_CrossFamily_Llama1B": {
+      "recipient": "Llama-3.2-1B",
+      "inj_block": -1,
+      "procrustes_train_r2": 0.5359,
+      "peak_vram_gb": 3.317,
+      "conditions": {
+        "T0_Base_Unmodified": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 26.6667,
+            "sd": 0.0,
+            "median": 26.6667,
+            "iqr": 0.0,
+            "min": 26.6667,
+            "max": 26.6667
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 0.0,
+            "sd": 0.0,
+            "median": 0.0,
+            "iqr": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "T1_NoDonor_SelfRescue": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 23.3333,
+            "sd": 0.0,
+            "median": 23.3333,
+            "iqr": 0.0,
+            "min": 23.3333,
+            "max": 23.3333
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 0.0,
+            "sd": 0.0,
+            "median": 0.0,
+            "iqr": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "T2_Shuffled_Donor": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 23.749975,
+            "sd": 1.178534872203618,
+            "median": 23.3333,
+            "iqr": 0.0,
+            "min": 23.3333,
+            "max": 26.6667
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 0.0,
+            "sd": 0.0,
+            "median": 0.0,
+            "iqr": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "T3_Linear_Procrustes_Bridge": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 86.6667,
+            "sd": 0.0,
+            "median": 86.6667,
+            "iqr": 0.0,
+            "min": 86.6667,
+            "max": 86.6667
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 13.3333,
+            "sd": 0.0,
+            "median": 13.3333,
+            "iqr": 0.0,
+            "min": 13.3333,
+            "max": 13.3333
+          }
+        },
+        "T4_TNN_ExactDelta_Bridge": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 84.16665,
+            "sd": 1.5430643602909169,
+            "median": 83.3333,
+            "iqr": 0.83335000000001,
+            "min": 83.3333,
+            "max": 86.6667
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 16.250025,
+            "sd": 1.1785348722036186,
+            "median": 16.6667,
+            "iqr": 0.0,
+            "min": 13.3333,
+            "max": 16.6667
+          }
+        }
+      },
+      "seed_vectors": {
+        "T0_Base_Unmodified": {
+          "acc_4c": [
+            26.6667,
+            26.6667,
+            26.6667,
+            26.6667,
+            26.6667,
+            26.6667,
+            26.6667,
+            26.6667
+          ],
+          "freegen": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "T1_NoDonor_SelfRescue": {
+          "acc_4c": [
+            23.3333,
+            23.3333,
+            23.3333,
+            23.3333,
+            23.3333,
+            23.3333,
+            23.3333,
+            23.3333
+          ],
+          "freegen": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "T2_Shuffled_Donor": {
+          "acc_4c": [
+            23.3333,
+            23.3333,
+            23.3333,
+            23.3333,
+            23.3333,
+            23.3333,
+            26.6667,
+            23.3333
+          ],
+          "freegen": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "T3_Linear_Procrustes_Bridge": {
+          "acc_4c": [
+            86.6667,
+            86.6667,
+            86.6667,
+            86.6667,
+            86.6667,
+            86.6667,
+            86.6667,
+            86.6667
+          ],
+          "freegen": [
+            13.3333,
+            13.3333,
+            13.3333,
+            13.3333,
+            13.3333,
+            13.3333,
+            13.3333,
+            13.3333
+          ]
+        },
+        "T4_TNN_ExactDelta_Bridge": {
+          "acc_4c": [
+            83.3333,
+            83.3333,
+            86.6667,
+            83.3333,
+            83.3333,
+            86.6667,
+            83.3333,
+            83.3333
+          ],
+          "freegen": [
+            16.6667,
+            13.3333,
+            16.6667,
+            16.6667,
+            16.6667,
+            16.6667,
+            16.6667,
+            16.6667
+          ]
+        }
+      }
+    },
+    "78B2_CrossFamily_GPT2": {
+      "recipient": "gpt2",
+      "inj_block": -1,
+      "procrustes_train_r2": 0.4039,
+      "peak_vram_gb": 0.431,
+      "conditions": {
+        "T0_Base_Unmodified": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 23.3333,
+            "sd": 0.0,
+            "median": 23.3333,
+            "iqr": 0.0,
+            "min": 23.3333,
+            "max": 23.3333
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 0.0,
+            "sd": 0.0,
+            "median": 0.0,
+            "iqr": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "T1_NoDonor_SelfRescue": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 25.0,
+            "sd": 1.7817772475817495,
+            "median": 25.0,
+            "iqr": 3.3333999999999975,
+            "min": 23.3333,
+            "max": 26.6667
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 0.0,
+            "sd": 0.0,
+            "median": 0.0,
+            "iqr": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "T2_Shuffled_Donor": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 32.499975,
+            "sd": 1.5430180692859234,
+            "median": 33.3333,
+            "iqr": 0.8333250000000021,
+            "min": 30.0,
+            "max": 33.3333
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 0.0,
+            "sd": 0.0,
+            "median": 0.0,
+            "iqr": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "T3_Linear_Procrustes_Bridge": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 73.3333,
+            "sd": 0.0,
+            "median": 73.3333,
+            "iqr": 0.0,
+            "min": 73.3333,
+            "max": 73.3333
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 16.6667,
+            "sd": 0.0,
+            "median": 16.6667,
+            "iqr": 0.0,
+            "min": 16.6667,
+            "max": 16.6667
+          }
+        },
+        "T4_TNN_ExactDelta_Bridge": {
+          "acc_4c_pct": {
+            "n": 8,
+            "mean": 71.2499875,
+            "sd": 1.7251466467168988,
+            "median": 70.0,
+            "iqr": 3.333299999999994,
+            "min": 70.0,
+            "max": 73.3333
+          },
+          "freegen_pct": {
+            "n": 8,
+            "mean": 7.0833625,
+            "sd": 1.1784995168645596,
+            "median": 6.6667,
+            "iqr": 0.0,
+            "min": 6.6667,
+            "max": 10.0
+          }
+        }
+      },
+      "seed_vectors": {
+        "T0_Base_Unmodified": {
+          "acc_4c": [
+            23.3333,
+            23.3333,
+            23.3333,
+            23.3333,
+            23.3333,
+            23.3333,
+            23.3333,
+            23.3333
+          ],
+          "freegen": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "T1_NoDonor_SelfRescue": {
+          "acc_4c": [
+            26.6667,
+            23.3333,
+            26.6667,
+            26.6667,
+            23.3333,
+            26.6667,
+            23.3333,
+            23.3333
+          ],
+          "freegen": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "T2_Shuffled_Donor": {
+          "acc_4c": [
+            33.3333,
+            33.3333,
+            30.0,
+            33.3333,
+            33.3333,
+            33.3333,
+            33.3333,
+            30.0
+          ],
+          "freegen": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "T3_Linear_Procrustes_Bridge": {
+          "acc_4c": [
+            73.3333,
+            73.3333,
+            73.3333,
+            73.3333,
+            73.3333,
+            73.3333,
+            73.3333,
+            73.3333
+          ],
+          "freegen": [
+            16.6667,
+            16.6667,
+            16.6667,
+            16.6667,
+            16.6667,
+            16.6667,
+            16.6667,
+            16.6667
+          ]
+        },
+        "T4_TNN_ExactDelta_Bridge": {
+          "acc_4c": [
+            70.0,
+            70.0,
+            70.0,
+            73.3333,
+            73.3333,
+            70.0,
+            70.0,
+            73.3333
+          ],
+          "freegen": [
+            6.6667,
+            6.6667,
+            6.6667,
+            6.6667,
+            6.6667,
+            6.6667,
+            6.6667,
+            10.0
+          ]
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "78A_FreeGen_T4_vs_T1NoDonor": {
+      "n": 8,
+      "mean_a": 96.6667,
+      "sd_a": 0.0,
+      "median_a": 96.6667,
+      "iqr_a": 0.0,
+      "mean_b": 0.0,
+      "sd_b": 0.0,
+      "median_b": 0.0,
+      "iqr_b": 0.0,
+      "mean_diff": 96.6667,
+      "sd_diff": 0.0,
+      "ci95": null,
+      "t_stat": 1000000.0,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0078125,
+      "cohen_dz": 1000000.0,
+      "p_tost": 1.0,
+      "equiv_margin": 2.0,
+      "wins_a": 8,
+      "wins_b": 0,
+      "ties": 0,
+      "sd_ratio": 0.0,
+      "r_uv": 0.0,
+      "t_pm": 0.0,
+      "p_pm": 1.0,
+      "p_holm": 0.0
+    },
+    "78A_4Choice_T4_vs_T1NoDonor": {
+      "n": 8,
+      "mean_a": 100.0,
+      "sd_a": 0.0,
+      "median_a": 100.0,
+      "iqr_a": 0.0,
+      "mean_b": 26.6667,
+      "sd_b": 0.0,
+      "median_b": 26.6667,
+      "iqr_b": 0.0,
+      "mean_diff": 73.33330000000001,
+      "sd_diff": 0.0,
+      "ci95": null,
+      "t_stat": 1000000.0,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0078125,
+      "cohen_dz": 1000000.0,
+      "p_tost": 1.0,
+      "equiv_margin": 2.0,
+      "wins_a": 8,
+      "wins_b": 0,
+      "ties": 0,
+      "sd_ratio": 0.0,
+      "r_uv": 0.0,
+      "t_pm": 0.0,
+      "p_pm": 1.0,
+      "p_holm": 0.0
+    },
+    "78A_FreeGen_T4_vs_T2Shuffled": {
+      "n": 8,
+      "mean_a": 96.6667,
+      "sd_a": 0.0,
+      "median_a": 96.6667,
+      "iqr_a": 0.0,
+      "mean_b": 0.0,
+      "sd_b": 0.0,
+      "median_b": 0.0,
+      "iqr_b": 0.0,
+      "mean_diff": 96.6667,
+      "sd_diff": 0.0,
+      "ci95": null,
+      "t_stat": 1000000.0,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0078125,
+      "cohen_dz": 1000000.0,
+      "p_tost": 1.0,
+      "equiv_margin": 2.0,
+      "wins_a": 8,
+      "wins_b": 0,
+      "ties": 0,
+      "sd_ratio": 0.0,
+      "r_uv": 0.0,
+      "t_pm": 0.0,
+      "p_pm": 1.0,
+      "p_holm": 0.0
+    },
+    "78A_FreeGen_T4_vs_T3Procrustes": {
+      "n": 8,
+      "mean_a": 96.6667,
+      "sd_a": 0.0,
+      "median_a": 96.6667,
+      "iqr_a": 0.0,
+      "mean_b": 96.6667,
+      "sd_b": 0.0,
+      "median_b": 96.6667,
+      "iqr_b": 0.0,
+      "mean_diff": 0.0,
+      "sd_diff": 0.0,
+      "ci95": null,
+      "t_stat": 0.0,
+      "p_t": 1.0,
+      "p_wilcoxon": 1.0,
+      "cohen_dz": 0.0,
+      "p_tost": 0.0,
+      "equiv_margin": 2.0,
+      "wins_a": 0,
+      "wins_b": 0,
+      "ties": 8,
+      "sd_ratio": 0.0,
+      "r_uv": 0.0,
+      "t_pm": 0.0,
+      "p_pm": 1.0,
+      "p_holm": 1.0
+    },
+    "78B_4Choice_T4_vs_T1NoDonor": {
+      "n": 8,
+      "mean_a": 77.70831875,
+      "sd_a": 0.8625836745902594,
+      "median_a": 78.3333,
+      "iqr_a": 1.6666624999999868,
+      "mean_b": 24.16665,
+      "sd_b": 0.8908886237908747,
+      "median_b": 24.16665,
+      "iqr_b": 1.6666999999999987,
+      "mean_diff": 53.54166875,
+      "sd_diff": 1.0681198250522435,
+      "ci95": [
+        52.648698229448854,
+        54.434639270551145
+      ],
+      "t_stat": 141.780636071677,
+      "p_t": 2.290795566906363e-13,
+      "p_wilcoxon": 0.0078125,
+      "cohen_dz": 50.12702460361242,
+      "p_tost": 0.9999999999998506,
+      "equiv_margin": 2.0,
+      "wins_a": 8,
+      "wins_b": 0,
+      "ties": 0,
+      "sd_ratio": 0.9682284087542018,
+      "r_uv": -0.033407752372617595,
+      "t_pm": -0.0818776504407843,
+      "p_pm": 0.937407055764622,
+      "p_holm": 6.87238670071909e-13
+    },
+    "78B_FreeGen_T4_vs_T1NoDonor": {
+      "n": 8,
+      "mean_a": 11.66669375,
+      "sd_a": 0.8908752608039465,
+      "median_a": 11.666699999999999,
+      "iqr_a": 0.0,
+      "mean_b": 0.0,
+      "sd_b": 0.0,
+      "median_b": 0.0,
+      "iqr_b": 0.0,
+      "mean_diff": 11.66669375,
+      "sd_diff": 0.8908752608039465,
+      "ci95": [
+        10.921903393405575,
+        12.411484106594425
+      ],
+      "t_stat": 37.04041913660094,
+      "p_t": 2.717487325661414e-09,
+      "p_wilcoxon": 0.0078125,
+      "cohen_dz": 13.095765774741242,
+      "p_tost": 0.999999994968494,
+      "equiv_margin": 2.0,
+      "wins_a": 8,
+      "wins_b": 0,
+      "ties": 0,
+      "sd_ratio": 890875260803.9465,
+      "r_uv": 1.0,
+      "t_pm": 77459666.92414834,
+      "p_pm": 3.125000000000023e-46,
+      "p_holm": 5.434974651322828e-09
+    }
+  },
+  "trained_metas": {
+    "78A_SameFamily_Qwen05B/T4_TNN_ExactDelta_Bridge": {
+      "params": 63992,
+      "param_err_pct": 0.0125
+    },
+    "CG/T4_TNN_ExactDelta_Bridge": {
+      "params": 63992,
+      "param_err_pct": 0.0125
+    },
+    "78B1_CrossFamily_Llama1B/T4_TNN_ExactDelta_Bridge": {
+      "params": 63992,
+      "param_err_pct": 0.0125
+    },
+    "78B2_CrossFamily_GPT2/T4_TNN_ExactDelta_Bridge": {
+      "params": 63992,
+      "param_err_pct": 0.0125
+    }
+  },
+  "max_ortho_err": 1.0598450899124146e-06,
+  "max_peak_vram_gb": 3.317,
+  "idle_profile": {
+    "T4_TNN_ExactDelta_Bridge": {
+      "eager_ms": 1.176,
+      "cudagraph_ms": 0.0663,
+      "cudagraph_ok": true,
+      "cudagraph_max_abs_diff": 0.0,
+      "cudagraph_err": "",
+      "speedup": 17.742,
+      "peak_vram_mb": 967.62,
+      "tokens_per_sec": 8689748.8
+    }
+  }
+}

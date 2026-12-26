@@ -1,0 +1,246 @@
+{
+  "meta": {
+    "protocol_tag": "exp59_v13_3deeg_fusion_v1",
+    "variant": "E3_CoordFree_Set_Rebalance_HGv4",
+    "params": 63799,
+    "param_err_pct": 0.3141,
+    "epochs": 36,
+    "n_seeds": 8,
+    "n_channels": 64
+  },
+  "val_selection": {
+    "selected_lr": 0.01,
+    "val_grid_f1": {
+      "1e-03": 36.2718,
+      "3e-03": 35.5828,
+      "1e-02": 40.0177
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.01,
+      "params": 63799,
+      "param_err_pct": 0.3141,
+      "val_f1": 24.4262,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E3_CoordFree_Set_Rebalance_HGv4": {
+          "intact": {
+            "acc": 49.0196,
+            "macro_f1": 21.9298
+          },
+          "silent_crater": {
+            "acc": 49.183,
+            "macro_f1": 22.3948
+          },
+          "stealth_crater": {
+            "acc": 49.183,
+            "macro_f1": 22.3948
+          }
+        }
+      },
+      "wall_sec": 12.51
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.01,
+      "params": 63799,
+      "param_err_pct": 0.3141,
+      "val_f1": 40.5547,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E3_CoordFree_Set_Rebalance_HGv4": {
+          "intact": {
+            "acc": 39.2157,
+            "macro_f1": 33.9302
+          },
+          "silent_crater": {
+            "acc": 40.5229,
+            "macro_f1": 35.4961
+          },
+          "stealth_crater": {
+            "acc": 40.5229,
+            "macro_f1": 35.499
+          }
+        }
+      },
+      "wall_sec": 12.22
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.01,
+      "params": 63799,
+      "param_err_pct": 0.3141,
+      "val_f1": 40.1462,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E3_CoordFree_Set_Rebalance_HGv4": {
+          "intact": {
+            "acc": 43.7908,
+            "macro_f1": 36.8386
+          },
+          "silent_crater": {
+            "acc": 42.8105,
+            "macro_f1": 37.0942
+          },
+          "stealth_crater": {
+            "acc": 42.6471,
+            "macro_f1": 36.9878
+          }
+        }
+      },
+      "wall_sec": 12.39
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.01,
+      "params": 63799,
+      "param_err_pct": 0.3141,
+      "val_f1": 36.6414,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E3_CoordFree_Set_Rebalance_HGv4": {
+          "intact": {
+            "acc": 44.4444,
+            "macro_f1": 40.6695
+          },
+          "silent_crater": {
+            "acc": 40.5229,
+            "macro_f1": 36.4434
+          },
+          "stealth_crater": {
+            "acc": 40.5229,
+            "macro_f1": 36.4434
+          }
+        }
+      },
+      "wall_sec": 12.39
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.01,
+      "params": 63799,
+      "param_err_pct": 0.3141,
+      "val_f1": 22.5225,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E3_CoordFree_Set_Rebalance_HGv4": {
+          "intact": {
+            "acc": 49.0196,
+            "macro_f1": 21.9298
+          },
+          "silent_crater": {
+            "acc": 49.0196,
+            "macro_f1": 22.3355
+          },
+          "stealth_crater": {
+            "acc": 49.0196,
+            "macro_f1": 22.3355
+          }
+        }
+      },
+      "wall_sec": 12.03
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.01,
+      "params": 63799,
+      "param_err_pct": 0.3141,
+      "val_f1": 23.685,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E3_CoordFree_Set_Rebalance_HGv4": {
+          "intact": {
+            "acc": 49.0196,
+            "macro_f1": 21.9298
+          },
+          "silent_crater": {
+            "acc": 48.8562,
+            "macro_f1": 24.0375
+          },
+          "stealth_crater": {
+            "acc": 48.8562,
+            "macro_f1": 24.0375
+          }
+        }
+      },
+      "wall_sec": 12.41
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.01,
+      "params": 63799,
+      "param_err_pct": 0.3141,
+      "val_f1": 43.647,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E3_CoordFree_Set_Rebalance_HGv4": {
+          "intact": {
+            "acc": 41.8301,
+            "macro_f1": 37.864
+          },
+          "silent_crater": {
+            "acc": 41.9935,
+            "macro_f1": 39.3757
+          },
+          "stealth_crater": {
+            "acc": 41.9934,
+            "macro_f1": 39.2381
+          }
+        }
+      },
+      "wall_sec": 12.41
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.01,
+      "params": 63799,
+      "param_err_pct": 0.3141,
+      "val_f1": 37.6152,
+      "guard_cal": {
+        "eeg_guard_tau_trip": 0.05,
+        "clean_q99_anom": 0.0
+      },
+      "evals": {
+        "E3_CoordFree_Set_Rebalance_HGv4": {
+          "intact": {
+            "acc": 42.4837,
+            "macro_f1": 39.3276
+          },
+          "silent_crater": {
+            "acc": 37.7451,
+            "macro_f1": 34.484
+          },
+          "stealth_crater": {
+            "acc": 37.5817,
+            "macro_f1": 34.2635
+          }
+        }
+      },
+      "wall_sec": 12.13
+    }
+  },
+  "summary": null
+}

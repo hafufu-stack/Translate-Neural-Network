@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "sub": "62B_west_to_east",
+    "variant": "T2_CoordFree_SetAttn",
+    "params": 64087,
+    "param_err_pct": 0.1359
+  },
+  "val_selection": {
+    "selected": "lr=3.0e-03",
+    "selected_lr": 0.003,
+    "grid": {
+      "1.0e-03": {
+        "mean": -3.8511,
+        "sd": 0.0066,
+        "obj": -3.8528
+      },
+      "3.0e-03": {
+        "mean": -3.8345,
+        "sd": 0.0568,
+        "obj": -3.8487
+      },
+      "1.0e-02": {
+        "mean": -3.8411,
+        "sd": 0.0324,
+        "obj": -3.8492
+      }
+    }
+  },
+  "seeds": {
+    "42": {
+      "val_mae": 3.7498,
+      "modes": {
+        "Default": {
+          "src_mae": 4.2921,
+          "tgt_zeroshot_mae": 3.7388
+        }
+      },
+      "params": 64087,
+      "param_err_pct": 0.1359,
+      "wall_sec": 20.64
+    },
+    "137": {
+      "val_mae": 3.7416,
+      "modes": {
+        "Default": {
+          "src_mae": 4.2858,
+          "tgt_zeroshot_mae": 3.7336
+        }
+      },
+      "params": 64087,
+      "param_err_pct": 0.1359,
+      "wall_sec": 20.77
+    },
+    "256": {
+      "val_mae": 3.7374,
+      "modes": {
+        "Default": {
+          "src_mae": 4.2784,
+          "tgt_zeroshot_mae": 3.748
+        }
+      },
+      "params": 64087,
+      "param_err_pct": 0.1359,
+      "wall_sec": 20.68
+    },
+    "512": {
+      "val_mae": 3.7289,
+      "modes": {
+        "Default": {
+          "src_mae": 4.2681,
+          "tgt_zeroshot_mae": 3.7384
+        }
+      },
+      "params": 64087,
+      "param_err_pct": 0.1359,
+      "wall_sec": 20.49
+    },
+    "777": {
+      "val_mae": 3.7345,
+      "modes": {
+        "Default": {
+          "src_mae": 4.2737,
+          "tgt_zeroshot_mae": 3.7269
+        }
+      },
+      "params": 64087,
+      "param_err_pct": 0.1359,
+      "wall_sec": 20.5
+    },
+    "1024": {
+      "val_mae": 3.7271,
+      "modes": {
+        "Default": {
+          "src_mae": 4.2573,
+          "tgt_zeroshot_mae": 3.7187
+        }
+      },
+      "params": 64087,
+      "param_err_pct": 0.1359,
+      "wall_sec": 20.6
+    },
+    "1337": {
+      "val_mae": 3.7252,
+      "modes": {
+        "Default": {
+          "src_mae": 4.2579,
+          "tgt_zeroshot_mae": 3.7386
+        }
+      },
+      "params": 64087,
+      "param_err_pct": 0.1359,
+      "wall_sec": 29.97
+    },
+    "2026": {
+      "val_mae": 3.7417,
+      "modes": {
+        "Default": {
+          "src_mae": 4.2711,
+          "tgt_zeroshot_mae": 3.7401
+        }
+      },
+      "params": 64087,
+      "param_err_pct": 0.1359,
+      "wall_sec": 27.12
+    }
+  },
+  "summary": null
+}

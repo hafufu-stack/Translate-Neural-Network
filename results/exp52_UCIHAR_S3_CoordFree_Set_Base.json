@@ -1,0 +1,558 @@
+{
+  "meta": {
+    "protocol_tag": "exp52_v12_slit_streaming_v1",
+    "task": "UCIHAR",
+    "variant": "S3_CoordFree_Set_Base",
+    "params": 63958,
+    "param_err_pct": 0.0656,
+    "epochs": 30,
+    "n_seeds": 8
+  },
+  "val_selection": {
+    "selected_lr": 0.001,
+    "val_grid_acc": {
+      "1e-03": 93.9394,
+      "3e-03": 93.8721,
+      "1e-02": 93.67
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.001,
+      "params": 63958,
+      "param_err_pct": 0.0656,
+      "val_acc": 94.1414,
+      "guard_cal": {
+        "clean_q999_anom_unit": 0.1556,
+        "clean_q999_anom_peer": 0.1556,
+        "tau_trip_unit": 0.1906,
+        "tau_trip_peer": 0.1906,
+        "mean_peer_r2": 0.9994
+      },
+      "intact_undefended": {
+        "acc": 91.6186,
+        "macro_f1": 91.785
+      },
+      "evals": {
+        "S3_CoordFree_Set_HomeoGuardv3": {
+          "w1": {
+            "intact": {
+              "acc": 69.3926,
+              "macro_f1": 67.7954
+            },
+            "drop25": {
+              "acc": 69.4265,
+              "macro_f1": 67.8305
+            },
+            "drop50": {
+              "acc": 69.2908,
+              "macro_f1": 67.7128
+            },
+            "tamper30": {
+              "acc": 69.3926,
+              "macro_f1": 67.8
+            }
+          },
+          "w2": {
+            "intact": {
+              "acc": 69.3926,
+              "macro_f1": 67.7954
+            },
+            "drop25": {
+              "acc": 69.2229,
+              "macro_f1": 67.5967
+            },
+            "drop50": {
+              "acc": 69.2229,
+              "macro_f1": 67.5938
+            },
+            "tamper30": {
+              "acc": 69.2229,
+              "macro_f1": 67.5967
+            }
+          },
+          "mean_intact_acc": 69.3926,
+          "mean_intact_f1": 67.7954,
+          "mean_drop25_acc": 69.3247,
+          "mean_drop25_f1": 67.7136,
+          "mean_drop50_acc": 69.2569,
+          "mean_drop50_f1": 67.6533,
+          "mean_tamper30_acc": 69.3077,
+          "mean_tamper30_f1": 67.6984
+        }
+      },
+      "wall_sec": 145.98
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.001,
+      "params": 63958,
+      "param_err_pct": 0.0656,
+      "val_acc": 93.9394,
+      "guard_cal": {
+        "clean_q999_anom_unit": 0.3736,
+        "clean_q999_anom_peer": 0.3736,
+        "tau_trip_unit": 0.4086,
+        "tau_trip_peer": 0.4086,
+        "mean_peer_r2": 0.9994
+      },
+      "intact_undefended": {
+        "acc": 92.0258,
+        "macro_f1": 92.0407
+      },
+      "evals": {
+        "S3_CoordFree_Set_HomeoGuardv3": {
+          "w1": {
+            "intact": {
+              "acc": 67.9335,
+              "macro_f1": 66.3078
+            },
+            "drop25": {
+              "acc": 68.0353,
+              "macro_f1": 66.4193
+            },
+            "drop50": {
+              "acc": 67.8656,
+              "macro_f1": 66.2006
+            },
+            "tamper30": {
+              "acc": 67.8996,
+              "macro_f1": 66.2255
+            }
+          },
+          "w2": {
+            "intact": {
+              "acc": 67.9335,
+              "macro_f1": 66.3078
+            },
+            "drop25": {
+              "acc": 68.0353,
+              "macro_f1": 66.4121
+            },
+            "drop50": {
+              "acc": 68.205,
+              "macro_f1": 66.5947
+            },
+            "tamper30": {
+              "acc": 68.0692,
+              "macro_f1": 66.4484
+            }
+          },
+          "mean_intact_acc": 67.9335,
+          "mean_intact_f1": 66.3078,
+          "mean_drop25_acc": 68.0353,
+          "mean_drop25_f1": 66.4157,
+          "mean_drop50_acc": 68.0353,
+          "mean_drop50_f1": 66.3976,
+          "mean_tamper30_acc": 67.9844,
+          "mean_tamper30_f1": 66.337
+        }
+      },
+      "wall_sec": 146.32
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.001,
+      "params": 63958,
+      "param_err_pct": 0.0656,
+      "val_acc": 93.7374,
+      "guard_cal": {
+        "clean_q999_anom_unit": 0.0306,
+        "clean_q999_anom_peer": 0.0306,
+        "tau_trip_unit": 0.0656,
+        "tau_trip_peer": 0.0656,
+        "mean_peer_r2": 0.9994
+      },
+      "intact_undefended": {
+        "acc": 93.5867,
+        "macro_f1": 93.6602
+      },
+      "evals": {
+        "S3_CoordFree_Set_HomeoGuardv3": {
+          "w1": {
+            "intact": {
+              "acc": 69.7659,
+              "macro_f1": 67.5414
+            },
+            "drop25": {
+              "acc": 69.7319,
+              "macro_f1": 67.4682
+            },
+            "drop50": {
+              "acc": 69.7659,
+              "macro_f1": 67.5577
+            },
+            "tamper30": {
+              "acc": 69.6641,
+              "macro_f1": 67.3731
+            }
+          },
+          "w2": {
+            "intact": {
+              "acc": 69.7659,
+              "macro_f1": 67.5414
+            },
+            "drop25": {
+              "acc": 69.6301,
+              "macro_f1": 67.3509
+            },
+            "drop50": {
+              "acc": 69.698,
+              "macro_f1": 67.4518
+            },
+            "tamper30": {
+              "acc": 69.5962,
+              "macro_f1": 67.2993
+            }
+          },
+          "mean_intact_acc": 69.7659,
+          "mean_intact_f1": 67.5414,
+          "mean_drop25_acc": 69.681,
+          "mean_drop25_f1": 67.4095,
+          "mean_drop50_acc": 69.7319,
+          "mean_drop50_f1": 67.5048,
+          "mean_tamper30_acc": 69.6302,
+          "mean_tamper30_f1": 67.3362
+        }
+      },
+      "wall_sec": 146.89
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.001,
+      "params": 63958,
+      "param_err_pct": 0.0656,
+      "val_acc": 92.6599,
+      "guard_cal": {
+        "clean_q999_anom_unit": 0.557,
+        "clean_q999_anom_peer": 0.5889,
+        "tau_trip_unit": 0.42,
+        "tau_trip_peer": 0.42,
+        "mean_peer_r2": 0.9982
+      },
+      "intact_undefended": {
+        "acc": 92.1615,
+        "macro_f1": 92.2495
+      },
+      "evals": {
+        "S3_CoordFree_Set_HomeoGuardv3": {
+          "w1": {
+            "intact": {
+              "acc": 61.3845,
+              "macro_f1": 57.6306
+            },
+            "drop25": {
+              "acc": 61.4184,
+              "macro_f1": 57.6818
+            },
+            "drop50": {
+              "acc": 61.2827,
+              "macro_f1": 57.5413
+            },
+            "tamper30": {
+              "acc": 61.4523,
+              "macro_f1": 57.7405
+            }
+          },
+          "w2": {
+            "intact": {
+              "acc": 61.3845,
+              "macro_f1": 57.6306
+            },
+            "drop25": {
+              "acc": 61.3505,
+              "macro_f1": 57.6095
+            },
+            "drop50": {
+              "acc": 61.3845,
+              "macro_f1": 57.6483
+            },
+            "tamper30": {
+              "acc": 61.3505,
+              "macro_f1": 57.6095
+            }
+          },
+          "mean_intact_acc": 61.3845,
+          "mean_intact_f1": 57.6306,
+          "mean_drop25_acc": 61.3845,
+          "mean_drop25_f1": 57.6457,
+          "mean_drop50_acc": 61.3336,
+          "mean_drop50_f1": 57.5948,
+          "mean_tamper30_acc": 61.4014,
+          "mean_tamper30_f1": 57.675
+        }
+      },
+      "wall_sec": 146.1
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.001,
+      "params": 63958,
+      "param_err_pct": 0.0656,
+      "val_acc": 93.5354,
+      "guard_cal": {
+        "clean_q999_anom_unit": 0.3111,
+        "clean_q999_anom_peer": 0.3431,
+        "tau_trip_unit": 0.3461,
+        "tau_trip_peer": 0.3781,
+        "mean_peer_r2": 0.9993
+      },
+      "intact_undefended": {
+        "acc": 92.6026,
+        "macro_f1": 92.6323
+      },
+      "evals": {
+        "S3_CoordFree_Set_HomeoGuardv3": {
+          "w1": {
+            "intact": {
+              "acc": 64.3027,
+              "macro_f1": 60.2322
+            },
+            "drop25": {
+              "acc": 64.2348,
+              "macro_f1": 60.1623
+            },
+            "drop50": {
+              "acc": 64.3366,
+              "macro_f1": 60.2891
+            },
+            "tamper30": {
+              "acc": 64.3366,
+              "macro_f1": 60.2592
+            }
+          },
+          "w2": {
+            "intact": {
+              "acc": 64.3027,
+              "macro_f1": 60.2322
+            },
+            "drop25": {
+              "acc": 64.2009,
+              "macro_f1": 60.1262
+            },
+            "drop50": {
+              "acc": 64.2687,
+              "macro_f1": 60.2058
+            },
+            "tamper30": {
+              "acc": 64.2009,
+              "macro_f1": 60.1262
+            }
+          },
+          "mean_intact_acc": 64.3027,
+          "mean_intact_f1": 60.2322,
+          "mean_drop25_acc": 64.2178,
+          "mean_drop25_f1": 60.1442,
+          "mean_drop50_acc": 64.3026,
+          "mean_drop50_f1": 60.2475,
+          "mean_tamper30_acc": 64.2688,
+          "mean_tamper30_f1": 60.1927
+        }
+      },
+      "wall_sec": 145.42
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.001,
+      "params": 63958,
+      "param_err_pct": 0.0656,
+      "val_acc": 92.3906,
+      "guard_cal": {
+        "clean_q999_anom_unit": 0.8431,
+        "clean_q999_anom_peer": 0.8431,
+        "tau_trip_unit": 0.42,
+        "tau_trip_peer": 0.42,
+        "mean_peer_r2": 0.9987
+      },
+      "intact_undefended": {
+        "acc": 90.1934,
+        "macro_f1": 90.2652
+      },
+      "evals": {
+        "S3_CoordFree_Set_HomeoGuardv3": {
+          "w1": {
+            "intact": {
+              "acc": 64.5741,
+              "macro_f1": 62.6079
+            },
+            "drop25": {
+              "acc": 64.6081,
+              "macro_f1": 62.6596
+            },
+            "drop50": {
+              "acc": 64.5741,
+              "macro_f1": 62.5951
+            },
+            "tamper30": {
+              "acc": 64.642,
+              "macro_f1": 62.677
+            }
+          },
+          "w2": {
+            "intact": {
+              "acc": 64.5741,
+              "macro_f1": 62.6079
+            },
+            "drop25": {
+              "acc": 64.6081,
+              "macro_f1": 62.6274
+            },
+            "drop50": {
+              "acc": 64.5063,
+              "macro_f1": 62.5659
+            },
+            "tamper30": {
+              "acc": 64.6081,
+              "macro_f1": 62.6274
+            }
+          },
+          "mean_intact_acc": 64.5741,
+          "mean_intact_f1": 62.6079,
+          "mean_drop25_acc": 64.6081,
+          "mean_drop25_f1": 62.6435,
+          "mean_drop50_acc": 64.5402,
+          "mean_drop50_f1": 62.5805,
+          "mean_tamper30_acc": 64.625,
+          "mean_tamper30_f1": 62.6522
+        }
+      },
+      "wall_sec": 119.48
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.001,
+      "params": 63958,
+      "param_err_pct": 0.0656,
+      "val_acc": 91.3805,
+      "guard_cal": {
+        "clean_q999_anom_unit": 0.0625,
+        "clean_q999_anom_peer": 0.0625,
+        "tau_trip_unit": 0.0975,
+        "tau_trip_peer": 0.0975,
+        "mean_peer_r2": 0.9996
+      },
+      "intact_undefended": {
+        "acc": 91.0417,
+        "macro_f1": 91.1242
+      },
+      "evals": {
+        "S3_CoordFree_Set_HomeoGuardv3": {
+          "w1": {
+            "intact": {
+              "acc": 63.9294,
+              "macro_f1": 62.1831
+            },
+            "drop25": {
+              "acc": 63.9973,
+              "macro_f1": 62.2197
+            },
+            "drop50": {
+              "acc": 63.8616,
+              "macro_f1": 62.048
+            },
+            "tamper30": {
+              "acc": 63.9973,
+              "macro_f1": 62.2164
+            }
+          },
+          "w2": {
+            "intact": {
+              "acc": 63.9294,
+              "macro_f1": 62.1831
+            },
+            "drop25": {
+              "acc": 63.9294,
+              "macro_f1": 62.1755
+            },
+            "drop50": {
+              "acc": 64.0652,
+              "macro_f1": 62.3296
+            },
+            "tamper30": {
+              "acc": 63.8955,
+              "macro_f1": 62.1454
+            }
+          },
+          "mean_intact_acc": 63.9294,
+          "mean_intact_f1": 62.1831,
+          "mean_drop25_acc": 63.9634,
+          "mean_drop25_f1": 62.1976,
+          "mean_drop50_acc": 63.9634,
+          "mean_drop50_f1": 62.1888,
+          "mean_tamper30_acc": 63.9464,
+          "mean_tamper30_f1": 62.1809
+        }
+      },
+      "wall_sec": 108.02
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.001,
+      "params": 63958,
+      "param_err_pct": 0.0656,
+      "val_acc": 91.0438,
+      "guard_cal": {
+        "clean_q999_anom_unit": 0.0,
+        "clean_q999_anom_peer": 0.0,
+        "tau_trip_unit": 0.045,
+        "tau_trip_peer": 0.045,
+        "mean_peer_r2": 0.9993
+      },
+      "intact_undefended": {
+        "acc": 91.8222,
+        "macro_f1": 91.8691
+      },
+      "evals": {
+        "S3_CoordFree_Set_HomeoGuardv3": {
+          "w1": {
+            "intact": {
+              "acc": 67.5263,
+              "macro_f1": 66.4117
+            },
+            "drop25": {
+              "acc": 67.5602,
+              "macro_f1": 66.4498
+            },
+            "drop50": {
+              "acc": 67.5263,
+              "macro_f1": 66.4057
+            },
+            "tamper30": {
+              "acc": 67.4924,
+              "macro_f1": 66.3781
+            }
+          },
+          "w2": {
+            "intact": {
+              "acc": 67.5263,
+              "macro_f1": 66.4117
+            },
+            "drop25": {
+              "acc": 67.5602,
+              "macro_f1": 66.452
+            },
+            "drop50": {
+              "acc": 67.4245,
+              "macro_f1": 66.3205
+            },
+            "tamper30": {
+              "acc": 67.5263,
+              "macro_f1": 66.4115
+            }
+          },
+          "mean_intact_acc": 67.5263,
+          "mean_intact_f1": 66.4117,
+          "mean_drop25_acc": 67.5602,
+          "mean_drop25_f1": 66.4509,
+          "mean_drop50_acc": 67.4754,
+          "mean_drop50_f1": 66.3631,
+          "mean_tamper30_acc": 67.5094,
+          "mean_tamper30_f1": 66.3948
+        }
+      },
+      "wall_sec": 109.68
+    }
+  },
+  "summary": null
+}

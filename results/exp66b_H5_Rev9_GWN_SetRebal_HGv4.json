@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "params": 79970,
+    "param_err_pct": 0.0375
+  },
+  "val_selection": null,
+  "seeds": {
+    "42": {
+      "intact_eager_mae": 3.9448,
+      "intact_lazy_mae": 3.9397,
+      "crater_eager_mae": 6.9558,
+      "crater_lazy_mae": 6.9558,
+      "crater_eager_lazy_max_diff": 0.0,
+      "eager_intact_ms": 9.181,
+      "lazy_intact_ms": 4.1204,
+      "lazy_crater_ms": 9.3692,
+      "intact_speedup_x": 2.228,
+      "intact_specialist_fire_pct": 0.0,
+      "crater_specialist_fire_pct": 100.0,
+      "wall_sec": 40.8
+    },
+    "137": {
+      "intact_eager_mae": 3.9273,
+      "intact_lazy_mae": 3.9223,
+      "crater_eager_mae": 6.9007,
+      "crater_lazy_mae": 6.9007,
+      "crater_eager_lazy_max_diff": 0.0,
+      "eager_intact_ms": 9.3218,
+      "lazy_intact_ms": 3.7523,
+      "lazy_crater_ms": 9.5276,
+      "intact_speedup_x": 2.484,
+      "intact_specialist_fire_pct": 0.0,
+      "crater_specialist_fire_pct": 100.0,
+      "wall_sec": 39.38
+    },
+    "256": {
+      "intact_eager_mae": 3.8571,
+      "intact_lazy_mae": 3.8522,
+      "crater_eager_mae": 6.8026,
+      "crater_lazy_mae": 6.8026,
+      "crater_eager_lazy_max_diff": 0.0,
+      "eager_intact_ms": 9.4269,
+      "lazy_intact_ms": 3.7976,
+      "lazy_crater_ms": 9.6282,
+      "intact_speedup_x": 2.482,
+      "intact_specialist_fire_pct": 0.0,
+      "crater_specialist_fire_pct": 100.0,
+      "wall_sec": 39.67
+    },
+    "512": {
+      "intact_eager_mae": 3.9349,
+      "intact_lazy_mae": 3.9307,
+      "crater_eager_mae": 6.9329,
+      "crater_lazy_mae": 6.9329,
+      "crater_eager_lazy_max_diff": 0.0,
+      "eager_intact_ms": 9.2806,
+      "lazy_intact_ms": 3.688,
+      "lazy_crater_ms": 9.6957,
+      "intact_speedup_x": 2.516,
+      "intact_specialist_fire_pct": 0.0,
+      "crater_specialist_fire_pct": 100.0,
+      "wall_sec": 40.58
+    },
+    "777": {
+      "intact_eager_mae": 3.9044,
+      "intact_lazy_mae": 3.8986,
+      "crater_eager_mae": 7.0464,
+      "crater_lazy_mae": 7.0464,
+      "crater_eager_lazy_max_diff": 0.0,
+      "eager_intact_ms": 9.321,
+      "lazy_intact_ms": 3.7168,
+      "lazy_crater_ms": 9.7229,
+      "intact_speedup_x": 2.508,
+      "intact_specialist_fire_pct": 0.0,
+      "crater_specialist_fire_pct": 100.0,
+      "wall_sec": 39.53
+    },
+    "1024": {
+      "intact_eager_mae": 3.8887,
+      "intact_lazy_mae": 3.8831,
+      "crater_eager_mae": 7.2217,
+      "crater_lazy_mae": 7.2217,
+      "crater_eager_lazy_max_diff": 0.0,
+      "eager_intact_ms": 9.3016,
+      "lazy_intact_ms": 3.6825,
+      "lazy_crater_ms": 9.425,
+      "intact_speedup_x": 2.526,
+      "intact_specialist_fire_pct": 0.0,
+      "crater_specialist_fire_pct": 100.0,
+      "wall_sec": 39.47
+    },
+    "1337": {
+      "intact_eager_mae": 3.9592,
+      "intact_lazy_mae": 3.954,
+      "crater_eager_mae": 7.0827,
+      "crater_lazy_mae": 7.0827,
+      "crater_eager_lazy_max_diff": 0.0,
+      "eager_intact_ms": 9.3413,
+      "lazy_intact_ms": 3.8203,
+      "lazy_crater_ms": 9.4828,
+      "intact_speedup_x": 2.445,
+      "intact_specialist_fire_pct": 0.0,
+      "crater_specialist_fire_pct": 100.0,
+      "wall_sec": 40.45
+    },
+    "2026": {
+      "intact_eager_mae": 3.8546,
+      "intact_lazy_mae": 3.8495,
+      "crater_eager_mae": 6.7719,
+      "crater_lazy_mae": 6.7719,
+      "crater_eager_lazy_max_diff": 0.0,
+      "eager_intact_ms": 9.371,
+      "lazy_intact_ms": 3.682,
+      "lazy_crater_ms": 9.6525,
+      "intact_speedup_x": 2.545,
+      "intact_specialist_fire_pct": 0.0,
+      "crater_specialist_fire_pct": 100.0,
+      "wall_sec": 39.74
+    }
+  },
+  "summary": null
+}

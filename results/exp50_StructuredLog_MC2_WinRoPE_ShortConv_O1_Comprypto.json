@@ -1,0 +1,208 @@
+{
+  "meta": {
+    "protocol_tag": "exp50_v12_comprypto_firewall_v1",
+    "task": "StructuredLog",
+    "variant": "MC2_WinRoPE_ShortConv_O1_Comprypto",
+    "params": 64176,
+    "param_err_pct": 0.275,
+    "state_bytes_o1": 25344,
+    "seq_len": 256,
+    "epochs": 22,
+    "n_seeds": 8
+  },
+  "val_selection": {
+    "selected_lr": 0.01,
+    "val_grid_bpb": {
+      "1e-03": 1.3426,
+      "3e-03": 1.2553,
+      "1e-02": 1.2451
+    }
+  },
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "lr": 0.01,
+      "params": 64176,
+      "param_err_pct": 0.275,
+      "state_bytes_o1": 25344,
+      "val_nll_bpb": 1.2456,
+      "test_nll_bpb": 1.2455,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.375,
+      "compression_ratio": 5.8182,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.709,
+        "chi2_p": 0.4706,
+        "monobit_p": 0.0659,
+        "block_freq_p": 0.3128,
+        "runs_p": 0.5881
+      },
+      "firewall_blade_ber_pct": 38.0249,
+      "firewall_perturb1e4_ber_pct": 30.307,
+      "wall_sec": 20.15
+    },
+    "137": {
+      "seed": 137,
+      "lr": 0.01,
+      "params": 64176,
+      "param_err_pct": 0.275,
+      "state_bytes_o1": 25344,
+      "val_nll_bpb": 1.2458,
+      "test_nll_bpb": 1.2462,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.373,
+      "compression_ratio": 5.8265,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.7377,
+        "chi2_p": 0.8234,
+        "monobit_p": 0.5754,
+        "block_freq_p": 0.2883,
+        "runs_p": 0.0091
+      },
+      "firewall_blade_ber_pct": 33.2977,
+      "firewall_perturb1e4_ber_pct": 33.5419,
+      "wall_sec": 19.99
+    },
+    "256": {
+      "seed": 256,
+      "lr": 0.01,
+      "params": 64176,
+      "param_err_pct": 0.275,
+      "state_bytes_o1": 25344,
+      "val_nll_bpb": 1.2461,
+      "test_nll_bpb": 1.2458,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.375,
+      "compression_ratio": 5.8182,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.7111,
+        "chi2_p": 0.4326,
+        "monobit_p": 0.852,
+        "block_freq_p": 0.5044,
+        "runs_p": 0.0165
+      },
+      "firewall_blade_ber_pct": 34.7504,
+      "firewall_perturb1e4_ber_pct": 34.0302,
+      "wall_sec": 20.09
+    },
+    "512": {
+      "seed": 512,
+      "lr": 0.01,
+      "params": 64176,
+      "param_err_pct": 0.275,
+      "state_bytes_o1": 25344,
+      "val_nll_bpb": 1.246,
+      "test_nll_bpb": 1.2459,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.375,
+      "compression_ratio": 5.8182,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.7515,
+        "chi2_p": 0.9387,
+        "monobit_p": 0.1827,
+        "block_freq_p": 0.8879,
+        "runs_p": 0.2731
+      },
+      "firewall_blade_ber_pct": 33.6395,
+      "firewall_perturb1e4_ber_pct": 29.7516,
+      "wall_sec": 17.29
+    },
+    "777": {
+      "seed": 777,
+      "lr": 0.01,
+      "params": 64176,
+      "param_err_pct": 0.275,
+      "state_bytes_o1": 25344,
+      "val_nll_bpb": 1.2451,
+      "test_nll_bpb": 1.2455,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.375,
+      "compression_ratio": 5.8182,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.7381,
+        "chi2_p": 0.9541,
+        "monobit_p": 0.6505,
+        "block_freq_p": 0.6289,
+        "runs_p": 0.707
+      },
+      "firewall_blade_ber_pct": 33.1604,
+      "firewall_perturb1e4_ber_pct": 34.7015,
+      "wall_sec": 16.79
+    },
+    "1024": {
+      "seed": 1024,
+      "lr": 0.01,
+      "params": 64176,
+      "param_err_pct": 0.275,
+      "state_bytes_o1": 25344,
+      "val_nll_bpb": 1.2461,
+      "test_nll_bpb": 1.2464,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.3711,
+      "compression_ratio": 5.8348,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.7277,
+        "chi2_p": 0.5802,
+        "monobit_p": 0.439,
+        "block_freq_p": 0.5197,
+        "runs_p": 0.9213
+      },
+      "firewall_blade_ber_pct": 32.0709,
+      "firewall_perturb1e4_ber_pct": 35.2448,
+      "wall_sec": 17.99
+    },
+    "1337": {
+      "seed": 1337,
+      "lr": 0.01,
+      "params": 64176,
+      "param_err_pct": 0.275,
+      "state_bytes_o1": 25344,
+      "val_nll_bpb": 1.2453,
+      "test_nll_bpb": 1.2456,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.375,
+      "compression_ratio": 5.8182,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.725,
+        "chi2_p": 0.6487,
+        "monobit_p": 0.6505,
+        "block_freq_p": 0.938,
+        "runs_p": 0.142
+      },
+      "firewall_blade_ber_pct": 33.078,
+      "firewall_perturb1e4_ber_pct": 34.0363,
+      "wall_sec": 29.65
+    },
+    "2026": {
+      "seed": 2026,
+      "lr": 0.01,
+      "params": 64176,
+      "param_err_pct": 0.275,
+      "state_bytes_o1": 25344,
+      "val_nll_bpb": 1.2464,
+      "test_nll_bpb": 1.2465,
+      "exact_roundtrip_rate": 1.0,
+      "realized_bpb": 1.373,
+      "compression_ratio": 5.8265,
+      "valid_ber_pct": 0.0,
+      "cipher_randomness": {
+        "shannon_bpb": 7.6877,
+        "chi2_p": 0.2147,
+        "monobit_p": 0.1285,
+        "block_freq_p": 0.3135,
+        "runs_p": 0.3087
+      },
+      "firewall_blade_ber_pct": 31.2439,
+      "firewall_perturb1e4_ber_pct": 33.6334,
+      "wall_sec": 28.17
+    }
+  },
+  "summary": null
+}

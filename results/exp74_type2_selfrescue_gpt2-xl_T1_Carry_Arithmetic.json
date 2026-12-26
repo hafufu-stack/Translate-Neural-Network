@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "target": {
+      "model": "gpt2-xl",
+      "family": "GPT2",
+      "task_id": 0,
+      "task_name": "T1_Carry_Arithmetic",
+      "mid_probe_val_acc_pct": 38.889,
+      "output_val_acc_pct": 5.556,
+      "val_suppression_gap_pt": 33.333
+    }
+  },
+  "val_selection": null,
+  "seeds": {
+    "42": {
+      "base_acc_pct": 13.3333,
+      "self_rescue_acc_pct": 23.3333,
+      "wall_sec": 13.06
+    },
+    "137": {
+      "base_acc_pct": 13.3333,
+      "self_rescue_acc_pct": 30.0,
+      "wall_sec": 13.23
+    },
+    "256": {
+      "base_acc_pct": 13.3333,
+      "self_rescue_acc_pct": 23.3333,
+      "wall_sec": 12.98
+    },
+    "512": {
+      "base_acc_pct": 13.3333,
+      "self_rescue_acc_pct": 20.0,
+      "wall_sec": 13.0
+    },
+    "777": {
+      "base_acc_pct": 13.3333,
+      "self_rescue_acc_pct": 20.0,
+      "wall_sec": 13.16
+    },
+    "1024": {
+      "base_acc_pct": 13.3333,
+      "self_rescue_acc_pct": 23.3333,
+      "wall_sec": 13.13
+    },
+    "1337": {
+      "base_acc_pct": 13.3333,
+      "self_rescue_acc_pct": 23.3333,
+      "wall_sec": 13.0
+    },
+    "2026": {
+      "base_acc_pct": 13.3333,
+      "self_rescue_acc_pct": 26.6667,
+      "wall_sec": 13.13
+    }
+  },
+  "summary": null
+}
