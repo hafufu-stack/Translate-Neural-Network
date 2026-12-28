@@ -8,6 +8,7 @@
 [![Sponsor](https://img.shields.io/badge/GitHub-Sponsors-ea4aaa.svg)](https://github.com/sponsors/hafufu-stack)
 
 - **Paper (Zenodo, latest version / Concept DOI):** [https://doi.org/10.5281/zenodo.25128516](https://doi.org/10.5281/zenodo.25128516) (`Translate_Neural_Network_v8.pdf`, Version 8 — Parts I–XIX + Post-Audit Settlement, 86 controlled multi-seed experiments)
+- **Reusable Python Toolkit (`tnn-toolkit`, v0.8.0):** [`packages/tnn_toolkit/`](packages/tnn_toolkit/README.md) — standalone PyTorch library & CLI (`torch>=2.1`, `numpy`) with AI-agent specs ([`AGENTS.md`](packages/tnn_toolkit/AGENTS.md), [`llms.txt`](packages/tnn_toolkit/llms.txt))
 - **Author's Project Note (Japanese / note.com):** [新しいニューラルネットワーク（TNN：Translate Neural Network）を製作開始](https://note.com/cell_activation/n/n3cfcf73ffe71)
 - **Author:** Hiroto Funasaki (Independent Researcher, Japan)
 - **ORCID:** [0009-0004-2517-0177](https://orcid.org/0009-0004-2517-0177)
@@ -96,12 +97,54 @@ Across all **19 Parts and 86 controlled multi-seed experiments**, Version 8 cons
 
 ---
 
+## Reusable Python Toolkit: `tnn-toolkit` (Human & AI-Agent Ready)
+
+To let both human researchers and AI coding agents use the verified Version 8 techniques in a few lines of Python or via CLI without importing research-script internals, this repository includes a standalone, self-contained `src`-layout package at **[`packages/tnn_toolkit/`](packages/tnn_toolkit/README.md)** (import name: `tnn_toolkit`, core dependencies: `torch>=2.1` and `numpy>=1.24` only; optional `[hf]` for HuggingFace and `[dev]` for `pytest`).
+
+### Verified Core Modules (`tnn_toolkit`)
+
+| Module | Key Public APIs | Verified V8 Capability & Honest Scope |
+| :--- | :--- | :--- |
+| **`tnn_toolkit.sanity`** | `check_input_blind_margin`, `check_zero_intervention_identity`, `check_control_solvability` | Enforces all 3 automatic sanity gates (Gate 1 input-blind / periodic `DoW x ToD` historical mean & unsolved-seed separation, Gate 2 `atol<=1e-5` null-intervention identity, Gate 3 control solvability). |
+| **`tnn_toolkit.geonet`** | `GeoNet`, `DynamicGeoNet`, `evaluate_dissociation`, `voronoi_pathway_ablation`, `patch_trajectory`, `interchange_intervention`, `export_3d_html` | Strictly distance-only white-box 3D circuits (zero $q^\top k$, single shared `GRUCell`), supporting `boundary="box"|"sphere"|"periodic"`, solved/all-seed DDI reporting (Moran's $I$ isolated as reference-only), MIB cluster swap, and zero-CDN offline HTML5 Canvas 3D viewers. |
+| **`tnn_toolkit.ledger`** | `BFP16LinearLedger`, `measure_naive_fp16_merge_drift` | Block-256 shared-exponent `BFP16-Int16` weight baking with orthogonal nullspace projection, strict headroom checks, zero-hook GEMM speed, and algebraic `0.0000%` arbitrary-order un-bake `SHA-256` rollback (documents ungated out-of-domain PPL tradeoff vs. `ExactDeltaHook`). |
+| **`tnn_toolkit.rescue`** | `diagnose_layer_deficits`, `ExactDeltaHook`, `ContinuousDepthProbe` | Model-agnostic PyTorch/HF layer hooks for 4-type deficit diagnosis, donor-free Type-2 self-rescue with clean-calibrated `HGv4DomainGate`, and gradient-based continuous-depth / causal wormhole search along $z \in [0, L-1]$. |
+| **`tnn_toolkit.shield`** | `LiquidRepairGuard`, `BFP16MemoryShield` | Zero-parameter clean-calibrated `HGv4` Ridge neighbor imputation + Do-No-Harm gate (enforcing the `Exp 86C` history-shift ordering invariant via assertion; positive margin strictly on `Stealth50`), plus `Block256` `BFP16-TMR+MSB4` SRAM SEU & `MCU-2`/`MCU-4` burst protection (`+3.71%` overhead, 0 NaN/Inf). |
+
+### Install, Run Offline Tests, and AI-Agent Introspection
+
+```bash
+# Editable install (offline-safe when torch/numpy/setuptools are installed)
+python -m pip install --no-build-isolation --no-deps -e "packages/tnn_toolkit[dev]"
+
+# Run full offline CPU pytest suite (14 tests, ~14s) and minimal demos
+python -m pytest packages/tnn_toolkit/tests
+python packages/tnn_toolkit/examples/01_geonet_whitebox_demo.py
+python packages/tnn_toolkit/examples/02_reversible_bfp16_ledger_demo.py
+python packages/tnn_toolkit/examples/03_type2_self_rescue_and_shield_demo.py
+
+# Single-command JSON API & Three-Boundary Law manifest for AI coding agents
+python -m tnn_toolkit info --json
+```
+
+See [`packages/tnn_toolkit/README.md`](packages/tnn_toolkit/README.md) for 5-line recipes, and [`packages/tnn_toolkit/AGENTS.md`](packages/tnn_toolkit/AGENTS.md) / [`packages/tnn_toolkit/llms.txt`](packages/tnn_toolkit/llms.txt) for concise AI-agent API and decision-tree specifications.
+
+---
+
 ## Repository Structure
 
 ```text
 Translate-Neural-Network/
 ├── LICENSE
 ├── README.md
+├── packages/
+│   └── tnn_toolkit/                              # Standalone pip-installable PyTorch toolkit (v0.8.0) for humans & AI agents
+│       ├── pyproject.toml                        # Core deps: torch>=2.1, numpy; optional [hf], [dev]
+│       ├── README.md                             # Human quickstart, 5-line recipes & V8 mapping
+│       ├── AGENTS.md & llms.txt                  # Compact AI-agent API reference & Three-Boundary decision tree
+│       ├── src/tnn_toolkit/                      # py.typed modules: sanity, geonet, ledger, rescue, shield, manifest & CLI
+│       ├── examples/                             # 3 immediately runnable minimal demo scripts
+│       └── tests/                                # Offline CPU-only pytest suite (14 tests)
 ├── theory/
 │   └── THEORY.md                                 # Foundational SET theoretical framework
 ├── src/

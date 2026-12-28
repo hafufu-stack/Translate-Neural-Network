@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tnn-toolkit"
+version = "0.8.0"
+description = "Verified white-box morphological neural circuits (GeoNet), SHA-256 reversible BFP16 weight ledgers, frozen-model Exact-Delta rescue, and hardware fault shields from TNN Monograph v8."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Hiroto Funasaki", email = "hifunsk@gmail.com" }
+]
+keywords = [
+    "mechanistic-interpretability",
+    "morphological-computing",
+    "geonet",
+    "translate-neural-network",
+    "fault-tolerance",
+    "reversible-weight-baking",
+    "pytorch",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.1",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+hf = ["transformers>=4.38"]
+dev = ["pytest>=7.4"]
+
+[project.urls]
+Homepage = "https://github.com/hafufu-stack/Translate-Neural-Network"
+Monograph = "https://doi.org/10.5281/zenodo.25128516"
+
+[project.scripts]
+tnn-toolkit = "tnn_toolkit._cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tnn_toolkit = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
