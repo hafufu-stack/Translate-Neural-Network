@@ -53,3 +53,6 @@ runner*.py
 workflow*.py
 beep.py
 experiment_control.csv
+
+# External reference review scripts/artifacts
+sonnet_geonet/

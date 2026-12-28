@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exp 82: Distance-Only GeoNet (Fresh-Seed Replication)</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         background: #0f172a; color: #e2e8f0; display: flex; flex-direction: column; height: 100vh; }
+  header { padding: 10px 16px; background: #1e293b; border-bottom: 1px solid #334155; }
+  header h1 { margin: 0 0 4px 0; font-size: 16px; color: #f8fafc; }
+  header p { margin: 0; font-size: 12px; color: #94a3b8; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px 16px;
+               background: #1e293b; border-bottom: 1px solid #334155; }
+  .tab-btn { background: #334155; color: #e2e8f0; border: 1px solid #475569; border-radius: 6px;
+              padding: 5px 10px; font-size: 12px; cursor: pointer; }
+  .tab-btn.active { background: #2563eb; border-color: #60a5fa; color: #ffffff; font-weight: 600; }
+  .anim-wrap { display: none; align-items: center; gap: 8px; margin-left: auto; font-size: 12px; }
+  .anim-wrap.show { display: flex; }
+  .stage { position: relative; flex: 1; overflow: hidden; }
+  canvas { width: 100%; height: 100%; display: block; cursor: grab; }
+  canvas:active { cursor: grabbing; }
+  .caption-bar { position: absolute; left: 12px; bottom: 12px; background: rgba(15, 23, 42, 0.85);
+                  border: 1px solid #334155; border-radius: 6px; padding: 6px 10px; font-size: 12px;
+                  max-width: 75%; pointer-events: none; }
+  .tooltip { position: absolute; display: none; pointer-events: none; background: rgba(15, 23, 42, 0.94);
+              border: 1px solid #60a5fa; border-radius: 5px; padding: 5px 8px; font-size: 11px;
+              color: #f8fafc; white-space: pre-line; z-index: 10; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Exp 82: Distance-Only GeoNet (Fresh-Seed Replication)</h1>
+  <p>Red = Task A needed, Blue = Task B needed, Purple = Both, Grey = Unused/Redundant &nbsp;|&nbsp; Offline Zero-CDN 3D Canvas Viewer: Drag to rotate, scroll to zoom, double-click to reset.</p>
+</header>
+<div class="controls">
+  <div id="tabs" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+  <div id="animWrap" class="anim-wrap">
+    <button id="playBtn" class="tab-btn">Play</button>
+    <input id="frameSlider" type="range" min="0" max="0" value="0">
+    <span id="frameLabel">t=0</span>
+  </div>
+</div>
+<div class="stage">
+  <canvas id="cv"></canvas>
+  <div id="caption" class="caption-bar"></div>
+  <div id="tip" class="tooltip"></div>
+</div>
+<script>
+const SCENES = [{"name":"independent (s100)","caption":"independent seed=100 | accA=1.000, accB=1.000 | DDI=0.802 (null=0.148, p=0.005) | used=4/32, wall=28","frames":[{"label":"final","points":[{"x":0.0786,"y":1.5,"z":-1.5,"color":"#c16063","size":6.5,"shape":"circle","label":"","tooltip":"elem 0\npos=(0.08,1.50,-1.50)\ndCE_A=0.080, dCE_B=0.000"},{"x":-0.5148,"y":1.5,"z":0.2191,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 1\npos=(-0.51,1.50,0.22)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":-1.5,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 2\npos=(-1.50,-1.50,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":-1.5,"z":-0.2217,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 3\npos=(-1.50,-1.50,-0.22)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.4465,"y":1.5,"z":-0.342,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 4\npos=(0.45,1.50,-0.34)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.7794,"y":1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 5\npos=(0.78,1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.012,"y":-1.1069,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 6\npos=(-0.01,-1.11,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-0.0063,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 7\npos=(1.50,-0.01,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.0061,"y":1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 8\npos=(-0.01,1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.4969,"y":-0.075,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 9\npos=(-0.50,-0.08,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.7111,"y":-1.1876,"z":0.66,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 10\npos=(-0.71,-1.19,0.66)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-1.18,"z":0.7307,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 11\npos=(1.50,-1.18,0.73)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":1.5,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 12\npos=(1.50,1.50,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-0.1434,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 13\npos=(1.50,-0.14,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.1005,"y":-1.5,"z":-0.2732,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 14\npos=(0.10,-1.50,-0.27)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.4996,"y":-1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 15\npos=(0.50,-1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":0.2056,"z":-0.3185,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 16\npos=(1.50,0.21,-0.32)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.7068,"y":-0.1029,"z":0.6467,"color":"#1e19c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 17\npos=(0.71,-0.10,0.65)\ndCE_A=0.000, dCE_B=0.138"},{"x":0.0005,"y":-0.1249,"z":0.1618,"color":"#a3a2c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 18\npos=(0.00,-0.12,0.16)\ndCE_A=0.000, dCE_B=0.026"},{"x":-0.8988,"y":1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 19\npos=(-0.90,1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":0.1387,"z":0.4635,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 20\npos=(-1.50,0.14,0.46)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 21\npos=(1.50,1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":1.5,"z":0.1151,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 22\npos=(1.50,1.50,0.12)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 23\npos=(-1.50,1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.1478,"y":1.5,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 24\npos=(-1.15,1.50,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":1.5,"z":-0.3216,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 25\npos=(-1.50,1.50,-0.32)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.632,"y":0.2665,"z":-0.9321,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 26\npos=(-0.63,0.27,-0.93)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-1.5,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 27\npos=(1.50,-1.50,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-1.5,"z":-0.3423,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 28\npos=(1.50,-1.50,-0.34)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.2684,"y":0.6535,"z":-1.5,"color":"#c1464a","size":6.5,"shape":"circle","label":"","tooltip":"elem 29\npos=(0.27,0.65,-1.50)\ndCE_A=0.101, dCE_B=0.000"},{"x":-1.5,"y":-1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 30\npos=(-1.50,-1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":-0.0833,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 31\npos=(-1.50,-0.08,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.4934,"y":0.9571,"z":-1.2421,"color":"#ef4444","size":6.0,"shape":"square","label":"a1","tooltip":"input port a1"},{"x":-0.4829,"y":0.9338,"z":-1.2526,"color":"#ef4444","size":6.0,"shape":"square","label":"a2","tooltip":"input port a2"},{"x":0.4616,"y":-0.9217,"z":0.1948,"color":"#3b82f6","size":6.0,"shape":"square","label":"b1","tooltip":"input port b1"},{"x":0.3972,"y":-0.9594,"z":0.379,"color":"#3b82f6","size":6.0,"shape":"square","label":"b2","tooltip":"input port b2"},{"x":0.08,"y":1.0141,"z":-1.5,"color":"#ef4444","size":7.5,"shape":"star","label":"out A","tooltip":"output port A"},{"x":0.4841,"y":-0.456,"z":0.3667,"color":"#3b82f6","size":7.5,"shape":"star","label":"out B","tooltip":"output port B"}],"edges":[[0,29,0.229,0.56,"#94a3b8"],[5,8,0.276,0.68,"#94a3b8"],[5,21,0.316,0.78,"#94a3b8"],[8,19,0.215,0.53,"#94a3b8"],[17,18,0.234,0.58,"#94a3b8"],[19,23,0.393,0.97,"#94a3b8"]]}]},{"name":"shuffled (s100)","caption":"shuffled seed=100 | accA=1.000, accB=1.000 | DDI=0.739 (null=0.110, p=0.005) | used=2/32, wall=28","frames":[{"label":"final","points":[{"x":-1.5,"y":1.5,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 0\npos=(-1.50,1.50,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.1219,"y":0.3114,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 1\npos=(0.12,0.31,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":-1.5,"z":-0.0034,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 2\npos=(-1.50,-1.50,-0.00)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":-1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 3\npos=(-1.50,-1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.3518,"y":1.5,"z":-0.378,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 4\npos=(-0.35,1.50,-0.38)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 5\npos=(1.50,1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.1463,"y":-1.5,"z":-1.2417,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 6\npos=(-0.15,-1.50,-1.24)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 7\npos=(1.50,-1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.3802,"y":1.5,"z":0.5201,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 8\npos=(0.38,1.50,0.52)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.34,"y":0.2167,"z":0.1698,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 9\npos=(-1.34,0.22,0.17)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.4614,"y":0.0954,"z":0.0859,"color":"#bfbfc1","size":6.5,"shape":"circle","label":"","tooltip":"elem 10\npos=(0.46,0.10,0.09)\ndCE_A=0.000, dCE_B=0.001"},{"x":1.5,"y":-1.5,"z":-0.3456,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 11\npos=(1.50,-1.50,-0.35)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":1.5,"z":-0.5804,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 12\npos=(1.50,1.50,-0.58)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":0.2045,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 13\npos=(1.50,0.20,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.4273,"y":-1.1911,"z":0.0767,"color":"#c1c0c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 14\npos=(-0.43,-1.19,0.08)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.7594,"y":-1.5,"z":0.4825,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 15\npos=(0.76,-1.50,0.48)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":1.02,"z":0.4527,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 16\npos=(1.50,1.02,0.45)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.4162,"y":-0.5139,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 17\npos=(0.42,-0.51,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.1058,"y":-0.4042,"z":0.7259,"color":"#1e19c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 18\npos=(-0.11,-0.40,0.73)\ndCE_A=0.000, dCE_B=0.066"},{"x":-0.2726,"y":1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 19\npos=(-0.27,1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":-0.0372,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 20\npos=(-1.50,-0.04,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-0.101,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 21\npos=(1.50,-0.10,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.1093,"y":1.5,"z":-1.5,"color":"#c1a4a5","size":6.5,"shape":"circle","label":"","tooltip":"elem 22\npos=(-0.11,1.50,-1.50)\ndCE_A=0.012, dCE_B=0.000"},{"x":-1.5,"y":1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 23\npos=(-1.50,1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":-0.1857,"z":-1.2277,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 24\npos=(-1.50,-0.19,-1.23)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":1.5,"z":0.0733,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 25\npos=(-1.50,1.50,0.07)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.4383,"y":0.3726,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 26\npos=(-0.44,0.37,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-1.5,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 27\npos=(1.50,-1.50,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-0.2352,"z":-0.2022,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 28\npos=(1.50,-0.24,-0.20)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.9923,"y":1.5,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 29\npos=(0.99,1.50,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.1386,"y":-1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 30\npos=(-0.14,-1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":-1.5,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 31\npos=(-1.50,-1.50,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.1801,"y":1.137,"z":-1.135,"color":"#ef4444","size":6.0,"shape":"square","label":"a1","tooltip":"input port a1"},{"x":0.1277,"y":0.9919,"z":-0.9847,"color":"#ef4444","size":6.0,"shape":"square","label":"a2","tooltip":"input port a2"},{"x":0.2349,"y":-0.7026,"z":-0.2625,"color":"#3b82f6","size":6.0,"shape":"square","label":"b1","tooltip":"input port b1"},{"x":0.4658,"y":-0.7056,"z":0.4896,"color":"#3b82f6","size":6.0,"shape":"square","label":"b2","tooltip":"input port b2"},{"x":0.0312,"y":1.3426,"z":-1.3305,"color":"#ef4444","size":7.5,"shape":"star","label":"out A","tooltip":"output port A"},{"x":0.1603,"y":-0.4082,"z":0.544,"color":"#3b82f6","size":7.5,"shape":"star","label":"out B","tooltip":"output port B"}],"edges":[]}]},{"name":"shared (s100)","caption":"shared seed=100 | accA=1.000, accB=1.000 | DDI=0.000 (null=0.008, p=1.000) | used=0/32, wall=30","frames":[{"label":"final","points":[{"x":-0.0902,"y":1.5,"z":-0.6994,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 0\npos=(-0.09,1.50,-0.70)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.0806,"y":0.3591,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 1\npos=(-0.08,0.36,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":-1.5,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 2\npos=(-1.50,-1.50,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":-1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 3\npos=(-1.50,-1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":1.5,"z":0.1235,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 4\npos=(1.50,1.50,0.12)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 5\npos=(1.50,1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":0.3266,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 6\npos=(-1.50,0.33,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-0.4536,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 7\npos=(1.50,-0.45,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.4718,"y":1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 8\npos=(0.47,1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.1287,"y":-1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 9\npos=(-0.13,-1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 10\npos=(1.50,-1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.0823,"y":-1.5,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 11\npos=(-0.08,-1.50,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":0.5464,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 12\npos=(1.50,0.55,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-0.4631,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 13\npos=(1.50,-0.46,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.1328,"y":-1.5,"z":-0.0864,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 14\npos=(0.13,-1.50,-0.09)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.2112,"y":-1.5,"z":0.2717,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 15\npos=(-1.21,-1.50,0.27)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-0.3302,"z":0.1752,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 16\npos=(1.50,-0.33,0.18)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-1.5,"z":-0.5224,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 17\npos=(1.50,-1.50,-0.52)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.1835,"y":-0.5843,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 18\npos=(0.18,-0.58,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.5889,"y":1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 19\npos=(-0.59,1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.3403,"y":0.8264,"z":0.2543,"color":"#bfbfbf","size":6.5,"shape":"circle","label":"","tooltip":"elem 20\npos=(-0.34,0.83,0.25)\ndCE_A=0.001, dCE_B=0.001"},{"x":1.5,"y":0.5043,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 21\npos=(1.50,0.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":0.5604,"z":-0.2761,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 22\npos=(1.50,0.56,-0.28)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":1.5,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 23\npos=(-1.50,1.50,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.2569,"y":-0.0213,"z":-0.3233,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 24\npos=(-0.26,-0.02,-0.32)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":1.5,"z":-0.1641,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 25\npos=(-1.50,1.50,-0.16)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.0646,"y":-0.1189,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 26\npos=(0.06,-0.12,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-1.5,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 27\npos=(1.50,-1.50,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":-1.5,"z":0.5017,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 28\npos=(1.50,-1.50,0.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":1.5,"y":1.5,"z":-1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 29\npos=(1.50,1.50,-1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":-0.0499,"z":1.5,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 30\npos=(-1.50,-0.05,1.50)\ndCE_A=0.000, dCE_B=0.000"},{"x":-1.5,"y":-0.641,"z":-0.4062,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 31\npos=(-1.50,-0.64,-0.41)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.6632,"y":0.7752,"z":-0.5099,"color":"#ef4444","size":6.0,"shape":"square","label":"a1","tooltip":"input port a1"},{"x":-0.6549,"y":0.7789,"z":-0.5057,"color":"#ef4444","size":6.0,"shape":"square","label":"a2","tooltip":"input port a2"},{"x":-0.209,"y":-0.9846,"z":-1.4012,"color":"#3b82f6","size":6.0,"shape":"square","label":"b1","tooltip":"input port b1"},{"x":0.9568,"y":-0.9128,"z":0.4277,"color":"#3b82f6","size":6.0,"shape":"square","label":"b2","tooltip":"input port b2"},{"x":-0.1527,"y":0.8477,"z":-0.322,"color":"#ef4444","size":7.5,"shape":"star","label":"out A","tooltip":"output port A"},{"x":-0.608,"y":0.5249,"z":-0.0783,"color":"#3b82f6","size":7.5,"shape":"star","label":"out B","tooltip":"output port B"}],"edges":[[19,23,0.205,0.51,"#94a3b8"]]}]},{"name":"frozen (s103)","caption":"frozen seed=103 | accA=1.000, accB=1.000 | DDI=0.369 (null=0.153, p=0.040) | used=11/32, wall=0","frames":[{"label":"final","points":[{"x":0.2891,"y":-0.4126,"z":0.2379,"color":"#c0c0c0","size":6.5,"shape":"circle","label":"","tooltip":"elem 0\npos=(0.29,-0.41,0.24)\ndCE_A=0.002, dCE_B=0.003"},{"x":-0.6622,"y":0.6278,"z":0.7121,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 1\npos=(-0.66,0.63,0.71)\ndCE_A=0.002, dCE_B=0.001"},{"x":0.8973,"y":-0.8039,"z":-0.442,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 2\npos=(0.90,-0.80,-0.44)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.8909,"y":0.2269,"z":0.5115,"color":"#c0bebf","size":6.5,"shape":"circle","label":"","tooltip":"elem 3\npos=(-0.89,0.23,0.51)\ndCE_A=0.008, dCE_B=0.004"},{"x":0.2575,"y":0.8042,"z":-0.4408,"color":"#c1bfbf","size":6.5,"shape":"circle","label":"","tooltip":"elem 4\npos=(0.26,0.80,-0.44)\ndCE_A=0.005, dCE_B=0.000"},{"x":-0.8426,"y":0.2947,"z":1.0946,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 5\npos=(-0.84,0.29,1.09)\ndCE_A=0.000, dCE_B=0.001"},{"x":-0.1705,"y":0.0932,"z":-0.654,"color":"#c1b3b3","size":6.5,"shape":"circle","label":"","tooltip":"elem 6\npos=(-0.17,0.09,-0.65)\ndCE_A=0.039, dCE_B=0.000"},{"x":0.4263,"y":0.3832,"z":-0.1306,"color":"#c1b8b8","size":6.5,"shape":"circle","label":"","tooltip":"elem 7\npos=(0.43,0.38,-0.13)\ndCE_A=0.024, dCE_B=0.000"},{"x":-0.1167,"y":-0.1282,"z":0.9543,"color":"#b2b2c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 8\npos=(-0.12,-0.13,0.95)\ndCE_A=0.001, dCE_B=0.042"},{"x":-1.0614,"y":-0.8999,"z":-0.0393,"color":"#acabc1","size":6.5,"shape":"circle","label":"","tooltip":"elem 9\npos=(-1.06,-0.90,-0.04)\ndCE_A=0.000, dCE_B=0.059"},{"x":-1.0955,"y":-0.967,"z":-0.8176,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 10\npos=(-1.10,-0.97,-0.82)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.8327,"y":-0.0919,"z":0.1806,"color":"#c1c0c0","size":6.5,"shape":"circle","label":"","tooltip":"elem 11\npos=(0.83,-0.09,0.18)\ndCE_A=0.003, dCE_B=0.000"},{"x":-0.1647,"y":-0.3811,"z":0.8167,"color":"#1e19c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 12\npos=(-0.16,-0.38,0.82)\ndCE_A=0.001, dCE_B=0.450"},{"x":-1.091,"y":-0.5841,"z":0.7733,"color":"#bebec1","size":6.5,"shape":"circle","label":"","tooltip":"elem 13\npos=(-1.09,-0.58,0.77)\ndCE_A=0.000, dCE_B=0.010"},{"x":-0.2423,"y":-0.4468,"z":-0.2884,"color":"#c1b6b7","size":6.5,"shape":"circle","label":"","tooltip":"elem 14\npos=(-0.24,-0.45,-0.29)\ndCE_A=0.029, dCE_B=0.001"},{"x":-0.5047,"y":-1.0047,"z":1.0954,"color":"#221dc1","size":6.5,"shape":"circle","label":"","tooltip":"elem 15\npos=(-0.50,-1.00,1.10)\ndCE_A=0.000, dCE_B=0.440"},{"x":0.6148,"y":0.8424,"z":0.2724,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 16\npos=(0.61,0.84,0.27)\ndCE_A=0.001, dCE_B=0.000"},{"x":0.3593,"y":0.4195,"z":0.2319,"color":"#c1bcbd","size":6.5,"shape":"circle","label":"","tooltip":"elem 17\npos=(0.36,0.42,0.23)\ndCE_A=0.013, dCE_B=0.000"},{"x":1.1553,"y":0.1752,"z":1.1034,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 18\npos=(1.16,0.18,1.10)\ndCE_A=0.000, dCE_B=0.000"},{"x":-0.0308,"y":0.1097,"z":0.7347,"color":"#bebec0","size":6.5,"shape":"circle","label":"","tooltip":"elem 19\npos=(-0.03,0.11,0.73)\ndCE_A=0.004, dCE_B=0.008"},{"x":-0.2934,"y":0.8832,"z":-0.4826,"color":"#c1bfbf","size":6.5,"shape":"circle","label":"","tooltip":"elem 20\npos=(-0.29,0.88,-0.48)\ndCE_A=0.006, dCE_B=0.000"},{"x":0.4456,"y":-0.0163,"z":0.0495,"color":"#c1babb","size":6.5,"shape":"circle","label":"","tooltip":"elem 21\npos=(0.45,-0.02,0.05)\ndCE_A=0.019, dCE_B=0.001"},{"x":0.4361,"y":0.471,"z":-0.9302,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 22\npos=(0.44,0.47,-0.93)\ndCE_A=0.002, dCE_B=0.000"},{"x":-0.6666,"y":-1.1852,"z":0.1395,"color":"#bdbdc1","size":6.5,"shape":"circle","label":"","tooltip":"elem 23\npos=(-0.67,-1.19,0.14)\ndCE_A=0.000, dCE_B=0.013"},{"x":0.8767,"y":-0.5138,"z":-0.941,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 24\npos=(0.88,-0.51,-0.94)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.3841,"y":-0.875,"z":1.1392,"color":"#bab9c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 25\npos=(0.38,-0.88,1.14)\ndCE_A=0.000, dCE_B=0.021"},{"x":0.5538,"y":-0.1427,"z":-0.3125,"color":"#c1bfc0","size":6.5,"shape":"circle","label":"","tooltip":"elem 26\npos=(0.55,-0.14,-0.31)\ndCE_A=0.005, dCE_B=0.000"},{"x":-1.1403,"y":0.8728,"z":-0.1169,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 27\npos=(-1.14,0.87,-0.12)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.998,"y":0.3301,"z":-0.3313,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 28\npos=(1.00,0.33,-0.33)\ndCE_A=0.001, dCE_B=0.000"},{"x":0.7779,"y":-0.2406,"z":0.2731,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 29\npos=(0.78,-0.24,0.27)\ndCE_A=0.002, dCE_B=0.000"},{"x":-0.0933,"y":-0.4511,"z":-0.9614,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 30\npos=(-0.09,-0.45,-0.96)\ndCE_A=0.001, dCE_B=0.000"},{"x":0.5746,"y":-1.0078,"z":-0.8119,"color":"#c1c1c1","size":6.5,"shape":"circle","label":"","tooltip":"elem 31\npos=(0.57,-1.01,-0.81)\ndCE_A=0.000, dCE_B=0.000"},{"x":0.6598,"y":0.2192,"z":0.4021,"color":"#ef4444","size":6.0,"shape":"square","label":"a1","tooltip":"input port a1"},{"x":-0.6387,"y":0.1795,"z":-0.0176,"color":"#ef4444","size":6.0,"shape":"square","label":"a2","tooltip":"input port a2"},{"x":0.5579,"y":0.0557,"z":0.5339,"color":"#3b82f6","size":6.0,"shape":"square","label":"b1","tooltip":"input port b1"},{"x":0.1643,"y":-0.7735,"z":0.8826,"color":"#3b82f6","size":6.0,"shape":"square","label":"b2","tooltip":"input port b2"},{"x":-0.0451,"y":0.2522,"z":-0.0558,"color":"#ef4444","size":7.5,"shape":"star","label":"out A","tooltip":"output port A"},{"x":-0.8022,"y":-1.0642,"z":0.8738,"color":"#3b82f6","size":7.5,"shape":"star","label":"out B","tooltip":"output port B"}],"edges":[[0,7,0.218,0.54,"#94a3b8"],[0,8,0.227,0.56,"#94a3b8"],[0,11,0.372,0.92,"#94a3b8"],[0,12,0.306,0.75,"#94a3b8"],[0,14,0.298,0.73,"#94a3b8"],[0,17,0.247,0.61,"#94a3b8"],[0,19,0.274,0.67,"#94a3b8"],[0,21,0.481,1.18,"#94a3b8"],[0,26,0.35,0.86,"#94a3b8"],[0,29,0.447,1.1,"#94a3b8"],[1,3,0.457,1.13,"#94a3b8"],[1,5,0.435,1.07,"#94a3b8"],[1,19,0.257,0.63,"#94a3b8"],[2,24,0.409,1.01,"#94a3b8"],[2,26,0.294,0.72,"#94a3b8"],[2,29,0.202,0.5,"#94a3b8"],[2,31,0.439,1.08,"#94a3b8"],[3,5,0.401,0.99,"#94a3b8"],[3,13,0.224,0.55,"#94a3b8"],[3,19,0.213,0.52,"#94a3b8"],[4,6,0.234,0.58,"#94a3b8"],[4,7,0.427,1.05,"#94a3b8"],[4,16,0.268,0.66,"#94a3b8"],[4,17,0.278,0.68,"#94a3b8"],[4,20,0.422,1.04,"#94a3b8"],[4,22,0.382,0.94,"#94a3b8"],[4,28,0.218,0.54,"#94a3b8"],[5,8,0.237,0.58,"#94a3b8"],[5,19,0.207,0.51,"#94a3b8"],[6,7,0.241,0.59,"#94a3b8"],[6,14,0.358,0.88,"#94a3b8"],[6,20,0.257,0.63,"#94a3b8"],[6,22,0.288,0.71,"#94a3b8"],[6,26,0.247,0.61,"#94a3b8"],[6,30,0.375,0.92,"#94a3b8"],[7,11,0.33,0.81,"#94a3b8"],[7,16,0.368,0.91,"#94a3b8"],[7,17,0.537,1.32,"#94a3b8"],[7,21,0.498,1.22,"#94a3b8"],[7,22,0.265,0.65,"#94a3b8"],[7,26,0.413,1.02,"#94a3b8"],[7,28,0.389,0.96,"#94a3b8"],[7,29,0.254,0.63,"#94a3b8"],[8,12,0.577,1.42,"#94a3b8"],[8,19,0.556,1.37,"#94a3b8"],[8,25,0.202,0.5,"#94a3b8"],[9,10,0.278,0.68,"#94a3b8"],[9,13,0.226,0.56,"#94a3b8"],[9,23,0.447,1.1,"#94a3b8"],[11,17,0.33,0.81,"#94a3b8"],[11,21,0.511,1.26,"#94a3b8"],[11,26,0.415,1.02,"#94a3b8"],[11,28,0.34,0.84,"#94a3b8"],[11,29,0.62,1.53,"#94a3b8"],[12,15,0.29,0.71,"#94a3b8"],[12,19,0.45,1.11,"#94a3b8"],[12,25,0.264,0.65,"#94a3b8"],[13,15,0.273,0.67,"#94a3b8"],[14,21,0.222,0.55,"#94a3b8"],[14,26,0.237,0.58,"#94a3b8"],[14,30,0.336,0.83,"#94a3b8"],[15,25,0.211,0.52,"#94a3b8"],[16,17,0.462,1.14,"#94a3b8"],[16,21,0.209,0.52,"#94a3b8"],[16,28,0.222,0.55,"#94a3b8"],[17,19,0.324,0.8,"#94a3b8"],[17,21,0.472,1.16,"#94a3b8"],[17,26,0.263,0.65,"#94a3b8"],[17,28,0.235,0.58,"#94a3b8"],[17,29,0.278,0.68,"#94a3b8"],[19,21,0.242,0.59,"#94a3b8"],[20,27,0.199,0.49,"#94a3b8"],[21,26,0.521,1.28,"#94a3b8"],[21,28,0.294,0.72,"#94a3b8"],[21,29,0.485,1.19,"#94a3b8"],[22,26,0.222,0.55,"#94a3b8"],[22,28,0.248,0.61,"#94a3b8"],[24,26,0.268,0.66,"#94a3b8"],[24,31,0.399,0.98,"#94a3b8"],[26,28,0.362,0.89,"#94a3b8"],[26,29,0.372,0.91,"#94a3b8"],[28,29,0.233,0.57,"#94a3b8"],[30,31,0.22,0.54,"#94a3b8"]]}]}];
+const BOX = 1.500;
+const cv = document.getElementById('cv');
+const ctx = cv.getContext('2d');
+const tabsEl = document.getElementById('tabs');
+const animWrap = document.getElementById('animWrap');
+const playBtn = document.getElementById('playBtn');
+const frameSlider = document.getElementById('frameSlider');
+const frameLabel = document.getElementById('frameLabel');
+const captionEl = document.getElementById('caption');
+const tipEl = document.getElementById('tip');
+
+let sceneIdx = 0;
+let frameIdx = 0;
+let playing = false;
+let playTimer = null;
+let yaw = 0.65;
+let pitch = 0.42;
+let zoom = 1.0;
+let dragging = false;
+let lastX = 0, lastY = 0;
+let projectedPts = [];
+
+const BOX_VERTS = [
+  [-BOX,-BOX,-BOX],[BOX,-BOX,-BOX],[BOX,BOX,-BOX],[-BOX,BOX,-BOX],
+  [-BOX,-BOX,BOX],[BOX,-BOX,BOX],[BOX,BOX,BOX],[-BOX,BOX,BOX]
+];
+const BOX_EDGES = [
+  [0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]
+];
+
+function resize() {
+  const dpr = window.devicePixelRatio || 1;
+  const r = cv.parentElement.getBoundingClientRect();
+  cv.width = Math.max(300, Math.floor(r.width * dpr));
+  cv.height = Math.max(240, Math.floor(r.height * dpr));
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  render();
+}
+
+function project(x, y, z, w, h) {
+  const cy = Math.cos(yaw), sy = Math.sin(yaw);
+  const cp = Math.cos(pitch), sp = Math.sin(pitch);
+  const x1 = cy * x - sy * z;
+  const z1 = sy * x + cy * z;
+  const y2 = cp * y - sp * z1;
+  const z2 = sp * y + cp * z1;
+  const dist = 6.2;
+  const scale = Math.min(w, h) * 0.25 * zoom * (dist / (dist - z2));
+  return { sx: w * 0.5 + x1 * scale, sy: h * 0.5 - y2 * scale, depth: z2, s: scale };
+}
+
+function drawStar(cx, cy, r, fill) {
+  ctx.beginPath();
+  for (let i = 0; i < 10; i++) {
+    const ang = -Math.PI / 2 + i * Math.PI / 5;
+    const rad = (i % 2 === 0) ? r : r * 0.45;
+    const px = cx + Math.cos(ang) * rad;
+    const py = cy + Math.sin(ang) * rad;
+    if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+  }
+  ctx.closePath();
+  ctx.fillStyle = fill;
+  ctx.fill();
+  ctx.strokeStyle = '#ffffff';
+  ctx.lineWidth = 1.1;
+  ctx.stroke();
+}
+
+function render() {
+  const r = cv.parentElement.getBoundingClientRect();
+  const w = r.width, h = r.height;
+  ctx.clearRect(0, 0, w, h);
+  const sc = SCENES[sceneIdx];
+  if (!sc || !sc.frames || sc.frames.length === 0) return;
+  const fr = sc.frames[Math.min(frameIdx, sc.frames.length - 1)];
+
+  // Draw bounding cube wireframe [-BOX, BOX]^3
+  const bv = BOX_VERTS.map(v => project(v[0], v[1], v[2], w, h));
+  ctx.strokeStyle = 'rgba(148, 163, 184, 0.22)';
+  ctx.lineWidth = 1;
+  for (const [i, j] of BOX_EDGES) {
+    ctx.beginPath();
+    ctx.moveTo(bv[i].sx, bv[i].sy);
+    ctx.lineTo(bv[j].sx, bv[j].sy);
+    ctx.stroke();
+  }
+
+  const pts = fr.points.map((p, idx) => {
+    const pr = project(p.x, p.y, p.z, w, h);
+    return { ...p, idx, sx: pr.sx, sy: pr.sy, depth: pr.depth };
+  });
+
+  // Draw edges
+  for (const e of (fr.edges || [])) {
+    const a = pts[e[0]], b = pts[e[1]];
+    if (!a || !b) continue;
+    ctx.save();
+    ctx.globalAlpha = Math.max(0.08, Math.min(0.9, e[2]));
+    ctx.strokeStyle = e[4] || '#94a3b8';
+    ctx.lineWidth = Math.max(0.6, e[3] || 1.0);
+    ctx.beginPath();
+    ctx.moveTo(a.sx, a.sy);
+    ctx.lineTo(b.sx, b.sy);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  // Depth-sort points back-to-front
+  const sorted = [...pts].sort((a, b) => a.depth - b.depth);
+  projectedPts = sorted;
+  for (const p of sorted) {
+    const rad = Math.max(3, (p.size || 6) * (0.82 + 0.08 * p.depth));
+    if (p.shape === 'square') {
+      ctx.fillStyle = p.color;
+      ctx.fillRect(p.sx - rad, p.sy - rad, rad * 2, rad * 2);
+      ctx.strokeStyle = '#ffffff';
+      ctx.lineWidth = 1;
+      ctx.strokeRect(p.sx - rad, p.sy - rad, rad * 2, rad * 2);
+    } else if (p.shape === 'star') {
+      drawStar(p.sx, p.sy, rad * 1.35, p.color);
+    } else {
+      ctx.beginPath();
+      ctx.arc(p.sx, p.sy, rad, 0, Math.PI * 2);
+      ctx.fillStyle = p.color;
+      ctx.fill();
+      ctx.strokeStyle = '#0f172a';
+      ctx.lineWidth = 0.9;
+      ctx.stroke();
+    }
+    if (p.label) {
+      ctx.font = 'bold 11px sans-serif';
+      ctx.fillStyle = '#f8fafc';
+      ctx.fillText(p.label, p.sx + rad + 3, p.sy + 4);
+    }
+  }
+  captionEl.textContent = sc.caption + (sc.frames.length > 1 ? ('  |  ' + (fr.label || ('step ' + frameIdx))) : '');
+}
+
+function selectScene(idx) {
+  sceneIdx = idx;
+  frameIdx = 0;
+  stopPlay();
+  document.querySelectorAll('#tabs .tab-btn').forEach((b, i) => b.classList.toggle('active', i === idx));
+  const sc = SCENES[sceneIdx];
+  if (sc && sc.frames && sc.frames.length > 1) {
+    animWrap.classList.add('show');
+    frameSlider.max = String(sc.frames.length - 1);
+    frameSlider.value = '0';
+    frameLabel.textContent = sc.frames[0].label || 't=0';
+  } else {
+    animWrap.classList.remove('show');
+  }
+  render();
+}
+
+function stopPlay() {
+  playing = false;
+  playBtn.textContent = 'Play';
+  if (playTimer) { clearInterval(playTimer); playTimer = null; }
+}
+
+playBtn.addEventListener('click', () => {
+  const sc = SCENES[sceneIdx];
+  if (!sc || sc.frames.length <= 1) return;
+  if (playing) { stopPlay(); return; }
+  playing = true;
+  playBtn.textContent = 'Pause';
+  playTimer = setInterval(() => {
+    frameIdx = (frameIdx + 1) % sc.frames.length;
+    frameSlider.value = String(frameIdx);
+    frameLabel.textContent = sc.frames[frameIdx].label || ('t=' + frameIdx);
+    render();
+  }, 650);
+});
+
+frameSlider.addEventListener('input', () => {
+  stopPlay();
+  frameIdx = parseInt(frameSlider.value, 10) || 0;
+  const sc = SCENES[sceneIdx];
+  frameLabel.textContent = (sc.frames[frameIdx] && sc.frames[frameIdx].label) || ('t=' + frameIdx);
+  render();
+});
+
+SCENES.forEach((sc, i) => {
+  const btn = document.createElement('button');
+  btn.className = 'tab-btn' + (i === 0 ? ' active' : '');
+  btn.textContent = sc.name;
+  btn.addEventListener('click', () => selectScene(i));
+  tabsEl.appendChild(btn);
+});
+
+cv.addEventListener('mousedown', e => { dragging = true; lastX = e.clientX; lastY = e.clientY; });
+window.addEventListener('mouseup', () => { dragging = false; });
+window.addEventListener('mousemove', e => {
+  if (dragging) {
+    yaw += (e.clientX - lastX) * 0.01;
+    pitch = Math.max(-1.45, Math.min(1.45, pitch + (e.clientY - lastY) * 0.01));
+    lastX = e.clientX; lastY = e.clientY;
+    render();
+    return;
+  }
+  const rect = cv.getBoundingClientRect();
+  const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+  let hit = null, bestD = 14;
+  for (let i = projectedPts.length - 1; i >= 0; i--) {
+    const p = projectedPts[i];
+    const d = Math.hypot(p.sx - mx, p.sy - my);
+    if (d < bestD) { bestD = d; hit = p; }
+  }
+  if (hit && hit.tooltip) {
+    tipEl.style.display = 'block';
+    tipEl.style.left = Math.min(rect.width - 220, mx + 12) + 'px';
+    tipEl.style.top = Math.max(8, my - 28) + 'px';
+    tipEl.textContent = hit.tooltip;
+  } else {
+    tipEl.style.display = 'none';
+  }
+});
+cv.addEventListener('wheel', e => {
+  e.preventDefault();
+  zoom = Math.max(0.45, Math.min(2.6, zoom * (e.deltaY > 0 ? 0.92 : 1.09)));
+  render();
+}, { passive: false });
+cv.addEventListener('dblclick', () => { yaw = 0.65; pitch = 0.42; zoom = 1.0; render(); });
+window.addEventListener('resize', resize);
+selectScene(0);
+resize();
+</script>
+</body>
+</html>
