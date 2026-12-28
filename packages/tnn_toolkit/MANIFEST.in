@@ -1,0 +1,10 @@
+include README.md
+include LICENSE
+include AGENTS.md
+include llms.txt
+include src/tnn_toolkit/py.typed
+include src/tnn_toolkit/AGENTS.md
+include src/tnn_toolkit/llms.txt
+recursive-include examples *.py
+recursive-include tests *.py
+global-exclude __pycache__ *.py[cod] .pytest_cache

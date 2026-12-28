@@ -11,12 +11,17 @@ Lightweight, self-contained PyTorch toolkit exposing the empirically verified wh
 ## Installation
 
 ```bash
-# Editable offline install from this directory (zero network traffic when torch/numpy/setuptools are present)
-pip install --no-build-isolation --no-deps -e packages/tnn_toolkit
+# 1. Install from PyPI (recommended)
+pip install tnn-toolkit
+# Optional extras (HuggingFace / pytest)
+pip install "tnn-toolkit[hf]"
+pip install "tnn-toolkit[dev]"
 
-# Standard install with optional dev / HuggingFace extras
-pip install -e "packages/tnn_toolkit[dev]"
-pip install -e "packages/tnn_toolkit[hf]"
+# 2. Or install directly from GitHub subdirectory
+pip install "git+https://github.com/hafufu-stack/Translate-Neural-Network.git#subdirectory=packages/tnn_toolkit"
+
+# 3. Local editable offline install from a cloned repository
+python -m pip install --no-build-isolation --no-deps -e "packages/tnn_toolkit[dev]"
 ```
 
 Verify installation via CLI:

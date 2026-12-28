@@ -44,7 +44,8 @@ dev = ["pytest>=7.4"]
 
 [project.urls]
 Homepage = "https://github.com/hafufu-stack/Translate-Neural-Network"
-Monograph = "https://doi.org/10.5281/zenodo.25128516"
+Repository = "https://github.com/hafufu-stack/Translate-Neural-Network/tree/main/packages/tnn_toolkit"
+Paper = "https://doi.org/10.5281/zenodo.25128516"
 
 [project.scripts]
 tnn-toolkit = "tnn_toolkit._cli:main"
@@ -53,7 +54,7 @@ tnn-toolkit = "tnn_toolkit._cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-tnn_toolkit = ["py.typed"]
+tnn_toolkit = ["py.typed", "AGENTS.md", "llms.txt"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

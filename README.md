@@ -114,7 +114,14 @@ To let both human researchers and AI coding agents use the verified Version 8 te
 ### Install, Run Offline Tests, and AI-Agent Introspection
 
 ```bash
-# Editable install (offline-safe when torch/numpy/setuptools are installed)
+# 1. Install from PyPI (recommended)
+pip install tnn-toolkit
+# Optional extras: pip install "tnn-toolkit[hf]"  /  pip install "tnn-toolkit[dev]"
+
+# 2. Or install directly from this GitHub repository subdirectory
+pip install "git+https://github.com/hafufu-stack/Translate-Neural-Network.git#subdirectory=packages/tnn_toolkit"
+
+# 3. Local editable install (offline-safe when torch/numpy/setuptools are installed)
 python -m pip install --no-build-isolation --no-deps -e "packages/tnn_toolkit[dev]"
 
 # Run full offline CPU pytest suite (14 tests, ~14s) and minimal demos
