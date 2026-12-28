@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tnn-toolkit"
-version = "0.8.0"
+version = "0.8.1"
 description = "Verified white-box morphological neural circuits (GeoNet), SHA-256 reversible BFP16 weight ledgers, frozen-model Exact-Delta rescue, and hardware fault shields from TNN Monograph v8."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -46,6 +46,7 @@ dev = ["pytest>=7.4"]
 Homepage = "https://github.com/hafufu-stack/Translate-Neural-Network"
 Repository = "https://github.com/hafufu-stack/Translate-Neural-Network/tree/main/packages/tnn_toolkit"
 Paper = "https://doi.org/10.5281/zenodo.25128516"
+Agent-Spec = "https://github.com/hafufu-stack/Translate-Neural-Network/blob/main/packages/tnn_toolkit/AGENTS.md"
 
 [project.scripts]
 tnn-toolkit = "tnn_toolkit._cli:main"

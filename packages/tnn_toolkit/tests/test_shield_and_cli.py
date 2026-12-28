@@ -116,3 +116,5 @@ def test_manifest_and_cli_info_json() -> None:
     cli_json = json.loads(proc.stdout)
     assert cli_json["version"] == tnn_toolkit.__version__
     assert cli_json["modules"].keys() == spec["modules"].keys()
+    assert tnn_toolkit.__version__ == "0.8.1"
+    assert spec["monograph_doi"] == "https://doi.org/10.5281/zenodo.25128516"

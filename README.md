@@ -8,7 +8,8 @@
 [![Sponsor](https://img.shields.io/badge/GitHub-Sponsors-ea4aaa.svg)](https://github.com/sponsors/hafufu-stack)
 
 - **Paper (Zenodo, latest version / Concept DOI):** [https://doi.org/10.5281/zenodo.25128516](https://doi.org/10.5281/zenodo.25128516) (`Translate_Neural_Network_v8.pdf`, Version 8 — Parts I–XIX + Post-Audit Settlement, 86 controlled multi-seed experiments)
-- **Reusable Python Toolkit (`tnn-toolkit`, v0.8.0):** [`packages/tnn_toolkit/`](packages/tnn_toolkit/README.md) — standalone PyTorch library & CLI (`torch>=2.1`, `numpy`) with AI-agent specs ([`AGENTS.md`](packages/tnn_toolkit/AGENTS.md), [`llms.txt`](packages/tnn_toolkit/llms.txt))
+- **Reusable Python Toolkit (`tnn-toolkit`, v0.8.1 on PyPI):** [`packages/tnn_toolkit/`](packages/tnn_toolkit/README.md) — standalone PyTorch library & CLI (`pip install tnn-toolkit`, `torch>=2.1`, `numpy`)
+- **AI-Agent Specs (Two-Tier):** Root [`AGENTS.md`](AGENTS.md) / [`llms.txt`](llms.txt) + package-level [`packages/tnn_toolkit/AGENTS.md`](packages/tnn_toolkit/AGENTS.md) / [`llms.txt`](packages/tnn_toolkit/llms.txt)
 - **Author's Project Note (Japanese / note.com):** [新しいニューラルネットワーク（TNN：Translate Neural Network）を製作開始](https://note.com/cell_activation/n/n3cfcf73ffe71)
 - **Author:** Hiroto Funasaki (Independent Researcher, Japan)
 - **ORCID:** [0009-0004-2517-0177](https://orcid.org/0009-0004-2517-0177)
@@ -111,30 +112,34 @@ To let both human researchers and AI coding agents use the verified Version 8 te
 | **`tnn_toolkit.rescue`** | `diagnose_layer_deficits`, `ExactDeltaHook`, `ContinuousDepthProbe` | Model-agnostic PyTorch/HF layer hooks for 4-type deficit diagnosis, donor-free Type-2 self-rescue with clean-calibrated `HGv4DomainGate`, and gradient-based continuous-depth / causal wormhole search along $z \in [0, L-1]$. |
 | **`tnn_toolkit.shield`** | `LiquidRepairGuard`, `BFP16MemoryShield` | Zero-parameter clean-calibrated `HGv4` Ridge neighbor imputation + Do-No-Harm gate (enforcing the `Exp 86C` history-shift ordering invariant via assertion; positive margin strictly on `Stealth50`), plus `Block256` `BFP16-TMR+MSB4` SRAM SEU & `MCU-2`/`MCU-4` burst protection (`+3.71%` overhead, 0 NaN/Inf). |
 
-### Install, Run Offline Tests, and AI-Agent Introspection
+### 3-Step Quickstart (PyPI, CLI Introspection & CPU Demo)
 
 ```bash
-# 1. Install from PyPI (recommended)
+# Step 1: Install from PyPI (recommended)
 pip install tnn-toolkit
 # Optional extras: pip install "tnn-toolkit[hf]"  /  pip install "tnn-toolkit[dev]"
 
-# 2. Or install directly from this GitHub repository subdirectory
-pip install "git+https://github.com/hafufu-stack/Translate-Neural-Network.git#subdirectory=packages/tnn_toolkit"
-
-# 3. Local editable install (offline-safe when torch/numpy/setuptools are installed)
-python -m pip install --no-build-isolation --no-deps -e "packages/tnn_toolkit[dev]"
-
-# Run full offline CPU pytest suite (14 tests, ~14s) and minimal demos
-python -m pytest packages/tnn_toolkit/tests
-python packages/tnn_toolkit/examples/01_geonet_whitebox_demo.py
-python packages/tnn_toolkit/examples/02_reversible_bfp16_ledger_demo.py
-python packages/tnn_toolkit/examples/03_type2_self_rescue_and_shield_demo.py
-
-# Single-command JSON API & Three-Boundary Law manifest for AI coding agents
+# Step 2: Inspect all 5 modules, API signatures & Three-Boundary Law as JSON
 python -m tnn_toolkit info --json
+
+# Step 3: Run the minimal CPU quickstart demo (~5s; prints JSON + exports offline 3D HTML)
+python packages/tnn_toolkit/examples/01_geonet_whitebox_demo.py
 ```
 
-See [`packages/tnn_toolkit/README.md`](packages/tnn_toolkit/README.md) for 5-line recipes, and [`packages/tnn_toolkit/AGENTS.md`](packages/tnn_toolkit/AGENTS.md) / [`packages/tnn_toolkit/llms.txt`](packages/tnn_toolkit/llms.txt) for concise AI-agent API and decision-tree specifications.
+Additional demos, GitHub/local install options, and offline test suite:
+
+```bash
+# Alternative install directly from this GitHub subdirectory or local clone
+pip install "git+https://github.com/hafufu-stack/Translate-Neural-Network.git#subdirectory=packages/tnn_toolkit"
+python -m pip install --no-build-isolation --no-deps -e "packages/tnn_toolkit[dev]"
+
+# Additional minimal demos & offline CPU pytest suite (14 tests, ~14s)
+python packages/tnn_toolkit/examples/02_reversible_bfp16_ledger_demo.py
+python packages/tnn_toolkit/examples/03_type2_self_rescue_and_shield_demo.py
+python -m pytest packages/tnn_toolkit/tests
+```
+
+See [`AGENTS.md`](AGENTS.md) / [`llms.txt`](llms.txt) for root-level agent guidance, [`packages/tnn_toolkit/README.md`](packages/tnn_toolkit/README.md) for 5-line recipes, and [`packages/tnn_toolkit/AGENTS.md`](packages/tnn_toolkit/AGENTS.md) / [`packages/tnn_toolkit/llms.txt`](packages/tnn_toolkit/llms.txt) for complete package API specifications.
 
 ---
 
@@ -144,13 +149,14 @@ See [`packages/tnn_toolkit/README.md`](packages/tnn_toolkit/README.md) for 5-lin
 Translate-Neural-Network/
 ├── LICENSE
 ├── README.md
+├── AGENTS.md & llms.txt                          # Tier-1 root agent overview, PyPI quickstart & negative constraints
 ├── packages/
-│   └── tnn_toolkit/                              # Standalone pip-installable PyTorch toolkit (v0.8.0) for humans & AI agents
+│   └── tnn_toolkit/                              # Standalone pip-installable PyTorch toolkit (v0.8.1 on PyPI)
 │       ├── pyproject.toml                        # Core deps: torch>=2.1, numpy; optional [hf], [dev]
 │       ├── README.md                             # Human quickstart, 5-line recipes & V8 mapping
-│       ├── AGENTS.md & llms.txt                  # Compact AI-agent API reference & Three-Boundary decision tree
+│       ├── AGENTS.md & llms.txt                  # Tier-2 package API reference & Three-Boundary decision tree
 │       ├── src/tnn_toolkit/                      # py.typed modules: sanity, geonet, ledger, rescue, shield, manifest & CLI
-│       ├── examples/                             # 3 immediately runnable minimal demo scripts
+│       ├── examples/                             # 3 immediately runnable minimal CPU demo scripts
 │       └── tests/                                # Offline CPU-only pytest suite (14 tests)
 ├── theory/
 │   └── THEORY.md                                 # Foundational SET theoretical framework

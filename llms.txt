@@ -1,0 +1,24 @@
+# Translate Neural Network (TNN) & tnn-toolkit
+
+> Research repository for Translate Neural Networks (TNN Monograph Version 8, 19 Parts, 86 controlled experiments; Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25128516) and its standalone PyPI package `tnn-toolkit` (v0.8.1) for 3D morphological neural networks, GeoNet causal white-box interpretability, SHA-256 reversible BFP16 weight ledgers, frozen-model Exact-Delta rescue, and hardware fault shields.
+
+## Quickstart (PyPI Package & Self-Describing CLI)
+- Install: `pip install tnn-toolkit` (core deps: `torch>=2.1`, `numpy>=1.24`)
+- Agent JSON manifest (CLI): `python -m tnn_toolkit info --json`
+- Agent JSON manifest (Python): `import tnn_toolkit; tnn_toolkit.manifest()`
+- CPU Quickstart Demo (~5s, JSON + offline 3D HTML): `python packages/tnn_toolkit/examples/01_geonet_whitebox_demo.py`
+
+## Applicability & Negative Constraints (Three-Boundary Law)
+- USE `tnn_toolkit.sanity` on every benchmark (Gate 1 input-blind/periodic mean + unsolved separation, Gate 2 zero-intervention identity, Gate 3 control solvability).
+- USE `tnn_toolkit.geonet` for distance-only white-box interpretability (zero `q^T k`, single shared `GRUCell`, `box`/`sphere`/`periodic` boundaries), Voronoi pathway ablation, and counterfactual 3D trajectory patching. Do NOT rely on Moran's I as primary evidence (~40% FP on shared controls).
+- USE `tnn_toolkit.ledger.BFP16LinearLedger` for zero-hook GEMM patch baking with 0.0000% arbitrary-order SHA-256 rollback. Do NOT use ungated always-on baking when general-prose PPL must stay unchanged (use `rescue.ExactDeltaHook` + `HGv4DomainGate`).
+- USE `tnn_toolkit.rescue` for 4-type layer deficit diagnosis, donor-free Type-2 self-rescue, and continuous-depth/wormhole search `z in [0, L-1]` (`ContinuousDepthProbe`). On fixed-layer single-anchor latent relay, linear Procrustes matches or slightly leads 3D maps.
+- USE `tnn_toolkit.shield` for clean-calibrated `LiquidRepairGuard (HGv4)` on in-range `Stealth50` faults (Do-No-Harm parity on intact/unseen faults; Exp 86C shift-order guard) and `BFP16MemoryShield` (`+3.71%` SRAM SEU + `MCU-2`/`MCU-4` burst resilience, 0 NaN/Inf).
+- DO NOT add artificial 2D/3D spatial coordinates on global inputs, discrete fixed-index ports, periodic wide-area blackouts (benchmark training `DoW x ToD` mean first), or fixed-layer LLM routing.
+
+## Tier-2 Package Specs & Repository Pointers
+- Package detailed agent spec: `packages/tnn_toolkit/AGENTS.md` (https://github.com/hafufu-stack/Translate-Neural-Network/blob/main/packages/tnn_toolkit/AGENTS.md)
+- Package compact llms.txt: `packages/tnn_toolkit/llms.txt` (https://github.com/hafufu-stack/Translate-Neural-Network/blob/main/packages/tnn_toolkit/llms.txt)
+- Package README & 5-line recipes: `packages/tnn_toolkit/README.md` (https://github.com/hafufu-stack/Translate-Neural-Network/blob/main/packages/tnn_toolkit/README.md)
+- Minimal demos: `packages/tnn_toolkit/examples/` (`01_geonet_whitebox_demo.py`, `02_reversible_bfp16_ledger_demo.py`, `03_type2_self_rescue_and_shield_demo.py`)
+- Full 86-experiment research codebase: `experiments/` (`exp01`–`exp86`), `src/` (`core/`, `tnn/`–`tnn_v19_v8_settlement/`), `results/`, `figures/`

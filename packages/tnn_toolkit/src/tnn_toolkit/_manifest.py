@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from typing import Any
 
-PACKAGE_VERSION: str = "0.8.0"
+PACKAGE_VERSION: str = "0.8.1"
 MONOGRAPH_VERSION: str = "Version 8 (86 experiments, Parts I-XIX + Exp 86 Post-Audit Settlement)"
 
 

@@ -1,6 +1,6 @@
 # tnn-toolkit Agent Specification (`AGENTS.md`)
 
-Single-file reference for AI coding agents using `tnn_toolkit` (v0.8.0, TNN Monograph v8).
+Single-file reference for AI coding agents using `tnn_toolkit` (v0.8.1, TNN Monograph v8).
 Run `python -m tnn_toolkit info --json` or `tnn_toolkit.manifest()` for runtime JSON discovery.
 Core dependencies: `torch>=2.1`, `numpy>=1.24` (CPU/GPU, 100% offline). All report objects inherit `SerializableReport` (`.to_dict()`, `.to_json()`).
 

@@ -1,4 +1,4 @@
-# tnn-toolkit (v0.8.0)
+# tnn-toolkit (v0.8.1)
 
 > Self-contained PyTorch toolkit (`torch>=2.1`, `numpy>=1.24`) implementing the verified white-box morphological circuits, SHA-256 reversible BFP16 weight ledgers, frozen-model Exact-Delta rescue/depth probes, and hardware fault shields from TNN Monograph Version 8 (DOI: 10.5281/zenodo.25128516).
 
