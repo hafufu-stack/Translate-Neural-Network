@@ -48,11 +48,14 @@ Thumbs.db
 .venv/
 secrets/
 
-# Experiment runners (personal orchestration)
+# Experiment runners (ignore scratch runners at repo root only; scripts/workflows/ is tracked)
 runner*.py
-workflow*.py
+/workflow*.py
 beep.py
 experiment_control.csv
 
-# External reference review scripts/artifacts
-sonnet_geonet/
+# sonnet_geonet: コード(.py)と統合レポート(.md/.jsonl/summary*.json)は追跡し、重み・中間キャッシュのみ除外
+sonnet_geonet/**/__pycache__/
+sonnet_geonet/**/*.pt
+sonnet_geonet/**/runs_*/
+sonnet_geonet/**/ckpts_*/

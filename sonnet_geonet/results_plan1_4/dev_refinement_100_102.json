@@ -1,0 +1,383 @@
+{
+  "P1a_w015_r22": {
+    "cfg": {
+      "lam_wire": 0.15,
+      "wire_ramped": true,
+      "lam_ent": 0.0,
+      "r_out": 2.2,
+      "lam_out_repel": 1.0
+    },
+    "min_acc_min": 1.0,
+    "vor_mean": 0.9454286893208822,
+    "vor_min": 0.894684910774231,
+    "allp_mean": 0.9803954362869263,
+    "kerkm_mean": 0.7901308337847391,
+    "kerkm_ov": 0.6180333333333333,
+    "kerkm_ari": 0.2814,
+    "rowkm_mean": 0.7901308337847391,
+    "records": [
+      {
+        "candidate": "P1a_w015_r22",
+        "seed": 100,
+        "min_acc": 1.0,
+        "vor_macro": 0.894684910774231,
+        "vor_joint": [
+          0.8551810383796692,
+          0.8288736939430237,
+          1.0
+        ],
+        "allp_macro": 0.9995851516723633,
+        "p4": {
+          "cka_rowkm": {
+            "macro": 1.0,
+            "ov_vor": 0.5833,
+            "ari_vor": 0.1308
+          },
+          "cka_kernel_km": {
+            "macro": 1.0,
+            "ov_vor": 0.5833,
+            "ari_vor": 0.1507
+          },
+          "cka_spec": {
+            "macro": 1.0,
+            "ov_vor": 0.6042,
+            "ari_vor": 0.1679
+          }
+        },
+        "in_to_C": [
+          0.0287,
+          0.0287,
+          0.0279,
+          0.0279
+        ],
+        "low_var": 0
+      },
+      {
+        "candidate": "P1a_w015_r22",
+        "seed": 101,
+        "min_acc": 1.0,
+        "vor_macro": 0.9997915426890055,
+        "vor_joint": [
+          0.9993746280670166,
+          1.0,
+          1.0
+        ],
+        "allp_macro": 0.9997915426890055,
+        "p4": {
+          "cka_rowkm": {
+            "macro": 0.3706074158350627,
+            "ov_vor": 0.6875,
+            "ari_vor": 0.5411
+          },
+          "cka_kernel_km": {
+            "macro": 0.3706074158350627,
+            "ov_vor": 0.6875,
+            "ari_vor": 0.5411
+          },
+          "cka_spec": {
+            "macro": 0.3706074158350627,
+            "ov_vor": 0.6875,
+            "ari_vor": 0.5607
+          }
+        },
+        "in_to_C": [
+          0.0045,
+          0.0045,
+          0.0002,
+          0.0002
+        ],
+        "low_var": 11
+      },
+      {
+        "candidate": "P1a_w015_r22",
+        "seed": 102,
+        "min_acc": 1.0,
+        "vor_macro": 0.94180961449941,
+        "vor_joint": [
+          0.8304319977760315,
+          0.9949968457221985,
+          1.0
+        ],
+        "allp_macro": 0.94180961449941,
+        "p4": {
+          "cka_rowkm": {
+            "macro": 0.9997850855191549,
+            "ov_vor": 0.5833,
+            "ari_vor": 0.1524
+          },
+          "cka_kernel_km": {
+            "macro": 0.9997850855191549,
+            "ov_vor": 0.5833,
+            "ari_vor": 0.1524
+          },
+          "cka_spec": {
+            "macro": 0.9993552565574646,
+            "ov_vor": 0.6458,
+            "ari_vor": 0.2123
+          }
+        },
+        "in_to_C": [
+          0.009,
+          0.0091,
+          0.0046,
+          0.0047
+        ],
+        "low_var": 1
+      }
+    ]
+  },
+  "P1b_w020_r24": {
+    "cfg": {
+      "lam_wire": 0.2,
+      "wire_ramped": true,
+      "lam_ent": 0.0,
+      "r_out": 2.4,
+      "lam_out_repel": 1.0
+    },
+    "min_acc_min": 1.0,
+    "vor_mean": 0.9303000701798333,
+    "vor_min": 0.8313643336296082,
+    "allp_mean": 0.9710844490263199,
+    "kerkm_mean": 0.9875413775444031,
+    "kerkm_ov": 0.6805666666666667,
+    "kerkm_ari": 0.2957666666666667,
+    "rowkm_mean": 0.9876130157046847,
+    "records": [
+      {
+        "candidate": "P1b_w020_r24",
+        "seed": 100,
+        "min_acc": 1.0,
+        "vor_macro": 0.8313643336296082,
+        "vor_joint": [
+          0.8014981150627136,
+          0.6925948858261108,
+          1.0
+        ],
+        "allp_macro": 0.9522130688031515,
+        "p4": {
+          "cka_rowkm": {
+            "macro": 1.0,
+            "ov_vor": 0.6042,
+            "ari_vor": 0.1619
+          },
+          "cka_kernel_km": {
+            "macro": 1.0,
+            "ov_vor": 0.6042,
+            "ari_vor": 0.1619
+          },
+          "cka_spec": {
+            "macro": 1.0,
+            "ov_vor": 0.6042,
+            "ari_vor": 0.1498
+          }
+        },
+        "in_to_C": [
+          0.0192,
+          0.0198,
+          0.0236,
+          0.0237
+        ],
+        "low_var": 0
+      },
+      {
+        "candidate": "P1b_w020_r24",
+        "seed": 101,
+        "min_acc": 1.0,
+        "vor_macro": 1.0,
+        "vor_joint": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "allp_macro": 1.0,
+        "p4": {
+          "cka_rowkm": {
+            "macro": 1.0,
+            "ov_vor": 0.75,
+            "ari_vor": 0.4743
+          },
+          "cka_kernel_km": {
+            "macro": 1.0,
+            "ov_vor": 0.75,
+            "ari_vor": 0.4491
+          },
+          "cka_spec": {
+            "macro": 1.0,
+            "ov_vor": 0.7292,
+            "ari_vor": 0.4141
+          }
+        },
+        "in_to_C": [
+          0.0,
+          0.0,
+          0.0037,
+          0.0037
+        ],
+        "low_var": 0
+      },
+      {
+        "candidate": "P1b_w020_r24",
+        "seed": 102,
+        "min_acc": 1.0,
+        "vor_macro": 0.9595358769098917,
+        "vor_joint": [
+          0.8936170339584351,
+          0.9849905967712402,
+          1.0
+        ],
+        "allp_macro": 0.9610402782758077,
+        "p4": {
+          "cka_rowkm": {
+            "macro": 0.9628390471140543,
+            "ov_vor": 0.7083,
+            "ari_vor": 0.3183
+          },
+          "cka_kernel_km": {
+            "macro": 0.9626241326332092,
+            "ov_vor": 0.6875,
+            "ari_vor": 0.2763
+          },
+          "cka_spec": {
+            "macro": 0.9615495403607687,
+            "ov_vor": 0.6875,
+            "ari_vor": 0.27
+          }
+        },
+        "in_to_C": [
+          0.0023,
+          0.0023,
+          0.0049,
+          0.005
+        ],
+        "low_var": 1
+      }
+    ]
+  },
+  "P1c_w030_r22": {
+    "cfg": {
+      "lam_wire": 0.3,
+      "wire_ramped": true,
+      "lam_ent": 0.0,
+      "r_out": 2.2,
+      "lam_out_repel": 1.0
+    },
+    "min_acc_min": 1.0,
+    "vor_mean": 0.7763596226771673,
+    "vor_min": 0.39677633345127106,
+    "allp_mean": 0.9761857390403748,
+    "kerkm_mean": 0.7917639944288465,
+    "kerkm_ov": 0.5972000000000001,
+    "kerkm_ari": 0.2155,
+    "rowkm_mean": 0.9918332232369317,
+    "records": [
+      {
+        "candidate": "P1c_w030_r22",
+        "seed": 100,
+        "min_acc": 1.0,
+        "vor_macro": 0.39677633345127106,
+        "vor_joint": [
+          0.19475655257701874,
+          0.0,
+          0.9955724477767944
+        ],
+        "allp_macro": 0.9962546825408936,
+        "p4": {
+          "cka_rowkm": {
+            "macro": 1.0,
+            "ov_vor": 0.5208,
+            "ari_vor": 0.0473
+          },
+          "cka_kernel_km": {
+            "macro": 1.0,
+            "ov_vor": 0.5208,
+            "ari_vor": 0.0473
+          },
+          "cka_spec": {
+            "macro": 1.0,
+            "ov_vor": 0.5,
+            "ari_vor": 0.027
+          }
+        },
+        "in_to_C": [
+          0.0059,
+          0.0058,
+          0.0126,
+          0.0126
+        ],
+        "low_var": 0
+      },
+      {
+        "candidate": "P1c_w030_r22",
+        "seed": 101,
+        "min_acc": 1.0,
+        "vor_macro": 1.0,
+        "vor_joint": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "allp_macro": 1.0,
+        "p4": {
+          "cka_rowkm": {
+            "macro": 1.0,
+            "ov_vor": 0.625,
+            "ari_vor": 0.4045
+          },
+          "cka_kernel_km": {
+            "macro": 0.39979231357574463,
+            "ov_vor": 0.6458,
+            "ari_vor": 0.4074
+          },
+          "cka_spec": {
+            "macro": 0.39979231357574463,
+            "ov_vor": 0.6042,
+            "ari_vor": 0.3052
+          }
+        },
+        "in_to_C": [
+          0.0,
+          0.0,
+          0.0002,
+          0.0002
+        ],
+        "low_var": 21
+      },
+      {
+        "candidate": "P1c_w030_r22",
+        "seed": 102,
+        "min_acc": 1.0,
+        "vor_macro": 0.9323025345802307,
+        "vor_joint": [
+          0.9219858050346375,
+          0.8749217987060547,
+          1.0
+        ],
+        "allp_macro": 0.9323025345802307,
+        "p4": {
+          "cka_rowkm": {
+            "macro": 0.975499669710795,
+            "ov_vor": 0.6458,
+            "ari_vor": 0.2168
+          },
+          "cka_kernel_km": {
+            "macro": 0.975499669710795,
+            "ov_vor": 0.625,
+            "ari_vor": 0.1918
+          },
+          "cka_spec": {
+            "macro": 0.975499669710795,
+            "ov_vor": 0.6667,
+            "ari_vor": 0.2367
+          }
+        },
+        "in_to_C": [
+          0.0022,
+          0.0022,
+          0.0057,
+          0.0057
+        ],
+        "low_var": 10
+      }
+    ]
+  }
+}

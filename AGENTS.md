@@ -1,16 +1,16 @@
 # Translate Neural Network (TNN) & `tnn-toolkit` — Repository Agent Guide
 
 Root-level navigation and constraint specification for AI coding agents inspecting
-`https://github.com/hafufu-stack/Translate-Neural-Network` (TNN Monograph Version 8,
+`https://github.com/hafufu-stack/Translate-Neural-Network` (TNN Monograph Version 9,
 Zenodo Concept DOI: `https://doi.org/10.5281/zenodo.25128516`).
 
 ---
 
 ## 1. Research Overview
 
-This repository investigates **liquid-metal-inspired morphological computing** across **19 Parts and 86 controlled multi-seed experiments** (Parts I–XIX + Exp 86 Post-Audit Settlement):
-- **3D Morphological Neural Networks (`TNN-I` through `TNN-XIX`)**: Learnable 3D element translation, anisotropic 1/4/8-cell morphing, continuous inertia spectra, polychronous conduction delays, delay-phase / Bloch-spinor interference, inertial-asymmetry mitosis, and 3D Morton NVMe SSD paging.
-- **`GeoNet` Distance-Only Causal White-Box Circuits (Part XIX, Exp 82–85)**: Strictly distance-coupled 3D networks with zero content-based attention (`q^T k`) and a single shared `GRUCell`, enabling pure-3D double/triple dissociation (`DDI`), Voronoi confluence bridge ablation, and inference-time counterfactual 3D trajectory patching.
+This repository investigates **liquid-metal-inspired morphological computing** across **20 Parts and 91 controlled multi-seed experiments** (Parts I–XX + Exp 86 Post-Audit Settlement):
+- **3D Morphological Neural Networks (`TNN-I` through `TNN-XX`)**: Learnable 3D element translation, anisotropic 1/4/8-cell morphing, continuous inertia spectra, polychronous conduction delays, delay-phase / Bloch-spinor interference, inertial-asymmetry mitosis, and 3D Morton NVMe SSD paging.
+- **`GeoNet` Distance-Only Causal White-Box Circuits & Developmental Modular Grafting (Parts XIX–XX, Exp 82–85 & 87–91)**: Strictly distance-coupled 3D networks with zero content-based attention (`q^T k`) and a single shared `GRUCell`, enabling pure-3D double/triple dissociation (`DDI`), Voronoi confluence bridge ablation, counterfactual 3D trajectory patching, unidirectional `SE(3)` post-hoc specialist grafting (`39p`), `Socket-5D` compositional bottlenecks, unmasked 6-specialist cortical sheet coexistence, $O(1)$ 2D grid clutter rejection under online stochastic distractors, and unit-ball confined hard 1-port dynamic switchboards (`sonnet_geonet/`).
 - **Fault-Tolerant Computing & Reversible Weight Baking (Parts XIII–XVIII, Exp 57–81)**: Non-destructive `LiquidRepairGuard (HGv4)`, `Block256` `BFP16-TMR+MSB4` SRAM SEU/MCU burst protection, frozen-model 4-type deficit diagnosis / donor-free Type-2 `Exact-Delta` self-rescue, continuous-depth migration along `z in [0, L-1]`, and algebraic `0.0000%`-corruption `SHA-256` reversible `BFP16-Int16` weight ledgers.
 
 ---
@@ -66,8 +66,9 @@ spec = tnn_toolkit.manifest()
   - [`packages/tnn_toolkit/examples/01_geonet_whitebox_demo.py`](packages/tnn_toolkit/examples/01_geonet_whitebox_demo.py)
   - [`packages/tnn_toolkit/examples/02_reversible_bfp16_ledger_demo.py`](packages/tnn_toolkit/examples/02_reversible_bfp16_ledger_demo.py)
   - [`packages/tnn_toolkit/examples/03_type2_self_rescue_and_shield_demo.py`](packages/tnn_toolkit/examples/03_type2_self_rescue_and_shield_demo.py)
-- **Research Codebase & Audited Logs (86 Experiments)**:
-  - `experiments/`: All 86 reproducible experiment scripts (`exp01`–`exp86`)
+- **Research Codebase & Audited Logs (91 Experiments)**:
+  - `experiments/`: Parts I–XIX + Exp 86 reproducible experiment scripts (`exp01`–`exp86`)
+  - `sonnet_geonet/`: Part XX (`TNN-XX`, `Exp 87–91`) deterministic CPU modular grafting, `Socket-5D`, cortical sheet/grid, and `SwitchConfined` hard-plug switchboard scripts & `fsync` JSON/JSONL summaries (not yet bundled into PyPI `tnn-toolkit` `v0.8.1`)
   - `src/`: Per-part research implementations (`core/`, `tnn/` through `tnn_v19_v8_settlement/`)
   - `results/`: Audited multi-seed JSON logs and statistical master audits
-  - `figures/`: Multi-panel figures (`exp01`–`exp86`) and offline 3D GeoNet HTML viewers
+  - `figures/`: Multi-panel figures (`exp01`–`exp86`, `fig_v9_*`) and offline 3D GeoNet HTML viewers

@@ -1,6 +1,6 @@
 # Translate Neural Network (TNN) & tnn-toolkit
 
-> Research repository for Translate Neural Networks (TNN Monograph Version 8, 19 Parts, 86 controlled experiments; Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25128516) and its standalone PyPI package `tnn-toolkit` (v0.8.1) for 3D morphological neural networks, GeoNet causal white-box interpretability, SHA-256 reversible BFP16 weight ledgers, frozen-model Exact-Delta rescue, and hardware fault shields.
+> Research repository for Translate Neural Networks (TNN Monograph Version 9, 20 Parts, 91 controlled experiments; Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25128516) and its standalone PyPI package `tnn-toolkit` (v0.8.1) for 3D morphological neural networks, GeoNet causal white-box interpretability, SHA-256 reversible BFP16 weight ledgers, frozen-model Exact-Delta rescue, and hardware fault shields.
 
 ## Quickstart (PyPI Package & Self-Describing CLI)
 - Install: `pip install tnn-toolkit` (core deps: `torch>=2.1`, `numpy>=1.24`)
@@ -21,4 +21,5 @@
 - Package compact llms.txt: `packages/tnn_toolkit/llms.txt` (https://github.com/hafufu-stack/Translate-Neural-Network/blob/main/packages/tnn_toolkit/llms.txt)
 - Package README & 5-line recipes: `packages/tnn_toolkit/README.md` (https://github.com/hafufu-stack/Translate-Neural-Network/blob/main/packages/tnn_toolkit/README.md)
 - Minimal demos: `packages/tnn_toolkit/examples/` (`01_geonet_whitebox_demo.py`, `02_reversible_bfp16_ledger_demo.py`, `03_type2_self_rescue_and_shield_demo.py`)
-- Full 86-experiment research codebase: `experiments/` (`exp01`–`exp86`), `src/` (`core/`, `tnn/`–`tnn_v19_v8_settlement/`), `results/`, `figures/`
+- Part XX (`Exp 87–91`) CPU modular grafting, `Socket-5D`, cortical sheet/grid & `SwitchConfined` scripts (Boundary D; separate from PyPI `tnn-toolkit` v0.8.1): `sonnet_geonet/`
+- Parts I–XIX & `Exp 86` research codebase: `experiments/` (`exp01`–`exp86`), `src/` (`core/`, `tnn/`–`tnn_v19_v8_settlement/`), `results/`, `figures/`

@@ -1,0 +1,35 @@
+{
+  "overall_pass": true,
+  "v8_tex_sha256_verified": "274c675599e3fb0ce4aa05afa67c5ee09935d049b1608cd0a9a285f35d18ccce",
+  "v8_pdf_sha256_verified": "e3963b043216eb1bbebb6c519649ab058c419e9f125dfa21b6f81e95c7d99960",
+  "v8_zero_deleted_lines_verified": true,
+  "v9_date_verified": "December 30, 2026",
+  "n_numeric_json_checks_passed": 140,
+  "toolkit_verified": {
+    "name": "tnn-toolkit",
+    "version": "0.8.1",
+    "license": "MIT",
+    "public_modules": [
+      "geonet",
+      "ledger",
+      "rescue",
+      "sanity",
+      "shield"
+    ],
+    "referenced_attrs_in_tex": [
+      "geonet",
+      "ledger",
+      "manifest",
+      "rescue",
+      "sanity",
+      "shield"
+    ],
+    "honest_part20_non_bundling_disclosed": true
+  },
+  "n_graphics_verified": 89,
+  "n_citations_verified": 56,
+  "n_labels_verified": 218,
+  "n_refs_verified": 187,
+  "v9_bad_floats": 0,
+  "v9_hype_hits": 0
+}

@@ -1,0 +1,304 @@
+{
+  "regime": "baseline",
+  "seed": 114,
+  "elapsed_sec": 0.01,
+  "acc": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "min_acc": 1.0,
+  "solved_gate": true,
+  "voronoi": {
+    "joint": [
+      1.0,
+      0.9924337863922119,
+      1.0
+    ],
+    "macro": 0.9974779287974039,
+    "per_role": {
+      "A": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 0.0,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      },
+      "B": {
+        "joint": 0.9924337863922119,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 0.9924337863922119,
+        "outA_base": 1.0,
+        "outB_base": 0.0,
+        "outC_base": 0.0012610340490937233
+      },
+      "C": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 1.0,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      }
+    }
+  },
+  "allport": {
+    "joint": [
+      1.0,
+      0.9924337863922119,
+      1.0
+    ],
+    "macro": 0.9974779287974039,
+    "per_role": {
+      "A": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 0.0,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      },
+      "B": {
+        "joint": 0.9924337863922119,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 0.9924337863922119,
+        "outA_base": 1.0,
+        "outB_base": 0.0,
+        "outC_base": 0.0012610340490937233
+      },
+      "C": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 1.0,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      }
+    }
+  },
+  "func_cka_wkm": {
+    "joint": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "macro": 1.0,
+    "per_role": {
+      "A": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 0.0,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      },
+      "B": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 1.0,
+        "outB_base": 0.0,
+        "outC_base": 0.0
+      },
+      "C": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 1.0,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      }
+    }
+  },
+  "func_cka_rowkm": {
+    "joint": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "macro": 1.0,
+    "per_role": {
+      "A": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 0.0,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      },
+      "B": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 1.0,
+        "outB_base": 0.0,
+        "outC_base": 0.0
+      },
+      "C": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 1.0,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      }
+    }
+  },
+  "func_cka_spec": {
+    "joint": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "macro": 1.0,
+    "per_role": {
+      "A": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 0.0,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      },
+      "B": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 1.0,
+        "outB_base": 0.0,
+        "outC_base": 0.0
+      },
+      "C": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 1.0,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      }
+    }
+  },
+  "random": {
+    "joint": [
+      0.20846724808216094,
+      0.20611601769924165,
+      0.09795134419109672
+    ],
+    "macro": 0.17084486999083312
+  },
+  "sizes": {
+    "voronoi": [
+      20,
+      23,
+      5
+    ],
+    "allport": [
+      21,
+      22,
+      5
+    ],
+    "func_cka_wkm": [
+      20,
+      18,
+      10
+    ],
+    "func_cka_rowkm": [
+      20,
+      18,
+      10
+    ]
+  },
+  "n_active_elements": 48,
+  "node_var_min_med_max": [
+    0.01979,
+    0.14962,
+    0.4117
+  ],
+  "alignment": {
+    "func_cka_wkm": {
+      "overlap_vor_all": 0.8542,
+      "ari_vor_all": 0.7223,
+      "overlap_vor_active": 0.8542,
+      "ari_vor_active": 0.7223,
+      "overlap_allp_all": 0.8542,
+      "ari_allp_all": 0.7068,
+      "overlap_allp_active": 0.8542,
+      "ari_allp_active": 0.7068
+    },
+    "func_cka_rowkm": {
+      "overlap_vor_all": 0.8542,
+      "ari_vor_all": 0.7223,
+      "overlap_vor_active": 0.8542,
+      "ari_vor_active": 0.7223,
+      "overlap_allp_all": 0.8542,
+      "ari_allp_all": 0.7068,
+      "overlap_allp_active": 0.8542,
+      "ari_allp_active": 0.7068
+    },
+    "func_cka_spec": {
+      "overlap_vor_all": 0.7292,
+      "ari_vor_all": 0.5216,
+      "overlap_vor_active": 0.7292,
+      "ari_vor_active": 0.5216,
+      "overlap_allp_all": 0.7292,
+      "ari_allp_all": 0.498,
+      "overlap_allp_active": 0.7292,
+      "ari_allp_active": 0.498
+    }
+  },
+  "physics": {
+    "in_to_vorC_a1a2b1b2": [
+      0.0014,
+      0.0011,
+      0.0133,
+      0.0119
+    ],
+    "in_to_vorC_mean": 0.0069,
+    "in_to_vorC_max": 0.0133,
+    "d_out_min": 2.1945,
+    "d_out_AB_AC_BC": [
+      2.386,
+      2.24,
+      2.195
+    ],
+    "K_sum_per_N": 1.0505
+  },
+  "boundary": {
+    "voronoi": {
+      "A": [
+        0.7911768108606339,
+        0.9629070572555065
+      ],
+      "B": [
+        0.8198530375957489,
+        0.8810072988271713
+      ]
+    },
+    "allport": {
+      "A": [
+        0.7812859266996384,
+        0.9502089582383633
+      ],
+      "B": [
+        0.834443524479866,
+        0.8948861509561539
+      ]
+    }
+  }
+}

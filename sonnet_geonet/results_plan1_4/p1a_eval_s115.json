@@ -1,0 +1,304 @@
+{
+  "regime": "physics_p1a",
+  "seed": 115,
+  "elapsed_sec": 139.42,
+  "acc": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "min_acc": 1.0,
+  "solved_gate": true,
+  "voronoi": {
+    "joint": [
+      0.0,
+      1.0,
+      0.26488834619522095
+    ],
+    "macro": 0.4216294487317403,
+    "per_role": {
+      "A": {
+        "joint": 0.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 0.0,
+        "outA_base": 0.0,
+        "outB_base": 1.0,
+        "outC_base": 1.0
+      },
+      "B": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 1.0,
+        "outB_base": 0.0,
+        "outC_base": 0.0
+      },
+      "C": {
+        "joint": 0.26488834619522095,
+        "outA_want": 0.26488834619522095,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 0.26488834619522095,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      }
+    }
+  },
+  "allport": {
+    "joint": [
+      0.778553307056427,
+      1.0,
+      1.0
+    ],
+    "macro": 0.9261844356854757,
+    "per_role": {
+      "A": {
+        "joint": 0.778553307056427,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 0.778553307056427,
+        "outA_base": 0.0,
+        "outB_base": 1.0,
+        "outC_base": 0.06472080945968628
+      },
+      "B": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 1.0,
+        "outB_base": 0.0,
+        "outC_base": 0.0
+      },
+      "C": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 1.0,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      }
+    }
+  },
+  "func_cka_wkm": {
+    "joint": [
+      0.8153553009033203,
+      0.9987523555755615,
+      1.0
+    ],
+    "macro": 0.9380358854929606,
+    "per_role": {
+      "A": {
+        "joint": 0.8153553009033203,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 0.8153553009033203,
+        "outA_base": 0.0,
+        "outB_base": 1.0,
+        "outC_base": 0.05139593780040741
+      },
+      "B": {
+        "joint": 0.9987523555755615,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 0.9987523555755615,
+        "outA_base": 1.0,
+        "outB_base": 0.0,
+        "outC_base": 0.0
+      },
+      "C": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 1.0,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      }
+    }
+  },
+  "func_cka_rowkm": {
+    "joint": [
+      0.8153553009033203,
+      0.9987523555755615,
+      1.0
+    ],
+    "macro": 0.9380358854929606,
+    "per_role": {
+      "A": {
+        "joint": 0.8153553009033203,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 0.8153553009033203,
+        "outA_base": 0.0,
+        "outB_base": 1.0,
+        "outC_base": 0.05139593780040741
+      },
+      "B": {
+        "joint": 0.9987523555755615,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 0.9987523555755615,
+        "outA_base": 1.0,
+        "outB_base": 0.0,
+        "outC_base": 0.0
+      },
+      "C": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 1.0,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      }
+    }
+  },
+  "func_cka_spec": {
+    "joint": [
+      0.8153553009033203,
+      0.9987523555755615,
+      1.0
+    ],
+    "macro": 0.9380358854929606,
+    "per_role": {
+      "A": {
+        "joint": 0.8153553009033203,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 0.8153553009033203,
+        "outA_base": 0.0,
+        "outB_base": 1.0,
+        "outC_base": 0.05139593780040741
+      },
+      "B": {
+        "joint": 0.9987523555755615,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 0.9987523555755615,
+        "outA_base": 1.0,
+        "outB_base": 0.0,
+        "outC_base": 0.0
+      },
+      "C": {
+        "joint": 1.0,
+        "outA_want": 1.0,
+        "outB_want": 1.0,
+        "outC_want": 1.0,
+        "outA_base": 1.0,
+        "outB_base": 1.0,
+        "outC_base": 0.0
+      }
+    }
+  },
+  "random": {
+    "joint": [
+      0.19987309575080872,
+      0.2189020574092865,
+      0.35483870570315046
+    ],
+    "macro": 0.2578712862877486
+  },
+  "sizes": {
+    "voronoi": [
+      8,
+      16,
+      24
+    ],
+    "allport": [
+      19,
+      14,
+      15
+    ],
+    "func_cka_wkm": [
+      15,
+      25,
+      8
+    ],
+    "func_cka_rowkm": [
+      15,
+      25,
+      8
+    ]
+  },
+  "n_active_elements": 47,
+  "node_var_min_med_max": [
+    0.00905,
+    0.08612,
+    0.55552
+  ],
+  "alignment": {
+    "func_cka_wkm": {
+      "overlap_vor_all": 0.5417,
+      "ari_vor_all": 0.1364,
+      "overlap_vor_active": 0.5532,
+      "ari_vor_active": 0.1511,
+      "overlap_allp_all": 0.6667,
+      "ari_allp_all": 0.3787,
+      "overlap_allp_active": 0.6809,
+      "ari_allp_active": 0.3898
+    },
+    "func_cka_rowkm": {
+      "overlap_vor_all": 0.5417,
+      "ari_vor_all": 0.1364,
+      "overlap_vor_active": 0.5532,
+      "ari_vor_active": 0.1511,
+      "overlap_allp_all": 0.6667,
+      "ari_allp_all": 0.3787,
+      "overlap_allp_active": 0.6809,
+      "ari_allp_active": 0.3898
+    },
+    "func_cka_spec": {
+      "overlap_vor_all": 0.4792,
+      "ari_vor_all": 0.0907,
+      "overlap_vor_active": 0.4681,
+      "ari_vor_active": 0.0965,
+      "overlap_allp_all": 0.6667,
+      "ari_allp_all": 0.2983,
+      "overlap_allp_active": 0.6596,
+      "ari_allp_active": 0.3003
+    }
+  },
+  "physics": {
+    "in_to_vorC_a1a2b1b2": [
+      0.9931,
+      0.9931,
+      0.0011,
+      0.001
+    ],
+    "in_to_vorC_mean": 0.497,
+    "in_to_vorC_max": 0.9931,
+    "d_out_min": 2.1977,
+    "d_out_AB_AC_BC": [
+      4.0,
+      2.198,
+      3.575
+    ],
+    "K_sum_per_N": 1.8576
+  },
+  "boundary": {
+    "voronoi": {
+      "A": [
+        0.34699946641921997,
+        0.3834117650985718
+      ],
+      "B": [
+        0.7819144874811172,
+        0.9671632945537567
+      ]
+    },
+    "allport": {
+      "A": [
+        0.5960663855075836,
+        0.6463687717914581
+      ],
+      "B": [
+        0.7940584719181061,
+        0.983035309240222
+      ]
+    }
+  }
+}

@@ -1,0 +1,4894 @@
+{
+  "elapsed_sec": 66.12,
+  "zero_supervision_check": {
+    "func_cka_auto_macro": {
+      "n": 10,
+      "mean": 0.8455428223203245,
+      "sd": 0.203381509357355,
+      "median": 0.9596732755502064,
+      "min": 0.3981269696184124,
+      "max": 1.0
+    },
+    "func_cka_wkm_best6_macro": {
+      "n": 10,
+      "mean": 0.8455428223203245,
+      "sd": 0.203381509357355,
+      "median": 0.9596732755502064,
+      "min": 0.3981269696184124,
+      "max": 1.0
+    },
+    "exact_perm_matches": "10/10",
+    "wilcoxon_auto_vs_best6": {
+      "n": 10,
+      "n_pos": 0,
+      "n_neg": 0,
+      "n_zero": 10,
+      "delta_mean": 0.0,
+      "delta_sd": 0.0,
+      "statistic": 0.0,
+      "p_value": 1.0
+    },
+    "auto_by_role": {
+      "A": {
+        "n": 10,
+        "mean": 0.6942350269528106,
+        "sd": 0.4644605122072842,
+        "median": 0.9938096404075623,
+        "min": 0.0006309148157015443,
+        "max": 1.0
+      },
+      "B": {
+        "n": 10,
+        "mean": 0.8426425039768219,
+        "sd": 0.285190360451032,
+        "median": 0.9931675493717194,
+        "min": 0.19374999403953552,
+        "max": 1.0
+      },
+      "C": {
+        "n": 10,
+        "mean": 0.9997509360313416,
+        "sd": 0.0005250734575725502,
+        "median": 1.0,
+        "min": 0.9987531304359436,
+        "max": 1.0
+      }
+    },
+    "best6_by_role": {
+      "A": {
+        "n": 10,
+        "mean": 0.6942350269528106,
+        "sd": 0.4644605122072842,
+        "median": 0.9938096404075623,
+        "min": 0.0006309148157015443,
+        "max": 1.0
+      },
+      "B": {
+        "n": 10,
+        "mean": 0.8426425039768219,
+        "sd": 0.285190360451032,
+        "median": 0.9931675493717194,
+        "min": 0.19374999403953552,
+        "max": 1.0
+      },
+      "C": {
+        "n": 10,
+        "mean": 0.9997509360313416,
+        "sd": 0.0005250734575725502,
+        "median": 1.0,
+        "min": 0.9987531304359436,
+        "max": 1.0
+      }
+    }
+  },
+  "causal_cut_summary": {
+    "voronoi": {
+      "cut_all_delta_acc_C": {
+        "n": 10,
+        "mean": -0.25296,
+        "sd": 0.3117901972659037,
+        "median": -0.0784,
+        "min": -0.8016,
+        "max": 0.0
+      },
+      "rand_nonC_delta_acc_C": {
+        "n": 10,
+        "mean": -0.010336000000000001,
+        "sd": 0.025393410868876115,
+        "median": 0.0,
+        "min": -0.08096,
+        "max": 0.0
+      },
+      "wilcoxon_cut_all_vs_rand_dAccC": {
+        "n": 10,
+        "n_pos": 0,
+        "n_neg": 7,
+        "n_zero": 3,
+        "delta_mean": -0.242624,
+        "delta_sd": 0.30588290988546585,
+        "statistic": 0.0,
+        "p_value": 0.015625
+      },
+      "intact_macro_iia": {
+        "n": 10,
+        "mean": 0.8045659388260293,
+        "sd": 0.21349445635696276,
+        "median": 0.8426331281661987,
+        "min": 0.3493789432104677,
+        "max": 0.9974779287974039
+      },
+      "cut_all_macro_iia": {
+        "n": 10,
+        "mean": 0.7391979083418847,
+        "sd": 0.31285592911358007,
+        "median": 0.9090119699637095,
+        "min": 0.20333483318487802,
+        "max": 0.9974779287974039
+      },
+      "wilcoxon_cut_all_vs_intact_iia": {
+        "n": 10,
+        "n_pos": 5,
+        "n_neg": 4,
+        "n_zero": 1,
+        "delta_mean": -0.0653680304841449,
+        "delta_sd": 0.13509286309444749,
+        "statistic": 15.0,
+        "p_value": 0.42578125
+      },
+      "failed6_delta_acc_C": {
+        "n": 6,
+        "mean": -0.5061333333333333,
+        "sd": 0.22953318423850325,
+        "median": -0.5784,
+        "min": -0.736,
+        "max": -0.1024
+      },
+      "succeeded14_delta_acc_C": {
+        "n": 14,
+        "mean": -0.004342857142857143,
+        "sd": 0.010967764956082354,
+        "median": 0.0,
+        "min": -0.04,
+        "max": 0.0
+      },
+      "mwu_failed6_vs_succ14_dAccC": {
+        "n1": 6,
+        "n2": 14,
+        "mean1": -0.5061333333333333,
+        "mean2": -0.004342857142857143,
+        "statistic": 0.0,
+        "p_value": 0.0002533982486202917
+      },
+      "spearman_leak_vs_dropC": {
+        "rho": 0.8728256783314009,
+        "p_value": 5.162408479301391e-07,
+        "n": 20
+      },
+      "failed6_branches": [
+        {
+          "seed": 110,
+          "branch": "B",
+          "leak": 0.4193,
+          "intact_iia": 0.19962,
+          "cut_branch_iia": 0.59071,
+          "cut_all_iia": 0.59699,
+          "delta_acc_C": -0.3856,
+          "cut_acc_C": 0.6144000291824341,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 112,
+          "branch": "A",
+          "leak": 0.2606,
+          "intact_iia": 0.0025,
+          "cut_branch_iia": 0.42553,
+          "cut_all_iia": 0.44055,
+          "delta_acc_C": -0.5696,
+          "cut_acc_C": 0.430400013923645,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 117,
+          "branch": "A",
+          "leak": 0.3321,
+          "intact_iia": 0.01056,
+          "cut_branch_iia": 0.34224,
+          "cut_all_iia": 0.37081,
+          "delta_acc_C": -0.656,
+          "cut_acc_C": 0.3440000116825104,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 118,
+          "branch": "A",
+          "leak": 0.2163,
+          "intact_iia": 0.00126,
+          "cut_branch_iia": 0.26057,
+          "cut_all_iia": 0.21451,
+          "delta_acc_C": -0.736,
+          "cut_acc_C": 0.2639999985694885,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 118,
+          "branch": "B",
+          "leak": 0.2744,
+          "intact_iia": 0.04688,
+          "cut_branch_iia": 0.39625,
+          "cut_all_iia": 0.19375,
+          "delta_acc_C": -0.5872,
+          "cut_acc_C": 0.41280001401901245,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 119,
+          "branch": "A",
+          "leak": 0.2332,
+          "intact_iia": 0.43536,
+          "cut_branch_iia": 0.90875,
+          "cut_all_iia": 0.84221,
+          "delta_acc_C": -0.1024,
+          "cut_acc_C": 0.897599995136261,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        }
+      ],
+      "all20_branches": [
+        {
+          "seed": 110,
+          "branch": "A",
+          "leak": 0.0009,
+          "intact_iia": 0.99939,
+          "cut_branch_iia": 0.99939,
+          "cut_all_iia": 0.56915,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 110,
+          "branch": "B",
+          "leak": 0.4193,
+          "intact_iia": 0.19962,
+          "cut_branch_iia": 0.59071,
+          "cut_all_iia": 0.59699,
+          "delta_acc_C": -0.3856,
+          "cut_acc_C": 0.6144000291824341,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 111,
+          "branch": "A",
+          "leak": 0.0132,
+          "intact_iia": 0.99685,
+          "cut_branch_iia": 0.99685,
+          "cut_all_iia": 0.99685,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 111,
+          "branch": "B",
+          "leak": 0.0112,
+          "intact_iia": 0.9932,
+          "cut_branch_iia": 0.99258,
+          "cut_all_iia": 0.99382,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 112,
+          "branch": "A",
+          "leak": 0.2606,
+          "intact_iia": 0.0025,
+          "cut_branch_iia": 0.42553,
+          "cut_all_iia": 0.44055,
+          "delta_acc_C": -0.5696,
+          "cut_acc_C": 0.430400013923645,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 112,
+          "branch": "B",
+          "leak": 0.0214,
+          "intact_iia": 0.99313,
+          "cut_branch_iia": 1.0,
+          "cut_all_iia": 0.41448,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 113,
+          "branch": "A",
+          "leak": 0.0021,
+          "intact_iia": 1.0,
+          "cut_branch_iia": 1.0,
+          "cut_all_iia": 0.9938,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 113,
+          "branch": "B",
+          "leak": 0.0388,
+          "intact_iia": 0.97243,
+          "cut_branch_iia": 0.99624,
+          "cut_all_iia": 0.99687,
+          "delta_acc_C": -0.0032,
+          "cut_acc_C": 0.9968000054359436,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 114,
+          "branch": "A",
+          "leak": 0.0013,
+          "intact_iia": 1.0,
+          "cut_branch_iia": 1.0,
+          "cut_all_iia": 1.0,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 114,
+          "branch": "B",
+          "leak": 0.0126,
+          "intact_iia": 0.99243,
+          "cut_branch_iia": 0.99306,
+          "cut_all_iia": 0.99243,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 115,
+          "branch": "A",
+          "leak": 0.0138,
+          "intact_iia": 0.88198,
+          "cut_branch_iia": 0.97335,
+          "cut_all_iia": 0.97652,
+          "delta_acc_C": -0.0144,
+          "cut_acc_C": 0.9855999946594238,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 115,
+          "branch": "B",
+          "leak": 0.0042,
+          "intact_iia": 0.99938,
+          "cut_branch_iia": 1.0,
+          "cut_all_iia": 0.9713,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 116,
+          "branch": "A",
+          "leak": 0.016,
+          "intact_iia": 0.99876,
+          "cut_branch_iia": 1.0,
+          "cut_all_iia": 0.99444,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 116,
+          "branch": "B",
+          "leak": 0.0495,
+          "intact_iia": 0.86675,
+          "cut_branch_iia": 0.9944,
+          "cut_all_iia": 0.99875,
+          "delta_acc_C": -0.0032,
+          "cut_acc_C": 0.9968000054359436,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 117,
+          "branch": "A",
+          "leak": 0.3321,
+          "intact_iia": 0.01056,
+          "cut_branch_iia": 0.34224,
+          "cut_all_iia": 0.37081,
+          "delta_acc_C": -0.656,
+          "cut_acc_C": 0.3440000116825104,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 117,
+          "branch": "B",
+          "leak": 0.0137,
+          "intact_iia": 0.99937,
+          "cut_branch_iia": 0.99937,
+          "cut_all_iia": 0.33458,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 118,
+          "branch": "A",
+          "leak": 0.2163,
+          "intact_iia": 0.00126,
+          "cut_branch_iia": 0.26057,
+          "cut_all_iia": 0.21451,
+          "delta_acc_C": -0.736,
+          "cut_acc_C": 0.2639999985694885,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 118,
+          "branch": "B",
+          "leak": 0.2744,
+          "intact_iia": 0.04688,
+          "cut_branch_iia": 0.39625,
+          "cut_all_iia": 0.19375,
+          "delta_acc_C": -0.5872,
+          "cut_acc_C": 0.41280001401901245,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 119,
+          "branch": "A",
+          "leak": 0.2332,
+          "intact_iia": 0.43536,
+          "cut_branch_iia": 0.90875,
+          "cut_all_iia": 0.84221,
+          "delta_acc_C": -0.1024,
+          "cut_acc_C": 0.897599995136261,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 119,
+          "branch": "B",
+          "leak": 0.1107,
+          "intact_iia": 0.75771,
+          "cut_branch_iia": 0.95469,
+          "cut_all_iia": 0.8175,
+          "delta_acc_C": -0.04,
+          "cut_acc_C": 0.9599999785423279,
+          "classification": "Type_II_LatentBridge_BypassInterference"
+        }
+      ]
+    },
+    "func_cka_auto": {
+      "cut_all_delta_acc_C": {
+        "n": 10,
+        "mean": -0.21391999999999997,
+        "sd": 0.30120355907591795,
+        "median": -0.0112,
+        "min": -0.776,
+        "max": 0.0
+      },
+      "rand_nonC_delta_acc_C": {
+        "n": 10,
+        "mean": -0.002528,
+        "sd": 0.0074932099633972325,
+        "median": 0.0,
+        "min": -0.02384,
+        "max": 0.0
+      },
+      "wilcoxon_cut_all_vs_rand_dAccC": {
+        "n": 10,
+        "n_pos": 2,
+        "n_neg": 6,
+        "n_zero": 2,
+        "delta_mean": -0.21139200000000002,
+        "delta_sd": 0.3031167594911975,
+        "statistic": 5.0,
+        "p_value": 0.078125
+      },
+      "intact_macro_iia": {
+        "n": 10,
+        "mean": 0.8455428223203245,
+        "sd": 0.203381509357355,
+        "median": 0.9596732755502064,
+        "min": 0.3981269696184124,
+        "max": 1.0
+      },
+      "cut_all_macro_iia": {
+        "n": 10,
+        "mean": 0.7764370863636334,
+        "sd": 0.3027905444996401,
+        "median": 0.9773777226607006,
+        "min": 0.22672098378340402,
+        "max": 1.0
+      },
+      "wilcoxon_cut_all_vs_intact_iia": {
+        "n": 10,
+        "n_pos": 4,
+        "n_neg": 5,
+        "n_zero": 1,
+        "delta_mean": -0.0691057359566912,
+        "delta_sd": 0.11240987435702454,
+        "statistic": 14.0,
+        "p_value": 0.359375
+      },
+      "failed6_delta_acc_C": {
+        "n": 6,
+        "mean": -0.40853333333333336,
+        "sd": 0.2677458695604223,
+        "median": -0.4528,
+        "min": -0.7248,
+        "max": 0.0
+      },
+      "succeeded14_delta_acc_C": {
+        "n": 14,
+        "mean": -0.0017142857142857144,
+        "sd": 0.004458157111987512,
+        "median": 0.0,
+        "min": -0.0144,
+        "max": 0.0
+      },
+      "mwu_failed6_vs_succ14_dAccC": {
+        "n1": 6,
+        "n2": 14,
+        "mean1": -0.40853333333333336,
+        "mean2": -0.0017142857142857144,
+        "statistic": 8.0,
+        "p_value": 0.0011866173409190279
+      },
+      "spearman_leak_vs_dropC": {
+        "rho": 0.7922494620617575,
+        "p_value": 3.131555155826612e-05,
+        "n": 20
+      },
+      "failed6_branches": [
+        {
+          "seed": 110,
+          "branch": "B",
+          "leak": 0.0763,
+          "intact_iia": 0.44382,
+          "cut_branch_iia": 0.75895,
+          "cut_all_iia": 0.76083,
+          "delta_acc_C": -0.2288,
+          "cut_acc_C": 0.7712000012397766,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 112,
+          "branch": "A",
+          "leak": 0.3098,
+          "intact_iia": 0.00188,
+          "cut_branch_iia": 0.40676,
+          "cut_all_iia": 0.41051,
+          "delta_acc_C": -0.592,
+          "cut_acc_C": 0.40799999237060547,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 117,
+          "branch": "A",
+          "leak": 0.2292,
+          "intact_iia": 0.06832,
+          "cut_branch_iia": 0.43354,
+          "cut_all_iia": 0.45404,
+          "delta_acc_C": -0.5568,
+          "cut_acc_C": 0.4431999921798706,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 118,
+          "branch": "A",
+          "leak": 0.2651,
+          "intact_iia": 0.00063,
+          "cut_branch_iia": 0.24543,
+          "cut_all_iia": 0.24038,
+          "delta_acc_C": -0.7248,
+          "cut_acc_C": 0.2752000093460083,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 118,
+          "branch": "B",
+          "leak": 0.1146,
+          "intact_iia": 0.19375,
+          "cut_branch_iia": 0.63313,
+          "cut_all_iia": 0.21563,
+          "delta_acc_C": -0.3488,
+          "cut_acc_C": 0.651199996471405,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 119,
+          "branch": "A",
+          "leak": 0.0052,
+          "intact_iia": 1.0,
+          "cut_branch_iia": 0.99873,
+          "cut_all_iia": 0.98226,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        }
+      ],
+      "all20_branches": [
+        {
+          "seed": 110,
+          "branch": "A",
+          "leak": 0.0058,
+          "intact_iia": 0.9914,
+          "cut_branch_iia": 0.99078,
+          "cut_all_iia": 0.70436,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 110,
+          "branch": "B",
+          "leak": 0.0763,
+          "intact_iia": 0.44382,
+          "cut_branch_iia": 0.75895,
+          "cut_all_iia": 0.76083,
+          "delta_acc_C": -0.2288,
+          "cut_acc_C": 0.7712000012397766,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 111,
+          "branch": "A",
+          "leak": 0.0071,
+          "intact_iia": 0.99622,
+          "cut_branch_iia": 0.99685,
+          "cut_all_iia": 0.99685,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 111,
+          "branch": "B",
+          "leak": 0.0446,
+          "intact_iia": 0.9932,
+          "cut_branch_iia": 0.99258,
+          "cut_all_iia": 0.99382,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 112,
+          "branch": "A",
+          "leak": 0.3098,
+          "intact_iia": 0.00188,
+          "cut_branch_iia": 0.40676,
+          "cut_all_iia": 0.41051,
+          "delta_acc_C": -0.592,
+          "cut_acc_C": 0.40799999237060547,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 112,
+          "branch": "B",
+          "leak": 0.0236,
+          "intact_iia": 0.99313,
+          "cut_branch_iia": 1.0,
+          "cut_all_iia": 0.40012,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 113,
+          "branch": "A",
+          "leak": 0.0022,
+          "intact_iia": 1.0,
+          "cut_branch_iia": 1.0,
+          "cut_all_iia": 0.99876,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 113,
+          "branch": "B",
+          "leak": 0.0105,
+          "intact_iia": 0.99937,
+          "cut_branch_iia": 1.0,
+          "cut_all_iia": 1.0,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 114,
+          "branch": "A",
+          "leak": 0.0094,
+          "intact_iia": 1.0,
+          "cut_branch_iia": 1.0,
+          "cut_all_iia": 1.0,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 114,
+          "branch": "B",
+          "leak": 0.0091,
+          "intact_iia": 1.0,
+          "cut_branch_iia": 1.0,
+          "cut_all_iia": 1.0,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 115,
+          "branch": "A",
+          "leak": 0.0249,
+          "intact_iia": 0.88452,
+          "cut_branch_iia": 0.96827,
+          "cut_all_iia": 0.96827,
+          "delta_acc_C": -0.0144,
+          "cut_acc_C": 0.9855999946594238,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 115,
+          "branch": "B",
+          "leak": 0.0177,
+          "intact_iia": 0.99813,
+          "cut_branch_iia": 0.9975,
+          "cut_all_iia": 0.95758,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 116,
+          "branch": "A",
+          "leak": 0.0102,
+          "intact_iia": 0.99938,
+          "cut_branch_iia": 0.99753,
+          "cut_all_iia": 0.99876,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 116,
+          "branch": "B",
+          "leak": 0.1029,
+          "intact_iia": 0.93213,
+          "cut_branch_iia": 0.96513,
+          "cut_all_iia": 0.967,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 117,
+          "branch": "A",
+          "leak": 0.2292,
+          "intact_iia": 0.06832,
+          "cut_branch_iia": 0.43354,
+          "cut_all_iia": 0.45404,
+          "delta_acc_C": -0.5568,
+          "cut_acc_C": 0.4431999921798706,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 117,
+          "branch": "B",
+          "leak": 0.0063,
+          "intact_iia": 0.9975,
+          "cut_branch_iia": 0.9975,
+          "cut_all_iia": 0.41526,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 118,
+          "branch": "A",
+          "leak": 0.2651,
+          "intact_iia": 0.00063,
+          "cut_branch_iia": 0.24543,
+          "cut_all_iia": 0.24038,
+          "delta_acc_C": -0.7248,
+          "cut_acc_C": 0.2752000093460083,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 118,
+          "branch": "B",
+          "leak": 0.1146,
+          "intact_iia": 0.19375,
+          "cut_branch_iia": 0.63313,
+          "cut_all_iia": 0.21563,
+          "delta_acc_C": -0.3488,
+          "cut_acc_C": 0.651199996471405,
+          "classification": "Type_I_NoBridge_DirectRecompute"
+        },
+        {
+          "seed": 119,
+          "branch": "A",
+          "leak": 0.0052,
+          "intact_iia": 1.0,
+          "cut_branch_iia": 0.99873,
+          "cut_all_iia": 0.98226,
+          "delta_acc_C": 0.0,
+          "cut_acc_C": 1.0,
+          "classification": "Already_Clean_Bridge"
+        },
+        {
+          "seed": 119,
+          "branch": "B",
+          "leak": 0.0457,
+          "intact_iia": 0.87539,
+          "cut_branch_iia": 0.97986,
+          "cut_all_iia": 0.98049,
+          "delta_acc_C": -0.0096,
+          "cut_acc_C": 0.9904000163078308,
+          "classification": "Already_Clean_Bridge"
+        }
+      ]
+    }
+  },
+  "records": [
+    {
+      "seed": 110,
+      "identity_max_diff": 0.0,
+      "func_cka_auto_meta": {
+        "auto_perm": [
+          1,
+          2,
+          0
+        ],
+        "best6_perm": [
+          1,
+          2,
+          0
+        ],
+        "exact_perm_match": true,
+        "kout_diag_purity": 0.8891,
+        "kout_mass_matrix": [
+          [
+            0.0064,
+            0.9902,
+            0.0034
+          ],
+          [
+            0.1181,
+            0.0298,
+            0.8521
+          ],
+          [
+            0.8251,
+            0.0956,
+            0.0793
+          ]
+        ],
+        "sizes_ABC": [
+          33,
+          8,
+          7
+        ]
+      },
+      "func_cka_auto_iia": {
+        "joint": [
+          0.9913952350616455,
+          0.4438166916370392,
+          0.9987562298774719
+        ],
+        "macro": 0.8113227188587189,
+        "per_role": {
+          "A": {
+            "joint": 0.9913952350616455,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.9913952350616455,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0012292562751099467,
+            "n_informative": 1627
+          },
+          "B": {
+            "joint": 0.4438166916370392,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.4438166916370392,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.2881355881690979,
+            "n_informative": 1593
+          },
+          "C": {
+            "joint": 0.9987562298774719,
+            "outA_want": 1.0,
+            "outB_want": 0.9987562298774719,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 0.9987562298774719,
+            "outC_base": 0.0,
+            "n_informative": 1608
+          }
+        }
+      },
+      "func_cka_wkm_best6_iia": {
+        "joint": [
+          0.9913952350616455,
+          0.4438166916370392,
+          0.9987562298774719
+        ],
+        "macro": 0.8113227188587189,
+        "per_role": {
+          "A": {
+            "joint": 0.9913952350616455,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.9913952350616455,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0012292562751099467,
+            "n_informative": 1627
+          },
+          "B": {
+            "joint": 0.4438166916370392,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.4438166916370392,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.2881355881690979,
+            "n_informative": 1593
+          },
+          "C": {
+            "joint": 0.9987562298774719,
+            "outA_want": 1.0,
+            "outB_want": 0.9987562298774719,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 0.9987562298774719,
+            "outC_base": 0.0,
+            "n_informative": 1608
+          }
+        }
+      },
+      "partitions": {
+        "voronoi": {
+          "sizes_ABC": [
+            28,
+            6,
+            14
+          ],
+          "leak_A_mean_port": 0.0009,
+          "leak_B_mean_port": 0.4193,
+          "leak_all_total_mass": 0.8405,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.9993853569030762,
+                0.19962334632873535,
+                0.9981343150138855
+              ],
+              "macro": 0.732381006081899,
+              "per_role": {
+                "A": {
+                  "joint": 0.9993853569030762,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9993853569030762,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1627
+                },
+                "B": {
+                  "joint": 0.19962334632873535,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.19962334632873535,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.5304456949234009,
+                  "n_informative": 1593
+                },
+                "C": {
+                  "joint": 0.9981343150138855,
+                  "outA_want": 1.0,
+                  "outB_want": 0.9981343150138855,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 0.9981343150138855,
+                  "outC_base": 0.0,
+                  "n_informative": 1608
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.6159999966621399
+            ],
+            "delta_acc_C": -0.384,
+            "iia": {
+              "joint": [
+                0.569145679473877,
+                0.5969868302345276,
+                0.6194030046463013
+              ],
+              "macro": 0.595178504784902,
+              "per_role": {
+                "A": {
+                  "joint": 0.569145679473877,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.569145679473877,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.1038721576333046,
+                  "n_informative": 1627
+                },
+                "B": {
+                  "joint": 0.5969868302345276,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.5969868302345276,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.10169491171836853,
+                  "n_informative": 1593
+                },
+                "C": {
+                  "joint": 0.6194030046463013,
+                  "outA_want": 1.0,
+                  "outB_want": 0.9993780851364136,
+                  "outC_want": 0.6200248599052429,
+                  "outA_base": 1.0,
+                  "outB_base": 0.9993780851364136,
+                  "outC_base": 0.09763681888580322,
+                  "n_informative": 1608
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleA_iia_intact": 0.99939,
+            "roleA_iia_cutA": 0.99939,
+            "roleA_iia_cutAll": 0.56915,
+            "delta_roleA_iia_cutA": 0.0,
+            "delta_roleA_iia_cutAll": -0.43024,
+            "classification": "Already_Clean_Bridge"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.6144000291824341
+            ],
+            "delta_acc_C": -0.3856,
+            "roleB_iia_intact": 0.19962,
+            "roleB_iia_cutB": 0.59071,
+            "roleB_iia_cutAll": 0.59699,
+            "delta_roleB_iia_cutB": 0.39109,
+            "delta_roleB_iia_cutAll": 0.39736,
+            "classification": "Type_I_NoBridge_DirectRecompute"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              1.0,
+              0.7788799941539765,
+              0.9190400004386902
+            ],
+            "delta_acc_C": -0.08096
+          }
+        },
+        "func_cka_auto": {
+          "sizes_ABC": [
+            33,
+            8,
+            7
+          ],
+          "leak_A_mean_port": 0.0058,
+          "leak_B_mean_port": 0.0763,
+          "leak_all_total_mass": 0.1641,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.9913952350616455,
+                0.4438166916370392,
+                0.9987562298774719
+              ],
+              "macro": 0.8113227188587189,
+              "per_role": {
+                "A": {
+                  "joint": 0.9913952350616455,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9913952350616455,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0012292562751099467,
+                  "n_informative": 1627
+                },
+                "B": {
+                  "joint": 0.4438166916370392,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.4438166916370392,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.2881355881690979,
+                  "n_informative": 1593
+                },
+                "C": {
+                  "joint": 0.9987562298774719,
+                  "outA_want": 1.0,
+                  "outB_want": 0.9987562298774719,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 0.9987562298774719,
+                  "outC_base": 0.0,
+                  "n_informative": 1608
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.7712000012397766
+            ],
+            "delta_acc_C": -0.2288,
+            "iia": {
+              "joint": [
+                0.7043638825416565,
+                0.7608286142349243,
+                0.7810945510864258
+              ],
+              "macro": 0.7487623492876688,
+              "per_role": {
+                "A": {
+                  "joint": 0.7043638825416565,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.7043638825416565,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.07559926062822342,
+                  "n_informative": 1627
+                },
+                "B": {
+                  "joint": 0.7608286142349243,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.7608286142349243,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.06403013318777084,
+                  "n_informative": 1593
+                },
+                "C": {
+                  "joint": 0.7810945510864258,
+                  "outA_want": 1.0,
+                  "outB_want": 0.9993780851364136,
+                  "outC_want": 0.7817164063453674,
+                  "outA_base": 1.0,
+                  "outB_base": 0.9993780851364136,
+                  "outC_base": 0.05534825846552849,
+                  "n_informative": 1608
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleA_iia_intact": 0.9914,
+            "roleA_iia_cutA": 0.99078,
+            "roleA_iia_cutAll": 0.70436,
+            "delta_roleA_iia_cutA": -0.00061,
+            "delta_roleA_iia_cutAll": -0.28703,
+            "classification": "Already_Clean_Bridge"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.7712000012397766
+            ],
+            "delta_acc_C": -0.2288,
+            "roleB_iia_intact": 0.44382,
+            "roleB_iia_cutB": 0.75895,
+            "roleB_iia_cutAll": 0.76083,
+            "delta_roleB_iia_cutB": 0.31513,
+            "delta_roleB_iia_cutAll": 0.31701,
+            "classification": "Type_I_NoBridge_DirectRecompute"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              1.0,
+              0.9976000010967254,
+              1.0
+            ],
+            "delta_acc_C": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 111,
+      "identity_max_diff": 0.0,
+      "func_cka_auto_meta": {
+        "auto_perm": [
+          0,
+          1,
+          2
+        ],
+        "best6_perm": [
+          0,
+          1,
+          2
+        ],
+        "exact_perm_match": true,
+        "kout_diag_purity": 0.9241,
+        "kout_mass_matrix": [
+          [
+            0.9659,
+            0.0077,
+            0.0265
+          ],
+          [
+            0.0028,
+            0.9717,
+            0.0255
+          ],
+          [
+            0.0892,
+            0.076,
+            0.8348
+          ]
+        ],
+        "sizes_ABC": [
+          19,
+          20,
+          9
+        ]
+      },
+      "func_cka_auto_iia": {
+        "joint": [
+          0.996224045753479,
+          0.993201494216919,
+          1.0
+        ],
+        "macro": 0.9964751799901327,
+        "per_role": {
+          "A": {
+            "joint": 0.996224045753479,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.996224045753479,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0006293266196735203,
+            "n_informative": 1589
+          },
+          "B": {
+            "joint": 0.993201494216919,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.993201494216919,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.0024721878580749035,
+            "n_informative": 1618
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1601
+          }
+        }
+      },
+      "func_cka_wkm_best6_iia": {
+        "joint": [
+          0.996224045753479,
+          0.993201494216919,
+          1.0
+        ],
+        "macro": 0.9964751799901327,
+        "per_role": {
+          "A": {
+            "joint": 0.996224045753479,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.996224045753479,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0006293266196735203,
+            "n_informative": 1589
+          },
+          "B": {
+            "joint": 0.993201494216919,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.993201494216919,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.0024721878580749035,
+            "n_informative": 1618
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1601
+          }
+        }
+      },
+      "partitions": {
+        "voronoi": {
+          "sizes_ABC": [
+            21,
+            22,
+            5
+          ],
+          "leak_A_mean_port": 0.0132,
+          "leak_B_mean_port": 0.0112,
+          "leak_all_total_mass": 0.0487,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.9968533515930176,
+                0.993201494216919,
+                0.9981261491775513
+              ],
+              "macro": 0.996060331662496,
+              "per_role": {
+                "A": {
+                  "joint": 0.9968533515930176,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9968533515930176,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0006293266196735203,
+                  "n_informative": 1589
+                },
+                "B": {
+                  "joint": 0.993201494216919,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.993201494216919,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0024721878580749035,
+                  "n_informative": 1618
+                },
+                "C": {
+                  "joint": 0.9981261491775513,
+                  "outA_want": 0.9981261491775513,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 0.9981261491775513,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1601
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "iia": {
+              "joint": [
+                0.9968533515930176,
+                0.993819534778595,
+                0.9987508058547974
+              ],
+              "macro": 0.99647456407547,
+              "per_role": {
+                "A": {
+                  "joint": 0.9968533515930176,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9968533515930176,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0006293266196735203,
+                  "n_informative": 1589
+                },
+                "B": {
+                  "joint": 0.993819534778595,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.993819534778595,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0018541408935561776,
+                  "n_informative": 1618
+                },
+                "C": {
+                  "joint": 0.9987508058547974,
+                  "outA_want": 0.9987508058547974,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 0.9987508058547974,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1601
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleA_iia_intact": 0.99685,
+            "roleA_iia_cutA": 0.99685,
+            "roleA_iia_cutAll": 0.99685,
+            "delta_roleA_iia_cutA": 0.0,
+            "delta_roleA_iia_cutAll": 0.0,
+            "classification": "Already_Clean_Bridge"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleB_iia_intact": 0.9932,
+            "roleB_iia_cutB": 0.99258,
+            "roleB_iia_cutAll": 0.99382,
+            "delta_roleB_iia_cutB": -0.00062,
+            "delta_roleB_iia_cutAll": 0.00062,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0
+          }
+        },
+        "func_cka_auto": {
+          "sizes_ABC": [
+            19,
+            20,
+            9
+          ],
+          "leak_A_mean_port": 0.0071,
+          "leak_B_mean_port": 0.0446,
+          "leak_all_total_mass": 0.1034,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.996224045753479,
+                0.993201494216919,
+                1.0
+              ],
+              "macro": 0.9964751799901327,
+              "per_role": {
+                "A": {
+                  "joint": 0.996224045753479,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.996224045753479,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0006293266196735203,
+                  "n_informative": 1589
+                },
+                "B": {
+                  "joint": 0.993201494216919,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.993201494216919,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0024721878580749035,
+                  "n_informative": 1618
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1601
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "iia": {
+              "joint": [
+                0.9968533515930176,
+                0.993819534778595,
+                1.0
+              ],
+              "macro": 0.9968909621238708,
+              "per_role": {
+                "A": {
+                  "joint": 0.9968533515930176,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9968533515930176,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0006293266196735203,
+                  "n_informative": 1589
+                },
+                "B": {
+                  "joint": 0.993819534778595,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.993819534778595,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0018541408935561776,
+                  "n_informative": 1618
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1601
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleA_iia_intact": 0.99622,
+            "roleA_iia_cutA": 0.99685,
+            "roleA_iia_cutAll": 0.99685,
+            "delta_roleA_iia_cutA": 0.00063,
+            "delta_roleA_iia_cutAll": 0.00063,
+            "classification": "Already_Clean_Bridge"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleB_iia_intact": 0.9932,
+            "roleB_iia_cutB": 0.99258,
+            "roleB_iia_cutAll": 0.99382,
+            "delta_roleB_iia_cutB": -0.00062,
+            "delta_roleB_iia_cutAll": 0.00062,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              1.0,
+              1.0,
+              0.9991999983787536
+            ],
+            "delta_acc_C": -0.0008
+          }
+        }
+      }
+    },
+    {
+      "seed": 112,
+      "identity_max_diff": 0.0,
+      "func_cka_auto_meta": {
+        "auto_perm": [
+          2,
+          0,
+          1
+        ],
+        "best6_perm": [
+          2,
+          0,
+          1
+        ],
+        "exact_perm_match": true,
+        "kout_diag_purity": 0.8889,
+        "kout_mass_matrix": [
+          [
+            0.0036,
+            0.1695,
+            0.827
+          ],
+          [
+            0.9791,
+            0.0208,
+            0.0001
+          ],
+          [
+            0.0856,
+            0.8606,
+            0.0539
+          ]
+        ],
+        "sizes_ABC": [
+          8,
+          27,
+          13
+        ]
+      },
+      "func_cka_auto_iia": {
+        "joint": [
+          0.0018773466581478715,
+          0.9931336045265198,
+          1.0
+        ],
+        "macro": 0.6650036503948892,
+        "per_role": {
+          "A": {
+            "joint": 0.0018773466581478715,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.0018773466581478715,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.9824780821800232,
+            "n_informative": 1598
+          },
+          "B": {
+            "joint": 0.9931336045265198,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.9931336045265198,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.0031210987363010645,
+            "n_informative": 1602
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1599
+          }
+        }
+      },
+      "func_cka_wkm_best6_iia": {
+        "joint": [
+          0.0018773466581478715,
+          0.9931336045265198,
+          1.0
+        ],
+        "macro": 0.6650036503948892,
+        "per_role": {
+          "A": {
+            "joint": 0.0018773466581478715,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.0018773466581478715,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.9824780821800232,
+            "n_informative": 1598
+          },
+          "B": {
+            "joint": 0.9931336045265198,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.9931336045265198,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.0031210987363010645,
+            "n_informative": 1602
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1599
+          }
+        }
+      },
+      "partitions": {
+        "voronoi": {
+          "sizes_ABC": [
+            19,
+            26,
+            3
+          ],
+          "leak_A_mean_port": 0.2606,
+          "leak_B_mean_port": 0.0214,
+          "leak_all_total_mass": 0.564,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.00250312895514071,
+                0.9931336045265198,
+                1.0
+              ],
+              "macro": 0.6652122444938868,
+              "per_role": {
+                "A": {
+                  "joint": 0.00250312895514071,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.00250312895514071,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.9780976176261902,
+                  "n_informative": 1598
+                },
+                "B": {
+                  "joint": 0.9931336045265198,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9931336045265198,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0031210987363010645,
+                  "n_informative": 1602
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1599
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.446399986743927
+            ],
+            "delta_acc_C": -0.5536,
+            "iia": {
+              "joint": [
+                0.44055068492889404,
+                0.41448190808296204,
+                0.44965603947639465
+              ],
+              "macro": 0.43489621082941693,
+              "per_role": {
+                "A": {
+                  "joint": 0.44055068492889404,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.44055068492889404,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.15143929421901703,
+                  "n_informative": 1598
+                },
+                "B": {
+                  "joint": 0.41448190808296204,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.41448190808296204,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.16729088127613068,
+                  "n_informative": 1602
+                },
+                "C": {
+                  "joint": 0.44965603947639465,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.44965603947639465,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.15196998417377472,
+                  "n_informative": 1599
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.430400013923645
+            ],
+            "delta_acc_C": -0.5696,
+            "roleA_iia_intact": 0.0025,
+            "roleA_iia_cutA": 0.42553,
+            "roleA_iia_cutAll": 0.44055,
+            "delta_roleA_iia_cutA": 0.42303,
+            "delta_roleA_iia_cutAll": 0.43805,
+            "classification": "Type_I_NoBridge_DirectRecompute"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleB_iia_intact": 0.99313,
+            "roleB_iia_cutB": 1.0,
+            "roleB_iia_cutAll": 0.41448,
+            "delta_roleB_iia_cutB": 0.00687,
+            "delta_roleB_iia_cutAll": -0.57865,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              0.8815999984741211,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0
+          }
+        },
+        "func_cka_auto": {
+          "sizes_ABC": [
+            8,
+            27,
+            13
+          ],
+          "leak_A_mean_port": 0.3098,
+          "leak_B_mean_port": 0.0236,
+          "leak_all_total_mass": 0.6668,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.0018773466581478715,
+                0.9931336045265198,
+                1.0
+              ],
+              "macro": 0.6650036503948892,
+              "per_role": {
+                "A": {
+                  "joint": 0.0018773466581478715,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.0018773466581478715,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.9824780821800232,
+                  "n_informative": 1598
+                },
+                "B": {
+                  "joint": 0.9931336045265198,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9931336045265198,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0031210987363010645,
+                  "n_informative": 1602
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1599
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.42080000042915344
+            ],
+            "delta_acc_C": -0.5792,
+            "iia": {
+              "joint": [
+                0.41051313281059265,
+                0.40012484788894653,
+                0.4277673661708832
+              ],
+              "macro": 0.4128017822901408,
+              "per_role": {
+                "A": {
+                  "joint": 0.41051313281059265,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.41051313281059265,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.15894868969917297,
+                  "n_informative": 1598
+                },
+                "B": {
+                  "joint": 0.40012484788894653,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.40012484788894653,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.17353308200836182,
+                  "n_informative": 1602
+                },
+                "C": {
+                  "joint": 0.4277673661708832,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.4277673661708832,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.15759849548339844,
+                  "n_informative": 1599
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.40799999237060547
+            ],
+            "delta_acc_C": -0.592,
+            "roleA_iia_intact": 0.00188,
+            "roleA_iia_cutA": 0.40676,
+            "roleA_iia_cutAll": 0.41051,
+            "delta_roleA_iia_cutA": 0.40488,
+            "delta_roleA_iia_cutAll": 0.40864,
+            "classification": "Type_I_NoBridge_DirectRecompute"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleB_iia_intact": 0.99313,
+            "roleB_iia_cutB": 1.0,
+            "roleB_iia_cutAll": 0.40012,
+            "delta_roleB_iia_cutB": 0.00687,
+            "delta_roleB_iia_cutAll": -0.59301,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              0.8019200026988983,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 113,
+      "identity_max_diff": 0.0,
+      "func_cka_auto_meta": {
+        "auto_perm": [
+          1,
+          2,
+          0
+        ],
+        "best6_perm": [
+          1,
+          2,
+          0
+        ],
+        "exact_perm_match": true,
+        "kout_diag_purity": 0.945,
+        "kout_mass_matrix": [
+          [
+            0.0041,
+            0.9939,
+            0.002
+          ],
+          [
+            0.02,
+            0.0039,
+            0.9761
+          ],
+          [
+            0.8649,
+            0.0737,
+            0.0614
+          ]
+        ],
+        "sizes_ABC": [
+          30,
+          11,
+          7
+        ]
+      },
+      "func_cka_auto_iia": {
+        "joint": [
+          1.0,
+          0.9993734359741211,
+          1.0
+        ],
+        "macro": 0.999791145324707,
+        "per_role": {
+          "A": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1613
+          },
+          "B": {
+            "joint": 0.9993734359741211,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.9993734359741211,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.0006265664123930037,
+            "n_informative": 1596
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1611
+          }
+        }
+      },
+      "func_cka_wkm_best6_iia": {
+        "joint": [
+          1.0,
+          0.9993734359741211,
+          1.0
+        ],
+        "macro": 0.999791145324707,
+        "per_role": {
+          "A": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1613
+          },
+          "B": {
+            "joint": 0.9993734359741211,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.9993734359741211,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.0006265664123930037,
+            "n_informative": 1596
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1611
+          }
+        }
+      },
+      "partitions": {
+        "voronoi": {
+          "sizes_ABC": [
+            30,
+            10,
+            8
+          ],
+          "leak_A_mean_port": 0.0021,
+          "leak_B_mean_port": 0.0388,
+          "leak_all_total_mass": 0.0818,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                1.0,
+                0.9724310636520386,
+                1.0
+              ],
+              "macro": 0.9908103545506796,
+              "per_role": {
+                "A": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1613
+                },
+                "B": {
+                  "joint": 0.9724310636520386,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9724310636520386,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.011278195306658745,
+                  "n_informative": 1596
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1611
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.9968000054359436
+            ],
+            "delta_acc_C": -0.0032,
+            "iia": {
+              "joint": [
+                0.9938004016876221,
+                0.9968671798706055,
+                0.9956548810005188
+              ],
+              "macro": 0.9954408208529154,
+              "per_role": {
+                "A": {
+                  "joint": 0.9938004016876221,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9938004016876221,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.002479851245880127,
+                  "n_informative": 1613
+                },
+                "B": {
+                  "joint": 0.9968671798706055,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9968671798706055,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.001879699295386672,
+                  "n_informative": 1596
+                },
+                "C": {
+                  "joint": 0.9956548810005188,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9956548810005188,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0018621974159032106,
+                  "n_informative": 1611
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleA_iia_intact": 1.0,
+            "roleA_iia_cutA": 1.0,
+            "roleA_iia_cutAll": 0.9938,
+            "delta_roleA_iia_cutA": 0.0,
+            "delta_roleA_iia_cutAll": -0.0062,
+            "classification": "Already_Clean_Bridge"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.9968000054359436
+            ],
+            "delta_acc_C": -0.0032,
+            "roleB_iia_intact": 0.97243,
+            "roleB_iia_cutB": 0.99624,
+            "roleB_iia_cutAll": 0.99687,
+            "delta_roleB_iia_cutB": 0.02381,
+            "delta_roleB_iia_cutAll": 0.02444,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0
+          }
+        },
+        "func_cka_auto": {
+          "sizes_ABC": [
+            30,
+            11,
+            7
+          ],
+          "leak_A_mean_port": 0.0022,
+          "leak_B_mean_port": 0.0105,
+          "leak_all_total_mass": 0.0254,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                1.0,
+                0.9993734359741211,
+                1.0
+              ],
+              "macro": 0.999791145324707,
+              "per_role": {
+                "A": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1613
+                },
+                "B": {
+                  "joint": 0.9993734359741211,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9993734359741211,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0006265664123930037,
+                  "n_informative": 1596
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1611
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "iia": {
+              "joint": [
+                0.9987601041793823,
+                1.0,
+                1.0
+              ],
+              "macro": 0.9995867013931274,
+              "per_role": {
+                "A": {
+                  "joint": 0.9987601041793823,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9987601041793823,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0006199628114700317,
+                  "n_informative": 1613
+                },
+                "B": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1596
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1611
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleA_iia_intact": 1.0,
+            "roleA_iia_cutA": 1.0,
+            "roleA_iia_cutAll": 0.99876,
+            "delta_roleA_iia_cutA": 0.0,
+            "delta_roleA_iia_cutAll": -0.00124,
+            "classification": "Already_Clean_Bridge"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleB_iia_intact": 0.99937,
+            "roleB_iia_cutB": 1.0,
+            "roleB_iia_cutAll": 1.0,
+            "delta_roleB_iia_cutB": 0.00063,
+            "delta_roleB_iia_cutAll": 0.00063,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 114,
+      "identity_max_diff": 0.0,
+      "func_cka_auto_meta": {
+        "auto_perm": [
+          0,
+          2,
+          1
+        ],
+        "best6_perm": [
+          0,
+          2,
+          1
+        ],
+        "exact_perm_match": true,
+        "kout_diag_purity": 0.9336,
+        "kout_mass_matrix": [
+          [
+            0.9892,
+            0.0095,
+            0.0014
+          ],
+          [
+            0.0217,
+            0.0557,
+            0.9226
+          ],
+          [
+            0.0699,
+            0.8889,
+            0.0412
+          ]
+        ],
+        "sizes_ABC": [
+          20,
+          18,
+          10
+        ]
+      },
+      "func_cka_auto_iia": {
+        "joint": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "macro": 1.0,
+        "per_role": {
+          "A": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1618
+          },
+          "B": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.0,
+            "n_informative": 1586
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1562
+          }
+        }
+      },
+      "func_cka_wkm_best6_iia": {
+        "joint": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "macro": 1.0,
+        "per_role": {
+          "A": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1618
+          },
+          "B": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.0,
+            "n_informative": 1586
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1562
+          }
+        }
+      },
+      "partitions": {
+        "voronoi": {
+          "sizes_ABC": [
+            20,
+            23,
+            5
+          ],
+          "leak_A_mean_port": 0.0013,
+          "leak_B_mean_port": 0.0126,
+          "leak_all_total_mass": 0.0278,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                1.0,
+                0.9924337863922119,
+                1.0
+              ],
+              "macro": 0.9974779287974039,
+              "per_role": {
+                "A": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1618
+                },
+                "B": {
+                  "joint": 0.9924337863922119,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9924337863922119,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0012610340490937233,
+                  "n_informative": 1586
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1562
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "iia": {
+              "joint": [
+                1.0,
+                0.9924337863922119,
+                1.0
+              ],
+              "macro": 0.9974779287974039,
+              "per_role": {
+                "A": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1618
+                },
+                "B": {
+                  "joint": 0.9924337863922119,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9924337863922119,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0012610340490937233,
+                  "n_informative": 1586
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1562
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleA_iia_intact": 1.0,
+            "roleA_iia_cutA": 1.0,
+            "roleA_iia_cutAll": 1.0,
+            "delta_roleA_iia_cutA": 0.0,
+            "delta_roleA_iia_cutAll": 0.0,
+            "classification": "Already_Clean_Bridge"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleB_iia_intact": 0.99243,
+            "roleB_iia_cutB": 0.99306,
+            "roleB_iia_cutAll": 0.99243,
+            "delta_roleB_iia_cutB": 0.00063,
+            "delta_roleB_iia_cutAll": 0.0,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0
+          }
+        },
+        "func_cka_auto": {
+          "sizes_ABC": [
+            20,
+            18,
+            10
+          ],
+          "leak_A_mean_port": 0.0094,
+          "leak_B_mean_port": 0.0091,
+          "leak_all_total_mass": 0.0371,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "macro": 1.0,
+              "per_role": {
+                "A": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1618
+                },
+                "B": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1586
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1562
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "iia": {
+              "joint": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "macro": 1.0,
+              "per_role": {
+                "A": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1618
+                },
+                "B": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1586
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1562
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleA_iia_intact": 1.0,
+            "roleA_iia_cutA": 1.0,
+            "roleA_iia_cutAll": 1.0,
+            "delta_roleA_iia_cutA": 0.0,
+            "delta_roleA_iia_cutAll": 0.0,
+            "classification": "Already_Clean_Bridge"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleB_iia_intact": 1.0,
+            "roleB_iia_cutB": 1.0,
+            "roleB_iia_cutAll": 1.0,
+            "delta_roleB_iia_cutB": 0.0,
+            "delta_roleB_iia_cutAll": 0.0,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 115,
+      "identity_max_diff": 0.0,
+      "func_cka_auto_meta": {
+        "auto_perm": [
+          0,
+          2,
+          1
+        ],
+        "best6_perm": [
+          0,
+          2,
+          1
+        ],
+        "exact_perm_match": true,
+        "kout_diag_purity": 0.9273,
+        "kout_mass_matrix": [
+          [
+            0.9516,
+            0.0336,
+            0.0147
+          ],
+          [
+            0.0006,
+            0.0022,
+            0.9972
+          ],
+          [
+            0.0823,
+            0.8329,
+            0.0847
+          ]
+        ],
+        "sizes_ABC": [
+          15,
+          26,
+          7
+        ]
+      },
+      "func_cka_auto_iia": {
+        "joint": [
+          0.8845177888870239,
+          0.9981285333633423,
+          1.0
+        ],
+        "macro": 0.9608821074167887,
+        "per_role": {
+          "A": {
+            "joint": 0.8845177888870239,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.8845177888870239,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.034263961017131805,
+            "n_informative": 1576
+          },
+          "B": {
+            "joint": 0.9981285333633423,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.9981285333633423,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.0,
+            "n_informative": 1603
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1612
+          }
+        }
+      },
+      "func_cka_wkm_best6_iia": {
+        "joint": [
+          0.8845177888870239,
+          0.9981285333633423,
+          1.0
+        ],
+        "macro": 0.9608821074167887,
+        "per_role": {
+          "A": {
+            "joint": 0.8845177888870239,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.8845177888870239,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.034263961017131805,
+            "n_informative": 1576
+          },
+          "B": {
+            "joint": 0.9981285333633423,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.9981285333633423,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.0,
+            "n_informative": 1603
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1612
+          }
+        }
+      },
+      "partitions": {
+        "voronoi": {
+          "sizes_ABC": [
+            16,
+            20,
+            12
+          ],
+          "leak_A_mean_port": 0.0138,
+          "leak_B_mean_port": 0.0042,
+          "leak_all_total_mass": 0.036,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.8819797039031982,
+                0.9993761777877808,
+                1.0
+              ],
+              "macro": 0.9604519605636597,
+              "per_role": {
+                "A": {
+                  "joint": 0.8819797039031982,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.8819797039031982,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.033629439771175385,
+                  "n_informative": 1576
+                },
+                "B": {
+                  "joint": 0.9993761777877808,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9993761777877808,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1603
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1612
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.9872000217437744
+            ],
+            "delta_acc_C": -0.0128,
+            "iia": {
+              "joint": [
+                0.9765228629112244,
+                0.9713038206100464,
+                0.9869726896286011
+              ],
+              "macro": 0.9782664577166239,
+              "per_role": {
+                "A": {
+                  "joint": 0.9765228629112244,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9765228629112244,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.005076142027974129,
+                  "n_informative": 1576
+                },
+                "B": {
+                  "joint": 0.9713038206100464,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9713038206100464,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.009981284849345684,
+                  "n_informative": 1603
+                },
+                "C": {
+                  "joint": 0.9869726896286011,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9869726896286011,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1612
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.9855999946594238
+            ],
+            "delta_acc_C": -0.0144,
+            "roleA_iia_intact": 0.88198,
+            "roleA_iia_cutA": 0.97335,
+            "roleA_iia_cutAll": 0.97652,
+            "delta_roleA_iia_cutA": 0.09137,
+            "delta_roleA_iia_cutAll": 0.09454,
+            "classification": "Already_Clean_Bridge"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleB_iia_intact": 0.99938,
+            "roleB_iia_cutB": 1.0,
+            "roleB_iia_cutAll": 0.9713,
+            "delta_roleB_iia_cutB": 0.00062,
+            "delta_roleB_iia_cutAll": -0.02807,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0
+          }
+        },
+        "func_cka_auto": {
+          "sizes_ABC": [
+            15,
+            26,
+            7
+          ],
+          "leak_A_mean_port": 0.0249,
+          "leak_B_mean_port": 0.0177,
+          "leak_all_total_mass": 0.0852,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.8845177888870239,
+                0.9981285333633423,
+                1.0
+              ],
+              "macro": 0.9608821074167887,
+              "per_role": {
+                "A": {
+                  "joint": 0.8845177888870239,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.8845177888870239,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.034263961017131805,
+                  "n_informative": 1576
+                },
+                "B": {
+                  "joint": 0.9981285333633423,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9981285333633423,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1603
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1612
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.9872000217437744
+            ],
+            "delta_acc_C": -0.0128,
+            "iia": {
+              "joint": [
+                0.9682741165161133,
+                0.9575795531272888,
+                0.985111653804779
+              ],
+              "macro": 0.970321774482727,
+              "per_role": {
+                "A": {
+                  "joint": 0.9682741165161133,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9682741165161133,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.008883249014616013,
+                  "n_informative": 1576
+                },
+                "B": {
+                  "joint": 0.9575795531272888,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9575795531272888,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.015595758333802223,
+                  "n_informative": 1603
+                },
+                "C": {
+                  "joint": 0.985111653804779,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.985111653804779,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.000620347389485687,
+                  "n_informative": 1612
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.9855999946594238
+            ],
+            "delta_acc_C": -0.0144,
+            "roleA_iia_intact": 0.88452,
+            "roleA_iia_cutA": 0.96827,
+            "roleA_iia_cutAll": 0.96827,
+            "delta_roleA_iia_cutA": 0.08376,
+            "delta_roleA_iia_cutAll": 0.08376,
+            "classification": "Already_Clean_Bridge"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleB_iia_intact": 0.99813,
+            "roleB_iia_cutB": 0.9975,
+            "roleB_iia_cutAll": 0.95758,
+            "delta_roleB_iia_cutB": -0.00062,
+            "delta_roleB_iia_cutAll": -0.04055,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 116,
+      "identity_max_diff": 0.0,
+      "func_cka_auto_meta": {
+        "auto_perm": [
+          2,
+          0,
+          1
+        ],
+        "best6_perm": [
+          2,
+          0,
+          1
+        ],
+        "exact_perm_match": true,
+        "kout_diag_purity": 0.9231,
+        "kout_mass_matrix": [
+          [
+            0.0047,
+            0.0061,
+            0.9892
+          ],
+          [
+            0.9665,
+            0.0314,
+            0.0021
+          ],
+          [
+            0.12,
+            0.8137,
+            0.0663
+          ]
+        ],
+        "sizes_ABC": [
+          17,
+          22,
+          9
+        ]
+      },
+      "func_cka_auto_iia": {
+        "joint": [
+          0.999381959438324,
+          0.9321295022964478,
+          0.9987531304359436
+        ],
+        "macro": 0.9767548640569051,
+        "per_role": {
+          "A": {
+            "joint": 0.999381959438324,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.999381959438324,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1618
+          },
+          "B": {
+            "joint": 0.9321295022964478,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.9321295022964478,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.018057284876704216,
+            "n_informative": 1606
+          },
+          "C": {
+            "joint": 0.9987531304359436,
+            "outA_want": 1.0,
+            "outB_want": 0.9987531304359436,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 0.9987531304359436,
+            "outC_base": 0.0,
+            "n_informative": 1604
+          }
+        }
+      },
+      "func_cka_wkm_best6_iia": {
+        "joint": [
+          0.999381959438324,
+          0.9321295022964478,
+          0.9987531304359436
+        ],
+        "macro": 0.9767548640569051,
+        "per_role": {
+          "A": {
+            "joint": 0.999381959438324,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.999381959438324,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1618
+          },
+          "B": {
+            "joint": 0.9321295022964478,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.9321295022964478,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.018057284876704216,
+            "n_informative": 1606
+          },
+          "C": {
+            "joint": 0.9987531304359436,
+            "outA_want": 1.0,
+            "outB_want": 0.9987531304359436,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 0.9987531304359436,
+            "outC_base": 0.0,
+            "n_informative": 1604
+          }
+        }
+      },
+      "partitions": {
+        "voronoi": {
+          "sizes_ABC": [
+            17,
+            24,
+            7
+          ],
+          "leak_A_mean_port": 0.016,
+          "leak_B_mean_port": 0.0495,
+          "leak_all_total_mass": 0.131,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.998763918876648,
+                0.8667497038841248,
+                0.9931421279907227
+              ],
+              "macro": 0.9528852502504984,
+              "per_role": {
+                "A": {
+                  "joint": 0.998763918876648,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.998763918876648,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1618
+                },
+                "B": {
+                  "joint": 0.8667497038841248,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.8667497038841248,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.03798256441950798,
+                  "n_informative": 1606
+                },
+                "C": {
+                  "joint": 0.9931421279907227,
+                  "outA_want": 1.0,
+                  "outB_want": 0.9931421279907227,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 0.9931421279907227,
+                  "outC_base": 0.0,
+                  "n_informative": 1604
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "iia": {
+              "joint": [
+                0.994437575340271,
+                0.9987546801567078,
+                0.9975062608718872
+              ],
+              "macro": 0.9968995054562887,
+              "per_role": {
+                "A": {
+                  "joint": 0.994437575340271,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.994437575340271,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0006180469645187259,
+                  "n_informative": 1618
+                },
+                "B": {
+                  "joint": 0.9987546801567078,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9987546801567078,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0006226649857126176,
+                  "n_informative": 1606
+                },
+                "C": {
+                  "joint": 0.9975062608718872,
+                  "outA_want": 1.0,
+                  "outB_want": 0.9975062608718872,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 0.9975062608718872,
+                  "outC_base": 0.0,
+                  "n_informative": 1604
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleA_iia_intact": 0.99876,
+            "roleA_iia_cutA": 1.0,
+            "roleA_iia_cutAll": 0.99444,
+            "delta_roleA_iia_cutA": 0.00124,
+            "delta_roleA_iia_cutAll": -0.00433,
+            "classification": "Already_Clean_Bridge"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.9968000054359436
+            ],
+            "delta_acc_C": -0.0032,
+            "roleB_iia_intact": 0.86675,
+            "roleB_iia_cutB": 0.9944,
+            "roleB_iia_cutAll": 0.99875,
+            "delta_roleB_iia_cutB": 0.12765,
+            "delta_roleB_iia_cutAll": 0.132,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0
+          }
+        },
+        "func_cka_auto": {
+          "sizes_ABC": [
+            17,
+            22,
+            9
+          ],
+          "leak_A_mean_port": 0.0102,
+          "leak_B_mean_port": 0.1029,
+          "leak_all_total_mass": 0.2262,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.999381959438324,
+                0.9321295022964478,
+                0.9987531304359436
+              ],
+              "macro": 0.9767548640569051,
+              "per_role": {
+                "A": {
+                  "joint": 0.999381959438324,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.999381959438324,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1618
+                },
+                "B": {
+                  "joint": 0.9321295022964478,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9321295022964478,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.018057284876704216,
+                  "n_informative": 1606
+                },
+                "C": {
+                  "joint": 0.9987531304359436,
+                  "outA_want": 1.0,
+                  "outB_want": 0.9987531304359436,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 0.9987531304359436,
+                  "outC_base": 0.0,
+                  "n_informative": 1604
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "iia": {
+              "joint": [
+                0.998763918876648,
+                0.9669987559318542,
+                1.0
+              ],
+              "macro": 0.9885875582695007,
+              "per_role": {
+                "A": {
+                  "joint": 0.998763918876648,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.998763918876648,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1618
+                },
+                "B": {
+                  "joint": 0.9669987559318542,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9669987559318542,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.010585305280983448,
+                  "n_informative": 1606
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1604
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleA_iia_intact": 0.99938,
+            "roleA_iia_cutA": 0.99753,
+            "roleA_iia_cutAll": 0.99876,
+            "delta_roleA_iia_cutA": -0.00185,
+            "delta_roleA_iia_cutAll": -0.00062,
+            "classification": "Already_Clean_Bridge"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleB_iia_intact": 0.93213,
+            "roleB_iia_cutB": 0.96513,
+            "roleB_iia_cutAll": 0.967,
+            "delta_roleB_iia_cutB": 0.033,
+            "delta_roleB_iia_cutAll": 0.03487,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              1.0,
+              0.9974400043487549,
+              0.9761600017547607
+            ],
+            "delta_acc_C": -0.02384
+          }
+        }
+      }
+    },
+    {
+      "seed": 117,
+      "identity_max_diff": 0.0,
+      "func_cka_auto_meta": {
+        "auto_perm": [
+          0,
+          2,
+          1
+        ],
+        "best6_perm": [
+          0,
+          2,
+          1
+        ],
+        "exact_perm_match": true,
+        "kout_diag_purity": 0.9068,
+        "kout_mass_matrix": [
+          [
+            0.9446,
+            0.0526,
+            0.0028
+          ],
+          [
+            0.0004,
+            0.0109,
+            0.9888
+          ],
+          [
+            0.1087,
+            0.7871,
+            0.1042
+          ]
+        ],
+        "sizes_ABC": [
+          4,
+          37,
+          7
+        ]
+      },
+      "func_cka_auto_iia": {
+        "joint": [
+          0.06832297891378403,
+          0.9974984526634216,
+          1.0
+        ],
+        "macro": 0.6886071438590685,
+        "per_role": {
+          "A": {
+            "joint": 0.06832297891378403,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.06832297891378403,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.8248447179794312,
+            "n_informative": 1610
+          },
+          "B": {
+            "joint": 0.9974984526634216,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.9974984526634216,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.0006253908504731953,
+            "n_informative": 1599
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1595
+          }
+        }
+      },
+      "func_cka_wkm_best6_iia": {
+        "joint": [
+          0.06832297891378403,
+          0.9974984526634216,
+          1.0
+        ],
+        "macro": 0.6886071438590685,
+        "per_role": {
+          "A": {
+            "joint": 0.06832297891378403,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.06832297891378403,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.8248447179794312,
+            "n_informative": 1610
+          },
+          "B": {
+            "joint": 0.9974984526634216,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.9974984526634216,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.0006253908504731953,
+            "n_informative": 1599
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1595
+          }
+        }
+      },
+      "partitions": {
+        "voronoi": {
+          "sizes_ABC": [
+            5,
+            26,
+            17
+          ],
+          "leak_A_mean_port": 0.3321,
+          "leak_B_mean_port": 0.0137,
+          "leak_all_total_mass": 0.6916,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.010559006594121456,
+                0.9993746280670166,
+                1.0
+              ],
+              "macro": 0.6699778782203794,
+              "per_role": {
+                "A": {
+                  "joint": 0.010559006594121456,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.010559006594121456,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.9633540511131287,
+                  "n_informative": 1610
+                },
+                "B": {
+                  "joint": 0.9993746280670166,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9993746280670166,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1599
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1595
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.36959999799728394
+            ],
+            "delta_acc_C": -0.6304,
+            "iia": {
+              "joint": [
+                0.3708074390888214,
+                0.33458411693573,
+                0.35736677050590515
+              ],
+              "macro": 0.35425277551015216,
+              "per_role": {
+                "A": {
+                  "joint": 0.3708074390888214,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.3708074390888214,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.16459627449512482,
+                  "n_informative": 1610
+                },
+                "B": {
+                  "joint": 0.33458411693573,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.33458411693573,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.16823014616966248,
+                  "n_informative": 1599
+                },
+                "C": {
+                  "joint": 0.35736677050590515,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.35736677050590515,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.16238243877887726,
+                  "n_informative": 1595
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.3440000116825104
+            ],
+            "delta_acc_C": -0.656,
+            "roleA_iia_intact": 0.01056,
+            "roleA_iia_cutA": 0.34224,
+            "roleA_iia_cutAll": 0.37081,
+            "delta_roleA_iia_cutA": 0.33168,
+            "delta_roleA_iia_cutAll": 0.36025,
+            "classification": "Type_I_NoBridge_DirectRecompute"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleB_iia_intact": 0.99937,
+            "roleB_iia_cutB": 0.99937,
+            "roleB_iia_cutAll": 0.33458,
+            "delta_roleB_iia_cutB": 0.0,
+            "delta_roleB_iia_cutAll": -0.66479,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              0.7531200110912323,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0
+          }
+        },
+        "func_cka_auto": {
+          "sizes_ABC": [
+            4,
+            37,
+            7
+          ],
+          "leak_A_mean_port": 0.2292,
+          "leak_B_mean_port": 0.0063,
+          "leak_all_total_mass": 0.4711,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.06832297891378403,
+                0.9974984526634216,
+                1.0
+              ],
+              "macro": 0.6886071438590685,
+              "per_role": {
+                "A": {
+                  "joint": 0.06832297891378403,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.06832297891378403,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.8248447179794312,
+                  "n_informative": 1610
+                },
+                "B": {
+                  "joint": 0.9974984526634216,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9974984526634216,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0006253908504731953,
+                  "n_informative": 1599
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1595
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.46720001101493835
+            ],
+            "delta_acc_C": -0.5328,
+            "iia": {
+              "joint": [
+                0.45403727889060974,
+                0.41525954008102417,
+                0.4394984245300293
+              ],
+              "macro": 0.43626508116722107,
+              "per_role": {
+                "A": {
+                  "joint": 0.45403727889060974,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.45403727889060974,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.14906832575798035,
+                  "n_informative": 1610
+                },
+                "B": {
+                  "joint": 0.41525954008102417,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.41525954008102417,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.15134459733963013,
+                  "n_informative": 1599
+                },
+                "C": {
+                  "joint": 0.4394984245300293,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.4394984245300293,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.14921629428863525,
+                  "n_informative": 1595
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.4431999921798706
+            ],
+            "delta_acc_C": -0.5568,
+            "roleA_iia_intact": 0.06832,
+            "roleA_iia_cutA": 0.43354,
+            "roleA_iia_cutAll": 0.45404,
+            "delta_roleA_iia_cutA": 0.36522,
+            "delta_roleA_iia_cutAll": 0.38571,
+            "classification": "Type_I_NoBridge_DirectRecompute"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleB_iia_intact": 0.9975,
+            "roleB_iia_cutB": 0.9975,
+            "roleB_iia_cutAll": 0.41526,
+            "delta_roleB_iia_cutB": 0.0,
+            "delta_roleB_iia_cutAll": -0.58224,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              0.8979200005531311,
+              1.0,
+              0.9998399972915649
+            ],
+            "delta_acc_C": -0.00016
+          }
+        }
+      }
+    },
+    {
+      "seed": 118,
+      "identity_max_diff": 0.0,
+      "func_cka_auto_meta": {
+        "auto_perm": [
+          1,
+          2,
+          0
+        ],
+        "best6_perm": [
+          1,
+          2,
+          0
+        ],
+        "exact_perm_match": true,
+        "kout_diag_purity": 0.9637,
+        "kout_mass_matrix": [
+          [
+            0.0167,
+            0.9817,
+            0.0016
+          ],
+          [
+            0.0038,
+            0.0008,
+            0.9954
+          ],
+          [
+            0.9138,
+            0.0313,
+            0.0549
+          ]
+        ],
+        "sizes_ABC": [
+          15,
+          21,
+          12
+        ]
+      },
+      "func_cka_auto_iia": {
+        "joint": [
+          0.0006309148157015443,
+          0.19374999403953552,
+          1.0
+        ],
+        "macro": 0.3981269696184124,
+        "per_role": {
+          "A": {
+            "joint": 0.0006309148157015443,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.0006309148157015443,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.9968454241752625,
+            "n_informative": 1585
+          },
+          "B": {
+            "joint": 0.19374999403953552,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.19374999403953552,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.4518750011920929,
+            "n_informative": 1600
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1606
+          }
+        }
+      },
+      "func_cka_wkm_best6_iia": {
+        "joint": [
+          0.0006309148157015443,
+          0.19374999403953552,
+          1.0
+        ],
+        "macro": 0.3981269696184124,
+        "per_role": {
+          "A": {
+            "joint": 0.0006309148157015443,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.0006309148157015443,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.9968454241752625,
+            "n_informative": 1585
+          },
+          "B": {
+            "joint": 0.19374999403953552,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.19374999403953552,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.4518750011920929,
+            "n_informative": 1600
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1606
+          }
+        }
+      },
+      "partitions": {
+        "voronoi": {
+          "sizes_ABC": [
+            18,
+            17,
+            13
+          ],
+          "leak_A_mean_port": 0.2163,
+          "leak_B_mean_port": 0.2744,
+          "leak_all_total_mass": 0.9815,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.0012618296314030886,
+                0.046875,
+                1.0
+              ],
+              "macro": 0.3493789432104677,
+              "per_role": {
+                "A": {
+                  "joint": 0.0012618296314030886,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.0012618296314030886,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.9930599331855774,
+                  "n_informative": 1585
+                },
+                "B": {
+                  "joint": 0.046875,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.046875,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.8037499785423279,
+                  "n_informative": 1600
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1606
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.19840000569820404
+            ],
+            "delta_acc_C": -0.8016,
+            "iia": {
+              "joint": [
+                0.21451103687286377,
+                0.19374999403953552,
+                0.2017434686422348
+              ],
+              "macro": 0.20333483318487802,
+              "per_role": {
+                "A": {
+                  "joint": 0.21451103687286377,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.21451103687286377,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.2031545788049698,
+                  "n_informative": 1585
+                },
+                "B": {
+                  "joint": 0.19374999403953552,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.19374999403953552,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.20812499523162842,
+                  "n_informative": 1600
+                },
+                "C": {
+                  "joint": 0.2017434686422348,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.2017434686422348,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.20672477781772614,
+                  "n_informative": 1606
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.2639999985694885
+            ],
+            "delta_acc_C": -0.736,
+            "roleA_iia_intact": 0.00126,
+            "roleA_iia_cutA": 0.26057,
+            "roleA_iia_cutAll": 0.21451,
+            "delta_roleA_iia_cutA": 0.25931,
+            "delta_roleA_iia_cutAll": 0.21325,
+            "classification": "Type_I_NoBridge_DirectRecompute"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.41280001401901245
+            ],
+            "delta_acc_C": -0.5872,
+            "roleB_iia_intact": 0.04688,
+            "roleB_iia_cutB": 0.39625,
+            "roleB_iia_cutAll": 0.19375,
+            "delta_roleB_iia_cutB": 0.34938,
+            "delta_roleB_iia_cutAll": 0.14687,
+            "classification": "Type_I_NoBridge_DirectRecompute"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              0.9475199997425079,
+              0.9246399939060211,
+              0.9830399990081787
+            ],
+            "delta_acc_C": -0.01696
+          }
+        },
+        "func_cka_auto": {
+          "sizes_ABC": [
+            15,
+            21,
+            12
+          ],
+          "leak_A_mean_port": 0.2651,
+          "leak_B_mean_port": 0.1146,
+          "leak_all_total_mass": 0.7593,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.0006309148157015443,
+                0.19374999403953552,
+                1.0
+              ],
+              "macro": 0.3981269696184124,
+              "per_role": {
+                "A": {
+                  "joint": 0.0006309148157015443,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.0006309148157015443,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.9968454241752625,
+                  "n_informative": 1585
+                },
+                "B": {
+                  "joint": 0.19374999403953552,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.19374999403953552,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.4518750011920929,
+                  "n_informative": 1600
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1606
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.2240000069141388
+            ],
+            "delta_acc_C": -0.776,
+            "iia": {
+              "joint": [
+                0.24037854373455048,
+                0.21562500298023224,
+                0.22415940463542938
+              ],
+              "macro": 0.22672098378340402,
+              "per_role": {
+                "A": {
+                  "joint": 0.24037854373455048,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.24037854373455048,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.2094637155532837,
+                  "n_informative": 1585
+                },
+                "B": {
+                  "joint": 0.21562500298023224,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.21562500298023224,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.1899999976158142,
+                  "n_informative": 1600
+                },
+                "C": {
+                  "joint": 0.22415940463542938,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.22415940463542938,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.20298878848552704,
+                  "n_informative": 1606
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.2752000093460083
+            ],
+            "delta_acc_C": -0.7248,
+            "roleA_iia_intact": 0.00063,
+            "roleA_iia_cutA": 0.24543,
+            "roleA_iia_cutAll": 0.24038,
+            "delta_roleA_iia_cutA": 0.24479,
+            "delta_roleA_iia_cutAll": 0.23975,
+            "classification": "Type_I_NoBridge_DirectRecompute"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.651199996471405
+            ],
+            "delta_acc_C": -0.3488,
+            "roleB_iia_intact": 0.19375,
+            "roleB_iia_cutB": 0.63313,
+            "roleB_iia_cutAll": 0.21563,
+            "delta_roleB_iia_cutB": 0.43938,
+            "delta_roleB_iia_cutAll": 0.02188,
+            "classification": "Type_I_NoBridge_DirectRecompute"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              0.8292799890041351,
+              1.0,
+              0.9995199978351593
+            ],
+            "delta_acc_C": -0.00048
+          }
+        }
+      }
+    },
+    {
+      "seed": 119,
+      "identity_max_diff": 0.0,
+      "func_cka_auto_meta": {
+        "auto_perm": [
+          0,
+          1,
+          2
+        ],
+        "best6_perm": [
+          0,
+          1,
+          2
+        ],
+        "exact_perm_match": true,
+        "kout_diag_purity": 0.9412,
+        "kout_mass_matrix": [
+          [
+            0.9958,
+            0.0033,
+            0.001
+          ],
+          [
+            0.0256,
+            0.9582,
+            0.0162
+          ],
+          [
+            0.0722,
+            0.0583,
+            0.8695
+          ]
+        ],
+        "sizes_ABC": [
+          23,
+          17,
+          8
+        ]
+      },
+      "func_cka_auto_iia": {
+        "joint": [
+          1.0,
+          0.8753933310508728,
+          1.0
+        ],
+        "macro": 0.9584644436836243,
+        "per_role": {
+          "A": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1578
+          },
+          "B": {
+            "joint": 0.8753933310508728,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.8753933310508728,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.0402769036591053,
+            "n_informative": 1589
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1588
+          }
+        }
+      },
+      "func_cka_wkm_best6_iia": {
+        "joint": [
+          1.0,
+          0.8753933310508728,
+          1.0
+        ],
+        "macro": 0.9584644436836243,
+        "per_role": {
+          "A": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 0.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1578
+          },
+          "B": {
+            "joint": 0.8753933310508728,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 0.8753933310508728,
+            "outA_base": 1.0,
+            "outB_base": 0.0,
+            "outC_base": 0.0402769036591053,
+            "n_informative": 1589
+          },
+          "C": {
+            "joint": 1.0,
+            "outA_want": 1.0,
+            "outB_want": 1.0,
+            "outC_want": 1.0,
+            "outA_base": 1.0,
+            "outB_base": 1.0,
+            "outC_base": 0.0,
+            "n_informative": 1588
+          }
+        }
+      },
+      "partitions": {
+        "voronoi": {
+          "sizes_ABC": [
+            17,
+            20,
+            11
+          ],
+          "leak_A_mean_port": 0.2332,
+          "leak_B_mean_port": 0.1107,
+          "leak_all_total_mass": 0.6877,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                0.43536120653152466,
+                0.757709264755249,
+                1.0
+              ],
+              "macro": 0.7310234904289246,
+              "per_role": {
+                "A": {
+                  "joint": 0.43536120653152466,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.43536120653152466,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.2598225474357605,
+                  "n_informative": 1578
+                },
+                "B": {
+                  "joint": 0.757709264755249,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.757709264755249,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.07551919668912888,
+                  "n_informative": 1589
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1588
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.8560000061988831
+            ],
+            "delta_acc_C": -0.144,
+            "iia": {
+              "joint": [
+                0.8422053456306458,
+                0.8174952864646912,
+                0.8595718145370483
+              ],
+              "macro": 0.839757482210795,
+              "per_role": {
+                "A": {
+                  "joint": 0.8422053456306458,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.8422053456306458,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.04055766761302948,
+                  "n_informative": 1578
+                },
+                "B": {
+                  "joint": 0.8174952864646912,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.8174952864646912,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.045311518013477325,
+                  "n_informative": 1589
+                },
+                "C": {
+                  "joint": 0.8595718145370483,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.8595718145370483,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.04282115772366524,
+                  "n_informative": 1588
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.897599995136261
+            ],
+            "delta_acc_C": -0.1024,
+            "roleA_iia_intact": 0.43536,
+            "roleA_iia_cutA": 0.90875,
+            "roleA_iia_cutAll": 0.84221,
+            "delta_roleA_iia_cutA": 0.47338,
+            "delta_roleA_iia_cutAll": 0.40684,
+            "classification": "Type_I_NoBridge_DirectRecompute"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.9599999785423279
+            ],
+            "delta_acc_C": -0.04,
+            "roleB_iia_intact": 0.75771,
+            "roleB_iia_cutB": 0.95469,
+            "roleB_iia_cutAll": 0.8175,
+            "delta_roleB_iia_cutB": 0.19698,
+            "delta_roleB_iia_cutAll": 0.05979,
+            "classification": "Type_II_LatentBridge_BypassInterference"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              0.974559998512268,
+              1.0,
+              0.9945599913597107
+            ],
+            "delta_acc_C": -0.00544
+          }
+        },
+        "func_cka_auto": {
+          "sizes_ABC": [
+            23,
+            17,
+            8
+          ],
+          "leak_A_mean_port": 0.0052,
+          "leak_B_mean_port": 0.0457,
+          "leak_all_total_mass": 0.1019,
+          "mass_match_max_err": 0.0,
+          "intact": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "iia": {
+              "joint": [
+                1.0,
+                0.8753933310508728,
+                1.0
+              ],
+              "macro": 0.9584644436836243,
+              "per_role": {
+                "A": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1578
+                },
+                "B": {
+                  "joint": 0.8753933310508728,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.8753933310508728,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0402769036591053,
+                  "n_informative": 1589
+                },
+                "C": {
+                  "joint": 1.0,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 1.0,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.0,
+                  "n_informative": 1588
+                }
+              }
+            }
+          },
+          "cut_all_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.9904000163078308
+            ],
+            "delta_acc_C": -0.0096,
+            "iia": {
+              "joint": [
+                0.9822559952735901,
+                0.9804908633232117,
+                0.99055415391922
+              ],
+              "macro": 0.984433670838674,
+              "per_role": {
+                "A": {
+                  "joint": 0.9822559952735901,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9822559952735901,
+                  "outA_base": 0.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.005069708451628685,
+                  "n_informative": 1578
+                },
+                "B": {
+                  "joint": 0.9804908633232117,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.9804908633232117,
+                  "outA_base": 1.0,
+                  "outB_base": 0.0,
+                  "outC_base": 0.0069225928746163845,
+                  "n_informative": 1589
+                },
+                "C": {
+                  "joint": 0.99055415391922,
+                  "outA_want": 1.0,
+                  "outB_want": 1.0,
+                  "outC_want": 0.99055415391922,
+                  "outA_base": 1.0,
+                  "outB_base": 1.0,
+                  "outC_base": 0.002518891589716077,
+                  "n_informative": 1588
+                }
+              }
+            }
+          },
+          "cut_A_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0,
+            "roleA_iia_intact": 1.0,
+            "roleA_iia_cutA": 0.99873,
+            "roleA_iia_cutAll": 0.98226,
+            "delta_roleA_iia_cutA": -0.00127,
+            "delta_roleA_iia_cutAll": -0.01774,
+            "classification": "Already_Clean_Bridge"
+          },
+          "cut_B_to_C": {
+            "acc": [
+              1.0,
+              1.0,
+              0.9904000163078308
+            ],
+            "delta_acc_C": -0.0096,
+            "roleB_iia_intact": 0.87539,
+            "roleB_iia_cutB": 0.97986,
+            "roleB_iia_cutAll": 0.98049,
+            "delta_roleB_iia_cutB": 0.10447,
+            "delta_roleB_iia_cutAll": 0.1051,
+            "classification": "Already_Clean_Bridge"
+          },
+          "random_nonC_mass_matched": {
+            "acc_mean": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "delta_acc_C": 0.0
+          }
+        }
+      }
+    }
+  ]
+}
