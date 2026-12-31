@@ -1,0 +1,1834 @@
+{
+  "metadata": {
+    "suite": "TNN Version 10 Extended Master Suite (Part XXI: Experiments 92-99)",
+    "offline": true,
+    "zero_nonfinite_verified": true,
+    "three_gate_sanity_verified": true,
+    "exp97_zero_backward_verified": true,
+    "exp98_zero_weight_drift_sha256_verified": true,
+    "exp95_frozen_honest_boundary": true
+  },
+  "protected_assets_sha256": {
+    "all_match": true,
+    "files": {
+      "papers/Translate_Neural_Network_v8.tex": {
+        "expected": "274c675599e3fb0ce4aa05afa67c5ee09935d049b1608cd0a9a285f35d18ccce",
+        "actual": "274c675599e3fb0ce4aa05afa67c5ee09935d049b1608cd0a9a285f35d18ccce",
+        "match": true
+      },
+      "papers/Translate_Neural_Network_v8.pdf": {
+        "expected": "e3963b043216eb1bbebb6c519649ab058c419e9f125dfa21b6f81e95c7d99960",
+        "actual": "e3963b043216eb1bbebb6c519649ab058c419e9f125dfa21b6f81e95c7d99960",
+        "match": true
+      },
+      "papers/Translate_Neural_Network_v9.tex": {
+        "expected": "d16e20744cd172f0f9b2ce5479da20fd47b69fb4d508584738c553c6012ed978",
+        "actual": "d16e20744cd172f0f9b2ce5479da20fd47b69fb4d508584738c553c6012ed978",
+        "match": true
+      },
+      "papers/Translate_Neural_Network_v9.pdf": {
+        "expected": "19d76172367ceee4a1433b123d0c8d4efd669b727edd9c3802e2d3bc32703c75",
+        "actual": "19d76172367ceee4a1433b123d0c8d4efd669b727edd9c3802e2d3bc32703c75",
+        "match": true
+      },
+      "packages/tnn_toolkit/pyproject.toml": {
+        "expected": "66aa543c0e406339e9b5298510260a3e86f8c2cbd4067327d3d4fe8c9072c400",
+        "actual": "66aa543c0e406339e9b5298510260a3e86f8c2cbd4067327d3d4fe8c9072c400",
+        "match": true
+      }
+    }
+  },
+  "figures": {
+    "fig_v10_morphological_decompiler": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_morphological_decompiler.png",
+      "suite_pdf": "sonnet_geonet/results_v10_suite/figures/fig_v10_morphological_decompiler.pdf",
+      "repo_png": "figures/fig_v10_morphological_decompiler.png",
+      "repo_pdf": "figures/fig_v10_morphological_decompiler.pdf"
+    },
+    "fig_v10_relu_lowrank_continual_and_critwin": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_relu_lowrank_continual_and_critwin.png",
+      "suite_pdf": "sonnet_geonet/results_v10_suite/figures/fig_v10_relu_lowrank_continual_and_critwin.pdf",
+      "repo_png": "figures/fig_v10_relu_lowrank_continual_and_critwin.png",
+      "repo_pdf": "figures/fig_v10_relu_lowrank_continual_and_critwin.pdf"
+    },
+    "fig_v10_softbody_embodied_geonet": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_softbody_embodied_geonet.png",
+      "suite_pdf": "sonnet_geonet/results_v10_suite/figures/fig_v10_softbody_embodied_geonet.pdf",
+      "repo_png": "figures/fig_v10_softbody_embodied_geonet.png",
+      "repo_pdf": "figures/fig_v10_softbody_embodied_geonet.pdf"
+    },
+    "fig_v10_switchboard_m8_ior_phasediagram": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_switchboard_m8_ior_phasediagram.png",
+      "suite_pdf": "sonnet_geonet/results_v10_suite/figures/fig_v10_switchboard_m8_ior_phasediagram.pdf",
+      "repo_png": "figures/fig_v10_switchboard_m8_ior_phasediagram.png",
+      "repo_pdf": "figures/fig_v10_switchboard_m8_ior_phasediagram.pdf"
+    },
+    "fig_v10_priorityA_settlement": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_priorityA_settlement.png",
+      "suite_pdf": "sonnet_geonet/results_v10_suite/figures/fig_v10_priorityA_settlement.pdf",
+      "repo_png": "figures/fig_v10_priorityA_settlement.png",
+      "repo_pdf": "figures/fig_v10_priorityA_settlement.pdf"
+    },
+    "fig_v10_roundtrip_recompiler": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_roundtrip_recompiler.png",
+      "suite_pdf": "sonnet_geonet/results_v10_suite/figures/fig_v10_roundtrip_recompiler.pdf",
+      "repo_png": "figures/fig_v10_roundtrip_recompiler.png",
+      "repo_pdf": "figures/fig_v10_roundtrip_recompiler.pdf"
+    },
+    "fig_v10_geometric_lora": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_geometric_lora.png",
+      "suite_pdf": "sonnet_geonet/results_v10_suite/figures/fig_v10_geometric_lora.pdf",
+      "repo_png": "figures/fig_v10_geometric_lora.png",
+      "repo_pdf": "figures/fig_v10_geometric_lora.pdf"
+    }
+  },
+  "verified_claims": [
+    {
+      "id": "C1_Exp92A_Decompiler",
+      "claim": "Zero-weight morphological decompilation extracts Pure-Python Z_5 circuits from GeoNet 3D geometry with strong isolated causal fidelity and counterfactual agreement vs FrozenBridge and zero-weight DenseGRU splits.",
+      "evidence": "GeoNet-Bridge iso_625=0.752, cf_agree=0.842 vs FrozenBridge (0.113, 0.111, p=0.001953); GeoNet-T2026 iso_625=0.712, cf_agree=0.802 vs DenseGRU-IndexSplit (0.331, p=0.027344; cf_agree=0.235, p=0.001953)."
+    },
+    {
+      "id": "C2_Exp92B_DynamicDecompiler",
+      "claim": "Pure-geometry trajectory conductance decompiles dynamic polymorphic GeoNets from 50/1,250 probes to bit-exact Pure-Python programs across all 1,250 unseen inputs.",
+      "evidence": "M1 exact1250=0.960 (9/10 100%, p=0.003906), M2 exact1250=1.000 (10/10 100%, p=0.001953) vs M3_Static (0.600, 0/10 100%, swap_agree=0.200)."
+    },
+    {
+      "id": "C3_Exp93A_Critique1_SE3_vs_OR_ReLU",
+      "claim": "Even after replacing sigmoid with native exact-zero-cutoff ReLU (Bilinear 41p & SphereCone 43p) trained to 1.0000 and aligned under full O(r), unmasked M=2..16 continual coexistence fails on compact O(r) (and FixedBox R=3.5) due to isotropic sphere crowding, whereas non-compact SE(3) translation (GeoNet-Sheet-Expand) sustains near-perfect coexistence with O(1) 39p bridges.",
+      "evidence": "At M=16: GeoNet-Expand coex=1.000 vs GeoNet-FixedBox=0.627 (p=0.001953), LowRank-ReLU-Bilin=0.226 (p=0.001953), LowRank-ReLU-Cone=0.237 (p=0.001953); even SphereCone r=16 (212p) yields coex=0.277."
+    },
+    {
+      "id": "C4_Exp93B_Grid_ReLU_Showdown",
+      "claim": "On 2D cortical grids (Socket-5D FewShot-125), ReLU-SphereCone improves over LowRank-ReLU-Bilinear, yet 39p GeoNet retains a large, statistically significant selectivity advantage over both ReLU low-rank baselines and matches O(M) Dense-OracleSurgery.",
+      "evidence": "93B M9_FewShot125: GeoNet=0.986 vs ReLU-Bilin=0.382 (p=0.001953), ReLU-Cone=0.736 (p=0.001953), Dense=0.969. 93B M16_FewShot125: GeoNet=0.983 vs ReLU-Bilin=0.566 (p=0.009766), ReLU-Cone=0.683 (p=0.001953), Dense=0.970."
+    },
+    {
+      "id": "C5_Exp94_EmbodiedSoftBody",
+      "claim": "Co-locating GeoNet elements on 3D Hookean mass-spring body nodes enables context-bit-free posture switching, zero-weight pure-geometry a-priori lesion localization, and zero-retraining cohesive elastic self-healing.",
+      "evidence": "94A: Embodied-GeoNet acc=1.000 (10/10, flip=1.000) vs Dense/ReLU 0.600 (0/10, p=0.001953). 94B: LimbAB=0.875, Region12=0.917, rho=0.757, AUC25=0.798, bisect->reattach C=0.200->1.000 (+0.800, p=0.001953)."
+    },
+    {
+      "id": "C6_Exp96A_DeltaSweep_and_BlockOrtho_OM_vs_O1",
+      "claim": "Continuous lattice spacing Delta in {1.5..5.0} exhibits a clean interference-to-isolation phase transition, and mask-free LowRank-ReLU-BlockOrtho (r=3M, exact 0.0 cross-blocks) proves that linear rank-based isolation scales at O(M) parameters (82p->628p at M=16) whereas non-compact SE(3) GeoNet-Expand stays O(1) (39p) with superior Bridge C selectivity.",
+      "evidence": "96A-1 M=16 Coex: D=1.5 0.293 (Fro=17.10) -> D=3.5 0.879 -> D=5.0 1.000 (Fro=1.28). 96A-2 M=16: BlockOrtho-r48 (628p, zero_frac=1.000) Coex=1.000, AccC=0.680 vs GeoNet-Expand (39p, O(1)) Coex=1.000, AccC=1.000 (AccC p=0.125000) vs StrictCone-r3 (43p) Coex=0.218 (p=0.001953)."
+    },
+    {
+      "id": "C7_Exp96B_CoarseToFine_GrowthCone",
+      "claim": "Task-agnostic coarse-to-fine growth-cone annealing (sigma_ext: 2.0 -> 0.6) breaks the M=16 outer-ring Gaussian distance-gradient horizon of Exp 93C from blind origin with zero oracle coordinates.",
+      "evidence": "96B (steps_2500): Fixed 0.6 + Step300 All=0.520 (Outer=0.200, 0/6) -> C2F + Step300 All=1.000 (Outer=1.000, 6/6, p=0.015625) -> C2F + CritWin All=1.000 (Outer=1.000, 6/6, p=0.015625)."
+    },
+    {
+      "id": "C8_Exp96C_Fair_BodyInformed_Controls",
+      "claim": "Even when non-spatial DenseGRU and LowRank-ReLU baselines receive explicit proprioceptive body buses (1140-1460 extra params) and tie Clean=1.000, Embodied-GeoNet (0p bus) preserves simultaneous exact SE(3) rigid invariance and 100% immunity to proprioceptive bus faults with ~3x shorter physical wiring.",
+      "evidence": "96C-1: Embodied-GeoNet Clean=1.000, SE3=1.000, BusFault=1.000 vs Body-Dense-XYZ (SE3=0.558, p=0.001953; BusFault=0.966, p=0.001953), Body-ReLU-XYZ (SE3=0.589, p=0.001953), Body-Dense-Strain (SE3=1.000, BusFault=0.878, p=0.001953). 96C-2 Wire Length: GeoNet=0.672 vs Dense=1.957 (p=0.001953)."
+    },
+    {
+      "id": "C9_Exp97_Bidirectional_ZeroGrad_Recompiler_and_AutoRepair",
+      "claim": "GeoNet supports bidirectional morphological compilation (Decompile -> Python Edit -> Zero-Gradient 3D Recompile with zero backward()) across dynamic switchboards, modular sheets, SE(3) operator tile hot-swaps, and automated 3-fault diagnosis & surgical repair (while 97A task-agnostic TierReg increases 100%-exact isolated seeds from 5/10 to 7/10 without a statistically significant mean shift over Exp 92A).",
+      "evidence": "97A TierReg: iso_625=0.760 (7/10 100%), cf=0.840, DAG=0.50 (vs Exp92A Bridge iso=0.752, p=1.000000 n.s.). 97B (0 backward): Edit 1a M1 Invert=1.000 (10/10), Lock=1.000 (10/10); Edit 1b Sheet Reroute=0.926, SwapOrd=0.916; Edit 2 Tile HotSwap Sub=0.926 (2/10), Mul=0.975 (2/10). 97C Auto-Repair: Diag=1.000 (30 trials), Pre=0.067 -> Post=0.919 (p=0.000002)."
+    },
+    {
+      "id": "C10_Exp98_Geometric_LoRA_and_ShapeCartridges",
+      "claim": "With 100% frozen neural weights (SHA-256 0.0000% drift across 10/10 seeds), Geometric LoRA significantly outperforms parameter-matched Weight-LoRA on physical-spring actuator routing, modular sheet composition, and continual 3-task retention via 156-byte Shape Cartridges (while achieving statistical parity with a numerical edge on Regime I-a port rewiring).",
+      "evidence": "Regime I-a Rewiring (165p vs 165p): GeoLoRA=0.743 (joint=0.332) vs WL=0.693 (joint=0.192, mean p=0.375000 n.s.); Regime I-b Spring (56p vs 65p): GeoLoRA-Spring=0.938 vs WL=0.588 (p=0.001953); Regime II Sheet (39p vs 50p): GeoLoRA=0.929 vs WL=0.229 (p=0.001953); Continual 3-Task Cartridges (156B/task): GeoLoRA Mean=0.909 (Old12=0.924) vs Seq-WL Mean=0.218 (Old12=0.207, p=0.001953)."
+    }
+  ],
+  "scoped_limitations_and_nulls": [
+    {
+      "id": "L1_Exp92A_OracleWeightRead_and_Intact25",
+      "finding": "In Exp 92A, intact 25-probing alone gives 1.000 even on DenseGRU-RandomSplit (redundant intact readout artifact); only isolated-boundary probing (iso_625) and counterfactual agreement (cf_agree) separate GeoNet from zero-weight DenseGRU. Moreover, if reading neural weights is permitted (DenseGRU-KoutArgmax), weight-based partitioning reaches 1.000/0.999 and exceeds GeoNet-Bridge's 0.752/0.842 because ~half of GeoNet seeds retain residual input-to-C bypass."
+    },
+    {
+      "id": "L2_Exp93_Rules13_and_SE3_Docking",
+      "finding": "As noted in Critique 2, Rules 1-3 structurally prevent retrograde backflow (K[old,new]=0), so sheet retention measures cross-specialist sheet interference rather than retrograde plasticity, and SE(3) inward output-port alignment is an explicit docking protocol. Dense-OracleSurgery with manual block-diagonal zero masks trivially maintains 1.000 sheet coexistence at O(M) coupling parameter cost."
+    },
+    {
+      "id": "L2b_Exp93C_OuterRing_GradientHorizon_Null",
+      "finding": "In Exp 93C (M16_Full625), activity-dependent critical-window pruning did NOT produce a statistically significant rescue for blind-origin 39p GeoNet (fixed_step300=0.520 [inner 4/4=1.000, outer 0/6=0.200] -> activity_critwin=0.599 [inner 4/4=1.000, outer 1/6=0.332], p=0.8125). By contrast, activity_critwin significantly helped LowRank-ReLU-Bilinear (0.400 -> 0.518, p=0.0234) and lifted O(M) Dense-OracleSurgery to 1.000 (10/10). This isolates the M16_Full625 outer-ring plateau as an intrinsic Gaussian distance-gradient horizon of blind-origin initialization rather than solely premature Step-300 wiring pruning."
+    },
+    {
+      "id": "L3_Exp94B_LowRankReLU_UnsolvedSeeds",
+      "finding": "In Exp 94B, Body-Unlinked-LowRank-ReLU solved intact accuracy >=0.95 on only 5/10 seeds; evaluated strictly on those 5 solved seeds (Gate 1 isolation), LimbAB=0.075, Region12=0.117, rho=0.168, confirming zero physical localization even on solved seeds. Body-Unlinked-DenseGRU solved 10/10 intact seeds with high redundant robustness (0 cuts > 25% drop), trading off physical legibility for distributed redundancy."
+    },
+    {
+      "id": "L4_Exp95_M8_Switchboard_HorizonBoundary",
+      "finding": "Exp 95 empirical M=8, N=8 boundary: M4,N4 IOR=0.869+/-0.181 (>ceil 8/10, max=1.000, vs noIOR p=0.492188); M8,N8 IOR V0.45 T8=0.436 (>ceil 2/10, vs static p=0.083984); M8,N8 IOR V0.45 T12=0.241 (>ceil 0/10, vs static p=0.001953); M8,N8 IOR V0.75 T12=0.267 (>ceil 0/5, vs static p=0.062500). Non-significant or below-ceiling cells are reported transparently as the empirical horizon boundary of hard 1-port routing under Gumbel-ST."
+    },
+    {
+      "id": "L5_Exp96C2_PhysicalWire_DenseRecovery",
+      "finding": "In Exp 96C-2, even under physical wire snapping (d > 3.0), DenseGRU retains higher bisected accuracy (0.843 vs GeoNet 0.200) and recovers to 1.000 on blind physical re-attachment; GeoNet's physical advantage in 96C-2 is a ~2.9x shorter mean physical wire length (0.672 vs 1.957, p=0.001953) combined with 96C-1's simultaneous SE(3)+BusFault immunity."
+    },
+    {
+      "id": "L6_Exp97B_Edit3_MonolithicInPlaceBoundary",
+      "finding": "In Exp 97B Edit 3, rewriting the operator of a single monolithic 48-element bridge in place (without swapping a canonical operator tile) hits a sharp boundary: pure 3D qout_C repositioning stays near chance (sub=0.253, aff=0.255), and closed-form 25-probe Ridge readout recompilation (<1 ms, 0 backward) reaches partial accuracy (GeoNet hC sub=0.621, rC=0.600; DenseIdx hC=0.488, rC=0.538) because a frozen GRU trained solely on (A+B) mod 5 does not linearly span all nonlinear Z_5^2 functions. Full ~100% zero-gradient operator edits require modular SE(3) operator tile hot-swap (Edit 2: Sub=0.926, Mul=0.975)."
+    },
+    {
+      "id": "L7_Exp98_RegimeIII_ExpressivityBoundary_and_SharedInterface",
+      "finding": "In Exp 98 Regime III (unseen random nonlinear Z_5^2 -> Z_5 truth table), frozen-weight GeoLoRA-PosOnly (81p) is bounded near chance (0.264) while Weight-LoRA (90p) achieves 1.000 (p=0.001953); adding a trainable readout head (GeoLoRA+Head 186p) restores parity (1.000 vs Weight-LoRA 185p=1.000). Additionally, pure 3D port rewiring in Regime I-a requires a standardized shared symbol interface (SharedPortGeoNetBridge / Socket-5D) rather than private heterogeneous per-port embeddings."
+    }
+  ],
+  "exp96_highlights": {
+    "delta_sweep_M16": {
+      "D1.5": {
+        "coex": 0.29328,
+        "accC": 0.2,
+        "fro": 17.09851
+      },
+      "D2.0": {
+        "coex": 0.40192,
+        "accC": 0.22058,
+        "fro": 13.27966
+      },
+      "D2.5": {
+        "coex": 0.57233,
+        "accC": 0.46333,
+        "fro": 10.54611
+      },
+      "D3.0": {
+        "coex": 0.74809,
+        "accC": 0.8545,
+        "fro": 8.08859
+      },
+      "D3.5": {
+        "coex": 0.87922,
+        "accC": 0.99402,
+        "fro": 6.19861
+      },
+      "D4.0": {
+        "coex": 0.94615,
+        "accC": 1.0,
+        "fro": 4.18732
+      },
+      "D5.0": {
+        "coex": 0.9995,
+        "accC": 1.0,
+        "fro": 1.27919
+      }
+    },
+    "block_ortho_M16": {
+      "GeoNet-Delta": {
+        "rank": 3,
+        "coupling_active_params": 39,
+        "cross_zero_frac": {
+          "n": 10,
+          "mean": 0.65601,
+          "sd": 0.00036,
+          "median": 0.65611,
+          "min": 0.65543,
+          "max": 0.65651
+        },
+        "final_coex_all": {
+          "n": 10,
+          "mean": 0.9995,
+          "sd": 0.00106,
+          "median": 1.0,
+          "min": 0.99748,
+          "max": 1.0
+        },
+        "final_accC": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "grafting_iia_AB": {
+          "n": 10,
+          "mean": 0.9892,
+          "sd": 0.03085,
+          "median": 1.0,
+          "min": 0.9016,
+          "max": 1.0
+        }
+      },
+      "StrictCone-r3": {
+        "rank": 3,
+        "coupling_active_params": 43,
+        "cross_zero_frac": {
+          "n": 10,
+          "mean": 0.8381,
+          "sd": 0.00186,
+          "median": 0.83822,
+          "min": 0.83429,
+          "max": 0.84164
+        },
+        "final_coex_all": {
+          "n": 10,
+          "mean": 0.21817,
+          "sd": 0.00268,
+          "median": 0.21707,
+          "min": 0.2135,
+          "max": 0.22244
+        },
+        "final_accC": {
+          "n": 10,
+          "mean": 0.20029,
+          "sd": 0.00091,
+          "median": 0.2,
+          "min": 0.2,
+          "max": 0.20288
+        },
+        "grafting_iia_AB": {
+          "n": 10,
+          "mean": 0.19616,
+          "sd": 0.00776,
+          "median": 0.1952,
+          "min": 0.184,
+          "max": 0.2088
+        }
+      },
+      "BlockOrtho-r3M": {
+        "rank": 48,
+        "coupling_active_params": 628,
+        "cross_zero_frac": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "final_coex_all": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "final_accC": {
+          "n": 10,
+          "mean": 0.68,
+          "sd": 0.41312,
+          "median": 1.0,
+          "min": 0.2,
+          "max": 1.0
+        },
+        "grafting_iia_AB": {
+          "n": 10,
+          "mean": 0.67816,
+          "sd": 0.41553,
+          "median": 1.0,
+          "min": 0.184,
+          "max": 1.0
+        }
+      }
+    },
+    "block_ortho_M16_wilcoxon": {
+      "GeoNet_vs_StrictCone_r3_coex": {
+        "n": 10,
+        "delta_mean": 0.78132,
+        "delta_median": 0.78185,
+        "cohen_dz": 354.6955,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      },
+      "BlockOrtho_vs_StrictCone_r3_coex": {
+        "n": 10,
+        "delta_mean": 0.78183,
+        "delta_median": 0.78293,
+        "cohen_dz": 291.6124,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      },
+      "GeoNet_vs_BlockOrtho_coex": {
+        "n": 10,
+        "delta_mean": -0.0005,
+        "delta_median": 0.0,
+        "cohen_dz": -0.4743,
+        "n_wins": 0,
+        "n_ties": 8,
+        "n_losses": 2,
+        "p_value": 0.5
+      },
+      "GeoNet_vs_BlockOrtho_accC": {
+        "n": 10,
+        "delta_mean": 0.32,
+        "delta_median": 0.0,
+        "cohen_dz": 0.7746,
+        "n_wins": 4,
+        "n_ties": 6,
+        "n_losses": 0,
+        "p_value": 0.125
+      }
+    },
+    "coarse_to_fine_steps_hi": {
+      "steps_key": "steps_2500",
+      "cells": {
+        "fixed_0.6__fixed_step300": {
+          "all_accC": {
+            "n": 10,
+            "mean": 0.5199,
+            "sd": 0.41299,
+            "median": 0.2,
+            "min": 0.2,
+            "max": 1.0
+          },
+          "n_ge_95": 4,
+          "inner_accC": {
+            "n": 4,
+            "mean": 0.99976,
+            "sd": 0.00031,
+            "median": 0.99984,
+            "min": 0.99936,
+            "max": 1.0
+          },
+          "inner_n_ge_95": 4,
+          "outer_accC": {
+            "n": 6,
+            "mean": 0.2,
+            "sd": 0.0,
+            "median": 0.2,
+            "min": 0.2,
+            "max": 0.2
+          },
+          "outer_n_ge_95": 0,
+          "distractor_invariance": {
+            "n": 10,
+            "mean": 0.99981,
+            "sd": 0.00043,
+            "median": 1.0,
+            "min": 0.99872,
+            "max": 1.0
+          },
+          "target_coupling_share": {
+            "n": 10,
+            "mean": 0.30641,
+            "sd": 0.25223,
+            "median": 0.13195,
+            "min": 0.09293,
+            "max": 0.63071
+          }
+        },
+        "fixed_0.6__activity_critwin": {
+          "all_accC": {
+            "n": 10,
+            "mean": 0.52077,
+            "sd": 0.41219,
+            "median": 0.2048,
+            "min": 0.19872,
+            "max": 1.0
+          },
+          "n_ge_95": 4,
+          "inner_accC": {
+            "n": 4,
+            "mean": 0.99968,
+            "sd": 0.00037,
+            "median": 0.99968,
+            "min": 0.99936,
+            "max": 1.0
+          },
+          "inner_n_ge_95": 4,
+          "outer_accC": {
+            "n": 6,
+            "mean": 0.20149,
+            "sd": 0.00372,
+            "median": 0.20032,
+            "min": 0.19872,
+            "max": 0.20896
+          },
+          "outer_n_ge_95": 0,
+          "distractor_invariance": {
+            "n": 10,
+            "mean": 0.85826,
+            "sd": 0.20199,
+            "median": 0.97696,
+            "min": 0.41024,
+            "max": 1.0
+          },
+          "target_coupling_share": {
+            "n": 10,
+            "mean": 0.38071,
+            "sd": 0.2062,
+            "median": 0.24543,
+            "min": 0.16708,
+            "max": 0.63614
+          }
+        },
+        "coarse_2.0_to_0.6__fixed_step300": {
+          "all_accC": {
+            "n": 10,
+            "mean": 0.99994,
+            "sd": 0.00013,
+            "median": 1.0,
+            "min": 0.99968,
+            "max": 1.0
+          },
+          "n_ge_95": 10,
+          "inner_accC": {
+            "n": 4,
+            "mean": 0.99984,
+            "sd": 0.00018,
+            "median": 0.99984,
+            "min": 0.99968,
+            "max": 1.0
+          },
+          "inner_n_ge_95": 4,
+          "outer_accC": {
+            "n": 6,
+            "mean": 1.0,
+            "sd": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "outer_n_ge_95": 6,
+          "distractor_invariance": {
+            "n": 10,
+            "mean": 0.99987,
+            "sd": 0.00027,
+            "median": 1.0,
+            "min": 0.99936,
+            "max": 1.0
+          },
+          "target_coupling_share": {
+            "n": 10,
+            "mean": 0.38794,
+            "sd": 0.16722,
+            "median": 0.32086,
+            "min": 0.20945,
+            "max": 0.66371
+          }
+        },
+        "coarse_2.0_to_0.6__activity_critwin": {
+          "all_accC": {
+            "n": 10,
+            "mean": 0.99997,
+            "sd": 0.0001,
+            "median": 1.0,
+            "min": 0.99968,
+            "max": 1.0
+          },
+          "n_ge_95": 10,
+          "inner_accC": {
+            "n": 4,
+            "mean": 0.99992,
+            "sd": 0.00016,
+            "median": 1.0,
+            "min": 0.99968,
+            "max": 1.0
+          },
+          "inner_n_ge_95": 4,
+          "outer_accC": {
+            "n": 6,
+            "mean": 1.0,
+            "sd": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "outer_n_ge_95": 6,
+          "distractor_invariance": {
+            "n": 10,
+            "mean": 0.99994,
+            "sd": 0.0002,
+            "median": 1.0,
+            "min": 0.99936,
+            "max": 1.0
+          },
+          "target_coupling_share": {
+            "n": 10,
+            "mean": 0.29983,
+            "sd": 0.07267,
+            "median": 0.29586,
+            "min": 0.20228,
+            "max": 0.4581
+          }
+        }
+      },
+      "wilcoxon": {
+        "coarse_fixed_vs_fixed_fixed": {
+          "n": 10,
+          "delta_mean": 0.48003,
+          "delta_median": 0.8,
+          "cohen_dz": 1.1621,
+          "n_wins": 7,
+          "n_ties": 2,
+          "n_losses": 1,
+          "p_value": 0.015625
+        },
+        "coarse_critwin_vs_fixed_fixed": {
+          "n": 10,
+          "delta_mean": 0.48006,
+          "delta_median": 0.8,
+          "cohen_dz": 1.1623,
+          "n_wins": 7,
+          "n_ties": 3,
+          "n_losses": 0,
+          "p_value": 0.015625
+        },
+        "coarse_critwin_vs_fixed_critwin": {
+          "n": 10,
+          "delta_mean": 0.4792,
+          "delta_median": 0.7952,
+          "cohen_dz": 1.1625,
+          "n_wins": 8,
+          "n_ties": 2,
+          "n_losses": 0,
+          "p_value": 0.007812
+        }
+      }
+    },
+    "coarse_to_fine_steps_lo": {
+      "steps_key": "steps_1500",
+      "cells": {
+        "fixed_0.6__fixed_step300": {
+          "all_accC": {
+            "n": 10,
+            "mean": 0.51984,
+            "sd": 0.41291,
+            "median": 0.2,
+            "min": 0.2,
+            "max": 1.0
+          },
+          "n_ge_95": 4,
+          "inner_accC": {
+            "n": 4,
+            "mean": 0.9996,
+            "sd": 0.00031,
+            "median": 0.99952,
+            "min": 0.99936,
+            "max": 1.0
+          },
+          "inner_n_ge_95": 4,
+          "outer_accC": {
+            "n": 6,
+            "mean": 0.2,
+            "sd": 0.0,
+            "median": 0.2,
+            "min": 0.2,
+            "max": 0.2
+          },
+          "outer_n_ge_95": 0,
+          "distractor_invariance": {
+            "n": 10,
+            "mean": 0.99968,
+            "sd": 0.00054,
+            "median": 1.0,
+            "min": 0.99872,
+            "max": 1.0
+          },
+          "target_coupling_share": {
+            "n": 10,
+            "mean": 0.32823,
+            "sd": 0.23365,
+            "median": 0.19672,
+            "min": 0.0793,
+            "max": 0.61719
+          }
+        },
+        "fixed_0.6__activity_critwin": {
+          "all_accC": {
+            "n": 10,
+            "mean": 0.52035,
+            "sd": 0.41256,
+            "median": 0.2064,
+            "min": 0.19232,
+            "max": 1.0
+          },
+          "n_ge_95": 4,
+          "inner_accC": {
+            "n": 4,
+            "mean": 0.99968,
+            "sd": 0.00045,
+            "median": 0.99984,
+            "min": 0.99904,
+            "max": 1.0
+          },
+          "inner_n_ge_95": 4,
+          "outer_accC": {
+            "n": 6,
+            "mean": 0.2008,
+            "sd": 0.00595,
+            "median": 0.20208,
+            "min": 0.19232,
+            "max": 0.208
+          },
+          "outer_n_ge_95": 0,
+          "distractor_invariance": {
+            "n": 10,
+            "mean": 0.77123,
+            "sd": 0.22727,
+            "median": 0.77072,
+            "min": 0.41776,
+            "max": 1.0
+          },
+          "target_coupling_share": {
+            "n": 10,
+            "mean": 0.38575,
+            "sd": 0.21229,
+            "median": 0.24346,
+            "min": 0.16916,
+            "max": 0.64415
+          }
+        },
+        "coarse_2.0_to_0.6__fixed_step300": {
+          "all_accC": {
+            "n": 10,
+            "mean": 0.99968,
+            "sd": 0.00043,
+            "median": 0.99984,
+            "min": 0.99872,
+            "max": 1.0
+          },
+          "n_ge_95": 10,
+          "inner_accC": {
+            "n": 4,
+            "mean": 0.99952,
+            "sd": 0.00055,
+            "median": 0.99968,
+            "min": 0.99872,
+            "max": 1.0
+          },
+          "inner_n_ge_95": 4,
+          "outer_accC": {
+            "n": 6,
+            "mean": 0.99979,
+            "sd": 0.00033,
+            "median": 1.0,
+            "min": 0.99936,
+            "max": 1.0
+          },
+          "outer_n_ge_95": 6,
+          "distractor_invariance": {
+            "n": 10,
+            "mean": 0.99936,
+            "sd": 0.00085,
+            "median": 0.99968,
+            "min": 0.99744,
+            "max": 1.0
+          },
+          "target_coupling_share": {
+            "n": 10,
+            "mean": 0.53585,
+            "sd": 0.16402,
+            "median": 0.60977,
+            "min": 0.26834,
+            "max": 0.67818
+          }
+        },
+        "coarse_2.0_to_0.6__activity_critwin": {
+          "all_accC": {
+            "n": 10,
+            "mean": 0.99984,
+            "sd": 0.00041,
+            "median": 1.0,
+            "min": 0.99872,
+            "max": 1.0
+          },
+          "n_ge_95": 10,
+          "inner_accC": {
+            "n": 4,
+            "mean": 0.9996,
+            "sd": 0.00061,
+            "median": 0.99984,
+            "min": 0.99872,
+            "max": 1.0
+          },
+          "inner_n_ge_95": 4,
+          "outer_accC": {
+            "n": 6,
+            "mean": 1.0,
+            "sd": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "outer_n_ge_95": 6,
+          "distractor_invariance": {
+            "n": 10,
+            "mean": 0.99968,
+            "sd": 0.00081,
+            "median": 1.0,
+            "min": 0.99744,
+            "max": 1.0
+          },
+          "target_coupling_share": {
+            "n": 10,
+            "mean": 0.40942,
+            "sd": 0.1444,
+            "median": 0.37641,
+            "min": 0.24034,
+            "max": 0.65837
+          }
+        }
+      },
+      "wilcoxon": {
+        "coarse_fixed_vs_fixed_fixed": {
+          "n": 10,
+          "delta_mean": 0.47984,
+          "delta_median": 0.79936,
+          "cohen_dz": 1.1617,
+          "n_wins": 7,
+          "n_ties": 2,
+          "n_losses": 1,
+          "p_value": 0.023438
+        },
+        "coarse_critwin_vs_fixed_fixed": {
+          "n": 10,
+          "delta_mean": 0.48,
+          "delta_median": 0.8,
+          "cohen_dz": 1.1619,
+          "n_wins": 8,
+          "n_ties": 1,
+          "n_losses": 1,
+          "p_value": 0.019531
+        },
+        "coarse_critwin_vs_fixed_critwin": {
+          "n": 10,
+          "delta_mean": 0.47949,
+          "delta_median": 0.7936,
+          "cohen_dz": 1.1616,
+          "n_wins": 7,
+          "n_ties": 2,
+          "n_losses": 1,
+          "p_value": 0.023438
+        }
+      }
+    },
+    "body_informed": {
+      "embodied_geonet": {
+        "proprio_bus_params": 0,
+        "n_solved_clean": 10,
+        "clean_acc": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "swap_flip": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "se3_rigid_acc": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "bus_fault_acc": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "body_informed_dense_xyz": {
+        "proprio_bus_params": 1460,
+        "n_solved_clean": 10,
+        "clean_acc": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "swap_flip": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "se3_rigid_acc": {
+          "n": 10,
+          "mean": 0.55774,
+          "sd": 0.02031,
+          "median": 0.56252,
+          "min": 0.523,
+          "max": 0.58336
+        },
+        "bus_fault_acc": {
+          "n": 10,
+          "mean": 0.96569,
+          "sd": 0.01922,
+          "median": 0.96636,
+          "min": 0.9244,
+          "max": 0.99032
+        }
+      },
+      "body_informed_relu_xyz": {
+        "proprio_bus_params": 1460,
+        "n_solved_clean": 10,
+        "clean_acc": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "swap_flip": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "se3_rigid_acc": {
+          "n": 10,
+          "mean": 0.58938,
+          "sd": 0.01983,
+          "median": 0.58568,
+          "min": 0.56416,
+          "max": 0.61604
+        },
+        "bus_fault_acc": {
+          "n": 10,
+          "mean": 0.98527,
+          "sd": 0.00892,
+          "median": 0.986,
+          "min": 0.97128,
+          "max": 0.99636
+        }
+      },
+      "body_informed_dense_strain": {
+        "proprio_bus_params": 1140,
+        "n_solved_clean": 10,
+        "clean_acc": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "swap_flip": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "se3_rigid_acc": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "bus_fault_acc": {
+          "n": 10,
+          "mean": 0.87821,
+          "sd": 0.02844,
+          "median": 0.86912,
+          "min": 0.85644,
+          "max": 0.94828
+        }
+      }
+    },
+    "body_informed_wilcoxon": {
+      "embodied_vs_body_informed_dense_xyz": {
+        "clean_acc": {
+          "n": 10,
+          "delta_mean": 0.0,
+          "delta_median": 0.0,
+          "cohen_dz": 0.0,
+          "n_wins": 0,
+          "n_ties": 10,
+          "n_losses": 0,
+          "p_value": 1.0
+        },
+        "se3_rigid_acc": {
+          "n": 10,
+          "delta_mean": 0.44226,
+          "delta_median": 0.43748,
+          "cohen_dz": 21.775,
+          "n_wins": 10,
+          "n_ties": 0,
+          "n_losses": 0,
+          "p_value": 0.001953
+        },
+        "bus_fault_acc": {
+          "n": 10,
+          "delta_mean": 0.03431,
+          "delta_median": 0.03364,
+          "cohen_dz": 1.7856,
+          "n_wins": 10,
+          "n_ties": 0,
+          "n_losses": 0,
+          "p_value": 0.001953
+        }
+      },
+      "embodied_vs_body_informed_relu_xyz": {
+        "clean_acc": {
+          "n": 10,
+          "delta_mean": 0.0,
+          "delta_median": 0.0,
+          "cohen_dz": 0.0,
+          "n_wins": 0,
+          "n_ties": 10,
+          "n_losses": 0,
+          "p_value": 1.0
+        },
+        "se3_rigid_acc": {
+          "n": 10,
+          "delta_mean": 0.41062,
+          "delta_median": 0.41432,
+          "cohen_dz": 20.7119,
+          "n_wins": 10,
+          "n_ties": 0,
+          "n_losses": 0,
+          "p_value": 0.001953
+        },
+        "bus_fault_acc": {
+          "n": 10,
+          "delta_mean": 0.01473,
+          "delta_median": 0.014,
+          "cohen_dz": 1.6504,
+          "n_wins": 10,
+          "n_ties": 0,
+          "n_losses": 0,
+          "p_value": 0.001953
+        }
+      },
+      "embodied_vs_body_informed_dense_strain": {
+        "clean_acc": {
+          "n": 10,
+          "delta_mean": 0.0,
+          "delta_median": 0.0,
+          "cohen_dz": 0.0,
+          "n_wins": 0,
+          "n_ties": 10,
+          "n_losses": 0,
+          "p_value": 1.0
+        },
+        "se3_rigid_acc": {
+          "n": 10,
+          "delta_mean": 0.0,
+          "delta_median": 0.0,
+          "cohen_dz": 0.0,
+          "n_wins": 0,
+          "n_ties": 10,
+          "n_losses": 0,
+          "p_value": 1.0
+        },
+        "bus_fault_acc": {
+          "n": 10,
+          "delta_mean": 0.12179,
+          "delta_median": 0.13088,
+          "cohen_dz": 4.2829,
+          "n_wins": 10,
+          "n_ties": 0,
+          "n_losses": 0,
+          "p_value": 0.001953
+        }
+      }
+    },
+    "physical_wire": {
+      "geo_intact": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "geo_bisected": {
+        "n": 10,
+        "mean": 0.2,
+        "sd": 0.0,
+        "median": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "geo_reattached": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "dense_intact": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "dense_virtual_bisected": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "dense_physical_bisected": {
+        "n": 10,
+        "mean": 0.84288,
+        "sd": 0.1932,
+        "median": 0.9192,
+        "min": 0.3632,
+        "max": 0.9904
+      },
+      "dense_physical_blind_reattached": {
+        "n": 10,
+        "mean": 0.99952,
+        "sd": 0.00084,
+        "median": 1.0,
+        "min": 0.99744,
+        "max": 1.0
+      },
+      "dense_physical_oracle_reattached": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "mean_wire_len_geo": {
+        "n": 10,
+        "mean": 0.6722,
+        "sd": 0.0,
+        "median": 0.6722,
+        "min": 0.6722,
+        "max": 0.6722
+      },
+      "mean_wire_len_dense": {
+        "n": 10,
+        "mean": 1.95698,
+        "sd": 0.0515,
+        "median": 1.9354,
+        "min": 1.8795,
+        "max": 2.0472
+      }
+    },
+    "physical_wire_wilcoxon": {
+      "geo_reattached_vs_dense_blind_reattached": {
+        "n": 10,
+        "delta_mean": 0.00048,
+        "delta_median": 0.0,
+        "cohen_dz": 0.5692,
+        "n_wins": 4,
+        "n_ties": 6,
+        "n_losses": 0,
+        "p_value": 0.125
+      },
+      "geo_wire_len_vs_dense_wire_len": {
+        "n": 10,
+        "delta_mean": -1.28478,
+        "delta_median": -1.2632,
+        "cohen_dz": -24.9456,
+        "n_wins": 0,
+        "n_ties": 0,
+        "n_losses": 10,
+        "p_value": 0.001953
+      }
+    }
+  },
+  "exp97_highlights": {
+    "tier_reg": {
+      "n_solved": 10,
+      "dag_bridge_rate": 0.5,
+      "iso_exact_625": {
+        "n": 10,
+        "mean": 0.76,
+        "sd": 0.38644,
+        "median": 1.0,
+        "min": 0.2,
+        "max": 1.0
+      },
+      "iso_n_100pct": 7,
+      "p25_exact_625": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "p25_cf_agree": {
+        "n": 10,
+        "mean": 0.8402,
+        "sd": 0.25716,
+        "median": 1.0,
+        "min": 0.461,
+        "max": 1.0
+      },
+      "iso_cf_agree": {
+        "n": 10,
+        "mean": 0.75972,
+        "sd": 0.38675,
+        "median": 1.0,
+        "min": 0.19217,
+        "max": 1.0
+      }
+    },
+    "tier_reg_wilcoxon": {
+      "iso_exact_625": {
+        "n": 10,
+        "delta_mean": 0.008,
+        "delta_median": 0.0,
+        "cohen_dz": 0.0172,
+        "n_wins": 3,
+        "n_ties": 4,
+        "n_losses": 3,
+        "p_value": 1.0
+      },
+      "p25_cf_agree": {
+        "n": 10,
+        "delta_mean": -0.00203,
+        "delta_median": 0.02,
+        "cohen_dz": -0.0067,
+        "n_wins": 7,
+        "n_ties": 0,
+        "n_losses": 3,
+        "p_value": 0.769531
+      }
+    },
+    "edit1a": {
+      "invert_1250_exact": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "invert_n_100pct": 10,
+      "lock_branch_1250_exact": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "lock_n_100pct": 10
+    },
+    "edit1b": {
+      "init_sub_S0S1_625": {
+        "n": 10,
+        "mean": 0.9264,
+        "sd": 0.0765,
+        "median": 0.9496,
+        "min": 0.7888,
+        "max": 1.0
+      },
+      "reroute_S2S3_625": {
+        "n": 10,
+        "mean": 0.9264,
+        "sd": 0.0765,
+        "median": 0.9496,
+        "min": 0.7888,
+        "max": 1.0
+      },
+      "reroute_n_100pct": 2,
+      "swap_order_S1S0_625": {
+        "n": 10,
+        "mean": 0.91568,
+        "sd": 0.07527,
+        "median": 0.9352,
+        "min": 0.784,
+        "max": 1.0
+      },
+      "swap_n_100pct": 2
+    },
+    "edit2": {
+      "dev_roundtrip_add_625": {
+        "n": 10,
+        "mean": 0.91936,
+        "sd": 0.08247,
+        "median": 0.9448,
+        "min": 0.776,
+        "max": 1.0
+      },
+      "hotswap_sub_625": {
+        "n": 10,
+        "mean": 0.9264,
+        "sd": 0.0765,
+        "median": 0.9496,
+        "min": 0.7888,
+        "max": 1.0
+      },
+      "hotswap_sub_n_100pct": 2,
+      "hotswap_mul_625": {
+        "n": 10,
+        "mean": 0.97504,
+        "sd": 0.03109,
+        "median": 0.988,
+        "min": 0.9104,
+        "max": 1.0
+      },
+      "hotswap_mul_n_100pct": 2
+    },
+    "edit3_sub": {
+      "GeoNet-TierReg": {
+        "pure_3d_move_only_625": {
+          "n": 10,
+          "mean": 0.25312,
+          "sd": 0.02165,
+          "median": 0.2528,
+          "min": 0.216,
+          "max": 0.2768
+        },
+        "pooled_rC_ridge_625": {
+          "n": 10,
+          "mean": 0.60016,
+          "sd": 0.1084,
+          "median": 0.6192,
+          "min": 0.3648,
+          "max": 0.7296
+        },
+        "local_hC_ridge_625": {
+          "n": 10,
+          "mean": 0.62096,
+          "sd": 0.27719,
+          "median": 0.6984,
+          "min": 0.2,
+          "max": 0.8672
+        },
+        "local_hC_ridge_unseen600": {
+          "n": 10,
+          "mean": 0.613,
+          "sd": 0.27615,
+          "median": 0.68583,
+          "min": 0.2,
+          "max": 0.86167
+        },
+        "local_hC_ms": {
+          "n": 10,
+          "mean": 0.2907,
+          "sd": 0.20634,
+          "median": 0.33,
+          "min": 0.0,
+          "max": 0.585
+        },
+        "accA_preserved": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "accB_preserved": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "DenseGRU-IndexSplit": {
+        "pure_3d_move_only_625": {
+          "n": 10,
+          "mean": 0.2,
+          "sd": 0.0,
+          "median": 0.2,
+          "min": 0.2,
+          "max": 0.2
+        },
+        "pooled_rC_ridge_625": {
+          "n": 10,
+          "mean": 0.53776,
+          "sd": 0.08379,
+          "median": 0.5288,
+          "min": 0.4112,
+          "max": 0.696
+        },
+        "local_hC_ridge_625": {
+          "n": 10,
+          "mean": 0.488,
+          "sd": 0.10748,
+          "median": 0.504,
+          "min": 0.3104,
+          "max": 0.6752
+        },
+        "local_hC_ridge_unseen600": {
+          "n": 10,
+          "mean": 0.46667,
+          "sd": 0.11196,
+          "median": 0.48333,
+          "min": 0.28167,
+          "max": 0.66167
+        },
+        "local_hC_ms": {
+          "n": 10,
+          "mean": 0.5142,
+          "sd": 0.28302,
+          "median": 0.499,
+          "min": 0.236,
+          "max": 1.153
+        },
+        "accA_preserved": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "accB_preserved": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      }
+    },
+    "edit3_aff": {
+      "GeoNet-TierReg": {
+        "pure_3d_move_only_625": {
+          "n": 10,
+          "mean": 0.2552,
+          "sd": 0.02896,
+          "median": 0.252,
+          "min": 0.2192,
+          "max": 0.3184
+        },
+        "pooled_rC_ridge_625": {
+          "n": 10,
+          "mean": 0.60016,
+          "sd": 0.1084,
+          "median": 0.6192,
+          "min": 0.3648,
+          "max": 0.7296
+        },
+        "local_hC_ridge_625": {
+          "n": 10,
+          "mean": 0.62096,
+          "sd": 0.27719,
+          "median": 0.6984,
+          "min": 0.2,
+          "max": 0.8672
+        },
+        "local_hC_ridge_unseen600": {
+          "n": 10,
+          "mean": 0.613,
+          "sd": 0.27615,
+          "median": 0.68583,
+          "min": 0.2,
+          "max": 0.86167
+        },
+        "local_hC_ms": {
+          "n": 10,
+          "mean": 0.4254,
+          "sd": 0.33134,
+          "median": 0.3845,
+          "min": 0.0,
+          "max": 1.144
+        },
+        "accA_preserved": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "accB_preserved": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "DenseGRU-IndexSplit": {
+        "pure_3d_move_only_625": {
+          "n": 10,
+          "mean": 0.2,
+          "sd": 0.0,
+          "median": 0.2,
+          "min": 0.2,
+          "max": 0.2
+        },
+        "pooled_rC_ridge_625": {
+          "n": 10,
+          "mean": 0.53776,
+          "sd": 0.08379,
+          "median": 0.5288,
+          "min": 0.4112,
+          "max": 0.696
+        },
+        "local_hC_ridge_625": {
+          "n": 10,
+          "mean": 0.488,
+          "sd": 0.10748,
+          "median": 0.504,
+          "min": 0.3104,
+          "max": 0.6752
+        },
+        "local_hC_ridge_unseen600": {
+          "n": 10,
+          "mean": 0.46667,
+          "sd": 0.11196,
+          "median": 0.48333,
+          "min": 0.28167,
+          "max": 0.66167
+        },
+        "local_hC_ms": {
+          "n": 10,
+          "mean": 0.5304,
+          "sd": 0.33309,
+          "median": 0.388,
+          "min": 0.285,
+          "max": 1.172
+        },
+        "accA_preserved": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "accB_preserved": {
+          "n": 10,
+          "mean": 1.0,
+          "sd": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      }
+    },
+    "edit3_wilcoxon": {
+      "sub": {
+        "hC_ridge_GeoNet_vs_DenseIdx": {
+          "n": 10,
+          "delta_mean": 0.13296,
+          "delta_median": 0.1944,
+          "cohen_dz": 0.451,
+          "n_wins": 6,
+          "n_ties": 0,
+          "n_losses": 4,
+          "p_value": 0.275391
+        },
+        "hC_ridge_vs_pure3D_GeoNet": {
+          "n": 10,
+          "delta_mean": 0.36784,
+          "delta_median": 0.4592,
+          "cohen_dz": 1.3239,
+          "n_wins": 8,
+          "n_ties": 0,
+          "n_losses": 2,
+          "p_value": 0.011719
+        }
+      },
+      "aff": {
+        "hC_ridge_GeoNet_vs_DenseIdx": {
+          "n": 10,
+          "delta_mean": 0.13296,
+          "delta_median": 0.1944,
+          "cohen_dz": 0.451,
+          "n_wins": 6,
+          "n_ties": 0,
+          "n_losses": 4,
+          "p_value": 0.275391
+        },
+        "hC_ridge_vs_pure3D_GeoNet": {
+          "n": 10,
+          "delta_mean": 0.36576,
+          "delta_median": 0.4288,
+          "cohen_dz": 1.3123,
+          "n_wins": 8,
+          "n_ties": 0,
+          "n_losses": 2,
+          "p_value": 0.009766
+        }
+      }
+    },
+    "auto_repair": {
+      "n_trials": 30,
+      "diagnosis_acc": 1.0,
+      "pre_joint_625": {
+        "n": 30,
+        "mean": 0.06667,
+        "sd": 0.09597,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.2096
+      },
+      "post_joint_625": {
+        "n": 30,
+        "mean": 0.91936,
+        "sd": 0.07958,
+        "median": 0.9448,
+        "min": 0.776,
+        "max": 1.0
+      },
+      "n_recovered_100pct": 3,
+      "wilcoxon_post_vs_pre": {
+        "n": 30,
+        "delta_mean": 0.85269,
+        "delta_median": 0.864,
+        "cohen_dz": 6.84,
+        "n_wins": 30,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 2e-06
+      }
+    }
+  },
+  "exp98_highlights": {
+    "regime1a": {
+      "geolora_params": 165,
+      "weight_lora_params": 165,
+      "geolora_mean_acc": {
+        "n": 10,
+        "mean": 0.74267,
+        "sd": 0.15328,
+        "median": 0.73494,
+        "min": 0.54667,
+        "max": 1.0
+      },
+      "geolora_joint_acc": {
+        "n": 10,
+        "mean": 0.33184,
+        "sd": 0.35576,
+        "median": 0.2048,
+        "min": 0.088,
+        "max": 1.0
+      },
+      "weight_lora_mean_acc": {
+        "n": 10,
+        "mean": 0.69344,
+        "sd": 0.09795,
+        "median": 0.73413,
+        "min": 0.47147,
+        "max": 0.74933
+      },
+      "weight_lora_joint_acc": {
+        "n": 10,
+        "mean": 0.19184,
+        "sd": 0.07176,
+        "median": 0.2152,
+        "min": 0.0384,
+        "max": 0.2608
+      },
+      "wilcoxon_mean_acc": {
+        "n": 10,
+        "delta_mean": 0.04923,
+        "delta_median": 0.00347,
+        "cohen_dz": 0.4037,
+        "n_wins": 6,
+        "n_ties": 0,
+        "n_losses": 4,
+        "p_value": 0.375
+      },
+      "wilcoxon_joint_acc": {
+        "n": 10,
+        "delta_mean": 0.14,
+        "delta_median": -0.0024,
+        "cohen_dz": 0.4225,
+        "n_wins": 4,
+        "n_ties": 1,
+        "n_losses": 5,
+        "p_value": 0.652344
+      }
+    },
+    "regime1b": {
+      "spring_params": 56,
+      "weight_lora_params": 65,
+      "geolora_spring_acc": {
+        "n": 10,
+        "mean": 0.93808,
+        "sd": 0.0959,
+        "median": 1.0,
+        "min": 0.7328,
+        "max": 1.0
+      },
+      "weight_lora_acc": {
+        "n": 10,
+        "mean": 0.58784,
+        "sd": 0.07412,
+        "median": 0.5832,
+        "min": 0.4544,
+        "max": 0.7296
+      },
+      "wilcoxon": {
+        "n": 10,
+        "delta_mean": 0.35024,
+        "delta_median": 0.3496,
+        "cohen_dz": 3.3269,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      }
+    },
+    "regime2": {
+      "geolora_params": 39,
+      "weight_lora_params": 50,
+      "geolora_task2_acc": {
+        "n": 10,
+        "mean": 0.92896,
+        "sd": 0.07981,
+        "median": 0.96,
+        "min": 0.7856,
+        "max": 1.0
+      },
+      "weight_lora_task2_acc": {
+        "n": 10,
+        "mean": 0.22912,
+        "sd": 0.02032,
+        "median": 0.2272,
+        "min": 0.2032,
+        "max": 0.264
+      },
+      "wilcoxon": {
+        "n": 10,
+        "delta_mean": 0.69984,
+        "delta_median": 0.7224,
+        "cohen_dz": 8.1887,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      }
+    },
+    "continual": {
+      "cartridge_bytes_per_task": 156,
+      "geolora_cartridge_mean_ret": {
+        "n": 10,
+        "mean": 0.90901,
+        "sd": 0.07211,
+        "median": 0.92907,
+        "min": 0.80533,
+        "max": 0.9984
+      },
+      "geolora_cartridge_old12_ret": {
+        "n": 10,
+        "mean": 0.92384,
+        "sd": 0.066,
+        "median": 0.9468,
+        "min": 0.824,
+        "max": 0.9976
+      },
+      "seq_weight_lora_mean_ret": {
+        "n": 10,
+        "mean": 0.2176,
+        "sd": 0.0201,
+        "median": 0.22,
+        "min": 0.18827,
+        "max": 0.24533
+      },
+      "seq_weight_lora_old12_ret": {
+        "n": 10,
+        "mean": 0.20656,
+        "sd": 0.02282,
+        "median": 0.2128,
+        "min": 0.1768,
+        "max": 0.2384
+      },
+      "wilcoxon_mean_ret": {
+        "n": 10,
+        "delta_mean": 0.69141,
+        "delta_median": 0.70667,
+        "cohen_dz": 9.264,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      },
+      "wilcoxon_old12_ret": {
+        "n": 10,
+        "delta_mean": 0.71728,
+        "delta_median": 0.7368,
+        "cohen_dz": 9.8515,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      }
+    },
+    "regime3": {
+      "geolora_posonly_params": 81,
+      "geolora_hybrid_params": 186,
+      "weight_lora_small_params": 90,
+      "weight_lora_large_params": 185,
+      "geolora_posonly_acc": {
+        "n": 10,
+        "mean": 0.264,
+        "sd": 0.08262,
+        "median": 0.24,
+        "min": 0.16,
+        "max": 0.4
+      },
+      "geolora_hybrid_acc": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "weight_lora_small_acc": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "weight_lora_large_acc": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "wilcoxon_posonly_vs_wl_small": {
+        "n": 10,
+        "delta_mean": -0.736,
+        "delta_median": -0.76,
+        "cohen_dz": -8.9079,
+        "n_wins": 0,
+        "n_ties": 0,
+        "n_losses": 10,
+        "p_value": 0.001953
+      },
+      "wilcoxon_hybrid_vs_wl_large": {
+        "n": 10,
+        "delta_mean": 0.0,
+        "delta_median": 0.0,
+        "cohen_dz": 0.0,
+        "n_wins": 0,
+        "n_ties": 10,
+        "n_losses": 0,
+        "p_value": 1.0
+      }
+    }
+  },
+  "source_json_paths": {
+    "exp92": "sonnet_geonet/results_v10_suite/exp92_morphological_decompiler.json",
+    "exp93": "sonnet_geonet/results_v10_suite/exp93_relu_lowrank_continual_and_critical_window.json",
+    "exp94": "sonnet_geonet/results_v10_suite/exp94_softbody_embodied_geonet.json",
+    "exp95": "sonnet_geonet/results_v10_suite/exp95_switchboard_m8_ior_and_phasediagram.json",
+    "exp96": "sonnet_geonet/results_v10_suite/exp96_priorityA_settlement.json",
+    "exp97": "sonnet_geonet/results_v10_suite/exp97_roundtrip_decompile_edit_recompile.json",
+    "exp98": "sonnet_geonet/results_v10_suite/exp98_geometric_lora_vs_weight_lora.json"
+  }
+}

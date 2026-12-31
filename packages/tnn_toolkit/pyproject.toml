@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tnn-toolkit"
-version = "0.8.1"
-description = "Verified white-box morphological neural circuits (GeoNet), SHA-256 reversible BFP16 weight ledgers, frozen-model Exact-Delta rescue, and hardware fault shields from TNN Monograph v8."
+version = "0.9.0"
+description = "Verified white-box morphological neural circuits (GeoNet), 5-gate sanity checks, 10B SE(3) cartridges, blueprint-free CMA-ES healing, nonlinear concept erasure, SHA-256 reversible BFP16 weight ledgers, and hardware fault shields from TNN Monograph v10."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

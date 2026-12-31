@@ -13,7 +13,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     """CLI entry point for ``python -m tnn_toolkit`` and ``tnn-toolkit``."""
     parser = argparse.ArgumentParser(
         prog="tnn-toolkit",
-        description="TNN Monograph v8 Toolkit CLI (white-box GeoNet, BFP16 ledger, rescue hooks, hardware shields).",
+        description="TNN Monograph v10 Toolkit CLI (5-gate sanity, white-box GeoNet, SE(3) cartridges, CMA-ES healing, nonlinear erasure, BFP16 ledger, rescue hooks, hardware shields).",
     )
     sub = parser.add_subparsers(dest="command")
 

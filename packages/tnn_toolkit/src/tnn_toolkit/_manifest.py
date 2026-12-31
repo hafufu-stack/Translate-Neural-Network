@@ -3,16 +3,17 @@ from __future__ import annotations
 
 from typing import Any
 
-PACKAGE_VERSION: str = "0.8.1"
-MONOGRAPH_VERSION: str = "Version 8 (86 experiments, Parts I-XIX + Exp 86 Post-Audit Settlement)"
+PACKAGE_VERSION: str = "0.9.0"
+MONOGRAPH_VERSION: str = "Version 10 (112 experiments, Parts I-XXII)"
 
 
 def manifest() -> dict[str, Any]:
     """Return a compact, self-describing specification of ``tnn_toolkit`` for AI agents.
 
-    Includes package metadata, core dependencies, the verified Three-Boundary Law of Spatial
-    Coordinates (when to use vs. when to prefer coordinate-free or historical-mean baselines),
-    and all 5 verified modules with primary classes/functions, signatures, shapes, and limits.
+    Includes package metadata, core dependencies, the verified Unified Spatial Boundary Law
+    and Negative Constraints (when to use vs. when NOT to use 3D spatial coordinates), the
+    Five-Gate Empirical Sanity Protocol (Gates 1-5), and all 5 verified modules with primary
+    classes/functions, signatures, shapes, byte footprints, and honest limits.
 
     Returns:
         JSON-serializable dictionary suitable for ``json.dumps(tnn_toolkit.manifest())``.
@@ -27,20 +28,38 @@ def manifest() -> dict[str, Any]:
         "core_dependencies": ["torch>=2.1", "numpy>=1.24"],
         "optional_dependencies": {"hf": ["transformers>=4.38"], "dev": ["pytest>=7.4"]},
         "spatial_coordinate_three_boundary_law": {
+            "core_thesis": (
+                "Distance-only 3D geometry trades continuous coordinate-noise resilience "
+                "(Exp 106 Pareto rho = -0.854, p = 0.0008) in exchange for 4%-probe circuit "
+                "readability (Exp 92) and zero-gradient / 0.0000%-weight-drift morphological "
+                "editability: O(1) 10 B/task rigid SE(3) docking cartridges (Exp 110), 50/50 "
+                "blueprint-free CMA-ES self-healing (Exp 111), and 3D spatial-bottleneck "
+                "nonlinear concept erasure beating linear LEACE on frozen gpt2, Qwen2.5-0.5B, "
+                "and real UCI-HAR (Exp 112)."
+            ),
             "use_spatial_coordinates_when": [
                 "Boundary A (Exp 64, 86A): Continuous physical sensor coordinate drift tracking with frozen weights (384B updates) or same-checkpoint spatial variance compression (3.5x lower SD).",
                 "Boundary B (Exp 79): Autonomous continuous-depth / wormhole migration along an ANN's authentic layer axis z in [0, L-1] (4.24x faster than exhaustive layer sweep).",
-                "Boundary C (Part XIX GeoNet, Exp 82-85): Distance-only white-box circuits with content attention (q^T k) removed so 3D proximity IS the sole coupling graph, enabling module dissociation, Voronoi pathway ablation, and counterfactual trajectory patching.",
+                "Boundary C (Parts XIX-XXII GeoNet, Exp 82-85, 92, 96B, 97, 109B-112): Distance-only white-box circuits (zero q^T k) requiring 4%-probe decompilation, O(1) 10 B/task rigid SE(3) continual docking on growing M-module sheets, blueprint-free zero-backward() CMA-ES crater self-healing, or zero-gradient nonlinear concept excision.",
             ],
             "do_not_use_spatial_coordinates_when": [
-                "Global full-input observation or discrete/fixed-index port rebalancing (Exp 44, 55A, 62A, 86A): coordinate-free SetAttn / symmetric rebalancing matches or leads.",
-                "Periodic wide-area urban blackouts (Exp 86B METR-LA): input-blind training-set DoW x ToD historical mean dominates or matches raw/imputed neural models.",
-                "Fixed-layer abstract LLM routing or single-anchor latent relay (Exp 73, 75, 78): MLP routers and linear Procrustes maps match or slightly lead 3D coordinates.",
+                "Negative Constraint 1 — Unstructured random function tables (Exp 100A Regime III): Weight-LoRA cartridges (0.916) crush position-only GeoLoRA cartridges (0.339, p=0.001953) because distance couplings cannot synthesize arbitrary non-spatial lookup tables.",
+                "Negative Constraint 2 — High shared physical coordinate noise without redundant bypasses (Exp 100B, 106): Embodied-GeoNet trades noise resilience (0.639 at sigma_noise=0.50 vs Body-Dense-XYZ 1.000) for zero-gradient surgical editability (Pareto rho = -0.854).",
+                "Negative Constraint 3 — End-to-end tabula-rasa multi-task soup modularity (Exp 105B): Under Gate-3 solvable training with 0 B placed coordinate prior (with geometric steric-repulsion inductive bias), BIMT-3D (DDI4=0.640), spectral-clustered Dense-L1 (0.616), and LowRank-SoftCone (0.574) match or exceed GeoNet-C2F (0.423).",
+                "Negative Constraint 4 — Small specialist sheets (M <= 4) when relaxing O(1) rigid SE(3) to free coordinates (Exp 110B): On M=4, RouteLoRA_r1_Int4 (16 B/task) is smaller than free-coord GeoLoRA6_Int4 (19 B) and GeoLoRA12_Int4 (28 B), though rigid GeoLoRA_SE3_Int8 remains smallest at 10 B/task and wins decisively as M grows (10 B vs 32 B at M=16).",
+                "Negative Constraint 5 — Periodic wide-area blackouts or abstract fixed-layer LLM routing (Exp 44, 73, 75, 78, 86B): DoW x ToD historical means, SetAttn, MLP routers, or linear Procrustes match or lead 3D coordinates.",
             ],
+        },
+        "five_gate_protocol": {
+            "Gate_1": "check_input_blind_margin: Beat uniform chance, majority class, and periodic historical mean; separate unsolved seeds.",
+            "Gate_2": "check_zero_intervention_identity: Null intervention (alive=ones, zero shift) reproduces intact forward within atol <= 1e-5.",
+            "Gate_3": "check_control_solvability: Negative/non-spatial controls must solve the base task (>= min_acc) without artificial handicaps.",
+            "Gate_4": "check_perturbation_symmetry: Symmetric task-necessary observations and shared physical perturbation state across all models.",
+            "Gate_5": "PlacedPriorLedger & check_storage_prior_symmetry: Symmetric per-task cartridge bytes/Task-ID rules and explicit placed-prior vs geometric steric-repulsion inductive bias disclosure (never bare '0 B prior').",
         },
         "modules": {
             "tnn_toolkit.sanity": {
-                "purpose": "Three mandatory automatic sanity gates (Part XIX & Exp 86).",
+                "purpose": "Five mandatory empirical sanity gates + locked pre-registration evaluator (Parts XIX-XXII, Exp 82-112).",
                 "apis": [
                     {
                         "name": "check_input_blind_margin",
@@ -57,12 +76,32 @@ def manifest() -> dict[str, Any]:
                         "signature": "(control_acc, min_acc=0.95, min_solved_fraction=0.5) -> ControlSolvabilityReport",
                         "gate": "Gate 3: Verifies negative/static controls solve the task without handicaps.",
                     },
+                    {
+                        "name": "check_perturbation_symmetry",
+                        "signature": "(models_spec, require_equal_info=True, require_shared_perturbation=True, raise_on_fail=False) -> PerturbationSymmetryReport",
+                        "gate": "Gate 4: Enforces equal task-necessary observation access and shared physical perturbation targets.",
+                    },
+                    {
+                        "name": "PlacedPriorLedger",
+                        "signature": "from_counts(method_name, n_cartridge_floats, quantized_bytes=None, n_placed_coords_3d=0, inductive_bias=None, ...) -> PlacedPriorLedger",
+                        "gate": "Gate 5 ledger entry forbidding bare '0 B prior' and logging exact quantized/FP16/FP32 & placed-prior bytes.",
+                    },
+                    {
+                        "name": "check_storage_prior_symmetry",
+                        "signature": "(methods_spec, require_symmetric_cartridge_storage=True, require_placed_prior_disclosed=True, raise_on_fail=False) -> StoragePriorSymmetryReport",
+                        "gate": "Gate 5: Verifies symmetric per-task cartridge storage, Task-ID rules, and placed-prior disclosure.",
+                    },
+                    {
+                        "name": "evaluate_preregistered_criterion",
+                        "signature": "(seed_scores, threshold, min_pass_count=8, higher_is_better=True, criterion_name='') -> PreRegisteredCriterionReport",
+                        "gate": "Pre-registered >= k/n multi-seed threshold evaluator (Exp 109-112).",
+                    },
                 ],
-                "recommended_for": ["Every empirical benchmark before interpreting modularity, robustness, or spatial claims."],
-                "not_recommended_for": ["Replacing statistical hypothesis testing (pair with Holm-Bonferroni / TOST across seeds)."],
+                "recommended_for": ["Every empirical benchmark before interpreting modularity, continual docking, healing, or concept erasure."],
+                "not_recommended_for": ["Replacing paired non-parametric tests across seeds (pair with Wilcoxon signed-rank / Holm-Bonferroni)."],
             },
             "tnn_toolkit.geonet": {
-                "purpose": "Distance-only white-box 3D circuits (zero q^T k, single shared GRUCell) & causal intervention API (Part XIX, Exp 82-85).",
+                "purpose": "Distance-only white-box 3D circuits, C2F schedules, O(1) 10B SE(3) cartridges, blueprint-free CMA-ES healing & 3D spatial-bottleneck nonlinear erasure (Parts XIX-XXII, Exp 82-112).",
                 "apis": [
                     {
                         "name": "GeoNet",
@@ -74,6 +113,36 @@ def manifest() -> dict[str, Any]:
                         "name": "DynamicGeoNet",
                         "signature": "(mode='pure_geometric'|'dual_mobile'|'static_control', n_elements=24, d_hidden=16, t_steps=5, n_inputs=4, n_contexts=2, vocab_size=5, boundary='box'|'sphere'|'periodic')",
                         "shapes": "forward(x: [B, n_in], context: [B]?, trajectory_override: [C|B, T, N, 3]?) -> logits [B, P]",
+                    },
+                    {
+                        "name": "CoarseToFineSchedule",
+                        "signature": "(sigma_start=2.0, sigma_end=0.6, anneal_fraction=0.70, tau_start=1.8, tau_end=0.05, soft_phase_fraction=0.60, mode='geometric'|'linear')",
+                        "notes": "Exp 96B & 109B: sigma_at(), tau_at(), plug_mode_at() ('soft' -> 'det_st' -> 'hard').",
+                    },
+                    {
+                        "name": "SE3Int8Cartridge",
+                        "signature": "from_pose(translation, axis_angle, module=None) | fit_rigid_dock(loss_fn, base_pos, base_qout, ...) | from_bytes(payload)",
+                        "notes": "Exp 110: Exact 10 B/task O(1) rigid SE(3) docking cartridge with SHA-256 0.0000% weight-drift verification.",
+                    },
+                    {
+                        "name": "Int4CoordCartridge",
+                        "signature": "from_tensors(tensors, module=None) | from_bytes(payload, shapes)",
+                        "notes": "Exp 110: Packed 4-bit coordinate cartridge (ceil(N/2)+8 bytes: 21p -> 19 B, 39p -> 28 B) + SHA-256 weight guard.",
+                    },
+                    {
+                        "name": "BlueprintFreeCMAESHealer",
+                        "signature": "(generations=45, popsize=32, sigma0=0.45, cma_variant='full'|'sep', seed=0)",
+                        "notes": "Exp 111: heal(model, alive, x_probe, y_probe=None|Tensor) -> CMAESHealingReport (0 backward(), 0 springs, 0 blueprint, 0.0000% weight drift).",
+                    },
+                    {
+                        "name": "SpatialBottleneckEraser",
+                        "signature": "(d_in, n_elements=32, d_hidden=32, n_in_ports=8, t_steps=4, n_classes=4, sigma_eval=0.55)",
+                        "notes": "Exp 112: fit_bottleneck(..., use_hsic=True), localize_concept_4pct(...), excise_concept(cluster_id) -> SpatialErasureReport (0 backward() at erasure, defeats nonlinear MLP re-probes).",
+                    },
+                    {
+                        "name": "symmetric_rbf_nhsic",
+                        "signature": "(r0: [B, D], r1: [B, D], bandwidths=(0.5, 1.0, 2.0)) -> (nhsic, xcov)",
+                        "notes": "Exp 112: Scale-invariant, permutation-symmetric normalized multi-scale RBF-HSIC in [0, 1].",
                     },
                     {
                         "name": "evaluate_dissociation",
@@ -98,8 +167,12 @@ def manifest() -> dict[str, Any]:
                         "notes": "Zero external CDN URLs; offline HTML5 Canvas.",
                     },
                 ],
-                "recommended_for": ["Mechanistic interpretability, geometric circuit legibility, causal pathway ablation, counterfactual trajectory steering."],
-                "not_recommended_for": ["Raw throughput/capacity maximization on standard benchmarks where static BIMT or dense Transformers match intact accuracy."],
+                "recommended_for": [
+                    "4%-probe circuit decompilation, O(1) 10 B/task continual specialist-sheet docking, zero-gradient crater self-healing, and nonlinear concept erasure."
+                ],
+                "not_recommended_for": [
+                    "Unstructured random lookup tables (Exp 100A Regime III), high shared coordinate noise without redundant wires (Exp 106), or raw dense throughput maximization."
+                ],
             },
             "tnn_toolkit.ledger": {
                 "purpose": "Shared-exponent Block-256 BFP16-Int16 bit-exact SHA-256 reversible weight baking (Part XVIII, Exp 80).",

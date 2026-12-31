@@ -1,33 +1,38 @@
 # Translate Neural Network (TNN) & `tnn-toolkit` — Repository Agent Guide
 
 Root-level navigation and constraint specification for AI coding agents inspecting
-`https://github.com/hafufu-stack/Translate-Neural-Network` (TNN Monograph Version 9,
-Zenodo Concept DOI: `https://doi.org/10.5281/zenodo.25128516`).
+`https://github.com/hafufu-stack/Translate-Neural-Network` (**TNN Unified Monograph Version 10**,
+January 1, 2027 — **22 Parts, 112 controlled multi-seed experiments**, Zenodo Concept DOI:
+`https://doi.org/10.5281/zenodo.25128516`, PyPI package `tnn-toolkit` **`v0.9.0`**).
 
 ---
 
-## 1. Research Overview
+## 1. Research Overview (22 Parts, Experiments 01–112)
 
-This repository investigates **liquid-metal-inspired morphological computing** across **20 Parts and 91 controlled multi-seed experiments** (Parts I–XX + Exp 86 Post-Audit Settlement):
-- **3D Morphological Neural Networks (`TNN-I` through `TNN-XX`)**: Learnable 3D element translation, anisotropic 1/4/8-cell morphing, continuous inertia spectra, polychronous conduction delays, delay-phase / Bloch-spinor interference, inertial-asymmetry mitosis, and 3D Morton NVMe SSD paging.
-- **`GeoNet` Distance-Only Causal White-Box Circuits & Developmental Modular Grafting (Parts XIX–XX, Exp 82–85 & 87–91)**: Strictly distance-coupled 3D networks with zero content-based attention (`q^T k`) and a single shared `GRUCell`, enabling pure-3D double/triple dissociation (`DDI`), Voronoi confluence bridge ablation, counterfactual 3D trajectory patching, unidirectional `SE(3)` post-hoc specialist grafting (`39p`), `Socket-5D` compositional bottlenecks, unmasked 6-specialist cortical sheet coexistence, $O(1)$ 2D grid clutter rejection under online stochastic distractors, and unit-ball confined hard 1-port dynamic switchboards (`sonnet_geonet/`).
-- **Fault-Tolerant Computing & Reversible Weight Baking (Parts XIII–XVIII, Exp 57–81)**: Non-destructive `LiquidRepairGuard (HGv4)`, `Block256` `BFP16-TMR+MSB4` SRAM SEU/MCU burst protection, frozen-model 4-type deficit diagnosis / donor-free Type-2 `Exact-Delta` self-rescue, continuous-depth migration along `z in [0, L-1]`, and algebraic `0.0000%`-corruption `SHA-256` reversible `BFP16-Int16` weight ledgers.
+This repository investigates **liquid-metal-inspired morphological computing** across **22 Parts and 112 controlled multi-seed experiments** consolidated in Unified Monograph Version 10 (`papers/Translate_Neural_Network_v10.pdf`):
+- **3D Morphological Neural Networks (`TNN-I` through `TNN-XX`, Parts I–XX, Exp 01–91)**: Event-driven Spatiotemporal Elements (`SET`), learnable 3D element translation, anisotropic 1/4/8-cell morphing, continuous inertia spectra, polychronous conduction delays, delay-phase / Bloch-spinor interference, inertial-asymmetry mitosis, 3D Morton NVMe SSD paging, distance-only `GeoNet` white-box circuits, unidirectional developmental `SE(3)` module grafting, symbolic `Socket-5D` compositional pins, mask-free multi-specialist sheet coexistence, and unit-ball confined hard 1-port dynamic switchboards.
+- **Definitive Five-Gate Audited `GeoNet` Readability, Zero-Gradient Editability, Pareto Trade-Off Law, Blueprint-Free Self-Healing, & Nonlinear Real-Model Concept Erasure (Parts XXI–XXII, Exp 92–112)**: Audited under **Five-Gate Empirical Sanity (Gates 1–5)** with locked pre-registered pass criteria (`Exp 109–112`) and explicit separation of **Architectural Properties by Construction** (`Exp 96C` rigid `SE(3)` distance invariance & `0p` bus; `Exp 97B Edit 1a` context-indexed trajectory invert/lock `1.000`; `0.0000%` frozen-weight SHA-256 invariance) from **Multi-Seed Empirical Findings**:
+  - **4%-Probe Decompilation, Zero-Grad Recompilation, Quantized `O(1)` Cartridges & Blueprint-Free CMA-ES Self-Healing (`Exp 92, 97, 102, 110, 111`)**: 3D geometry identifies circuit topology and input routing so querying only ~4% of the input domain (`50/1,250` or `25+25+25` probes) recovers full-domain behavior and enables zero-`backward()` recompilation & `30/30` auto-repair (`Exp 92, 97`); `SE3Int8Cartridge` (`Exp 110`) docks frozen operator tiles in **`O(1)` = `10 B/task` (`1.000, 10/10`)** across both `M=4` and `M=16` specialist sheets vs. `O(M)` Gate-3 solvable `RouteLoRA_Only` (`16 B` on `M=4` -> `32 B` on `M=16`); and `BlueprintFreeCMAESHealer` (`Exp 111`, `0` blueprints, `0` springs, `0 backward()`, `0.0000%` SHA-256 weight drift) recovers **`50/50`** (`10/10 >= 0.95` on 561 unseen tuples across `Bridge48 k=4,8,12` and `HBody24 k=4,6`), outperforming gradient-trained `Adam-WeightLoRA` (`0.376–0.769`, all `p = 0.001953`).
+  - **3D Spatial-Bottleneck Nonlinear Concept Erasure on Frozen LLMs & Real Sensors (`Exp 107, 112`)**: While readout-only 3D excision (`Exp 107`) severs output heads (`0.250`, `Ret 0.998`) without purging representation-level linear cross-covariance (`LEACE` leads raw linear re-probing), `SpatialBottleneckEraser` (`Exp 112`, `0 B placed coordinate prior (with geometric steric-repulsion inductive bias)`, `symmetric_rbf_nhsic` + symmetric cross-socket GRL, `0 backward()` & `0.0000%` weight drift at excision, `30/30` 4%-probe localization) crushes **nonlinear 2-layer and 3-layer MLP adversarial re-probes** across ALL three real benchmarks — beating `LEACE` on `gpt2` (`0.281/0.258 vs 0.395`), `Qwen2.5-0.5B` (`0.298/0.278 vs 0.466`), and real `UCI-HAR` (`0.503/0.465 vs 0.813`, `10/10` beat `LEACE` by `> 0.15`, `Ret = 0.993–1.000`, all `p = 0.001953`).
+  - **Principled Editability–Noise Pareto Law (`Exp 100B, 106`), Gate-3 Soup Reversal (`Exp 105B`), & C2F Gradient Switchboard Rescue (`Exp 96B, 103, 105A, 109`)**: Distance-only 3D coupling buys readability and zero-gradient surgical editability at the exact Pareto cost of coordinate-noise sensitivity (`Exp 106`: Bridge `NoiseAUC` vs. `SwapEdit` Spearman `rho = -0.854, p = 0.0008`; Posture-Switch `LesionRho` `rho = -0.912, p = 0.000092`). On tabula-rasa 4-task soup (`Exp 105B`), enforcing Gate 3 (`10/10` solved) reveals `BIMT-3D (0.640)`, spectral `Dense-L1 (0.616)`, and `LowRank-SoftCone (0.574)` surpass `GeoNet-C2F (0.423)`. On pigeonhole hard 1-port switchboards (`M=8, N=2, NT < 2M`, `Exp 109B`), `CoarseToFineSchedule` rescues pure gradient training (`0 ES`) on compact `WP48p` (`T=4: 0.443 -> 0.921 [C1=9/10, C2=8/10]`, `T=6: 0.613 -> 0.942 [C1=8/10]`, `p = 0.001953`), while closed-loop velocity MLPs (`Exp 109A: 0.590, C1=3/10`) honestly remain BPTT-bottlenecked.
+- **Fault-Tolerant Computing, Frozen-LLM Rescue & Reversible Weight Baking (Parts XIII–XVIII, Exp 57–81)**: Non-destructive `LiquidRepairGuard (HGv4)`, `+3.71%` `Block256` `BFP16-TMR+MSB4` SRAM SEU/MCU shield, frozen-model 4-type deficit diagnosis / donor-free Type-2 `Exact-Delta` self-rescue, continuous-depth migration `z in [0, L-1]`, and algebraic `0.0000%`-corruption `SHA-256` reversible `BFP16-Int16` weight ledgers.
 
 ---
 
-## 2. PyPI Package (`tnn-toolkit` v0.8.1) & Self-Describing CLI
+## 2. PyPI Package (`tnn-toolkit` v0.9.0) & Self-Describing CLI
 
-Do **not** import internal research scripts from `src/tnn*` for downstream applications. Use the standalone, pip-installable PyTorch package `tnn-toolkit` (`torch>=2.1`, `numpy>=1.24` only):
+Do **not** import internal research scripts from `src/tnn*` or `sonnet_geonet/` for downstream applications. Use the standalone, pip-installable PyTorch package `tnn-toolkit` (`v0.9.0`, `torch>=2.1`, `numpy>=1.24` only):
 
 ```bash
-# Step 1: Install from PyPI
+# Step 1: Install from PyPI (or offline editable from packages/tnn_toolkit)
 pip install tnn-toolkit
 
-# Step 2: Inspect full API signatures, shapes, and boundary rules as JSON
+# Step 2: Inspect full API signatures, 5-Gate Protocol, and Boundary Law as JSON
 python -m tnn_toolkit info --json
 
-# Step 3: Run a minimal CPU quickstart demo (~5s, outputs JSON + offline 3D HTML)
+# Step 3: Run offline CPU quickstart demo & 27-test regression suite
 python packages/tnn_toolkit/examples/01_geonet_whitebox_demo.py
+pytest packages/tnn_toolkit/tests -q
 ```
 
 In Python:
@@ -38,37 +43,37 @@ spec = tnn_toolkit.manifest()
 
 ---
 
-## 3. Applicability & Negative Constraints (Three-Boundary Law)
+## 3. Five-Gate Empirical Sanity Protocol & Negative Constraints (Exp 01–112)
 
-### Use `tnn_toolkit` when:
-- **Empirical Auditing (`tnn_toolkit.sanity`)**: Always enforce Gate 1 (input-blind / periodic `DoW x ToD` historical mean & unsolved-seed separation), Gate 2 (`atol <= 1e-5` zero-intervention identity), and Gate 3 (control solvability).
-- **White-Box Geometric Circuits (`tnn_toolkit.geonet`)**: When you need distance-only mechanistic legibility, pure-3D Voronoi pathway ablation, MIB spatial cluster interchange, or counterfactual 3D trajectory steering (prefer `boundary="sphere"` or `"periodic"` to avoid cube-wall degeneracy).
-- **Continuous Physical Drift & Layer-Depth Search (`tnn_toolkit.rescue`)**: Diagnosing Type-2 output suppression, running donor-free `ExactDeltaHook` self-rescue with `HGv4DomainGate`, or gradient-searching continuous layer/wormhole depths `z in [0, L-1]` via `ContinuousDepthProbe` (Boundary B, Exp 79).
-- **Auditable Reversible Baking & Hardware Shields (`tnn_toolkit.ledger`, `tnn_toolkit.shield`)**: Zero-hook `BFP16LinearLedger` baking with `0.0000%` arbitrary-order `SHA-256` rollback (Exp 80), in-range `Stealth50` activation repair via `LiquidRepairGuard` (Exp 57, 86C), and all-regime SRAM SEU + `MCU-2`/`MCU-4` weight protection via `BFP16MemoryShield` (`+3.71%`, 0 NaN/Inf; Exp 66A).
+### Mandatory Five-Gate Audit (`tnn_toolkit.sanity`)
+1. **Gate 1 (`check_input_blind_margin`)**: Beat uniform chance, majority class, global mean, and periodic `DoW x ToD` historical mean; isolate `min_acc < 0.95` unsolved seeds.
+2. **Gate 2 (`check_zero_intervention_identity`)**: Null intervention reproduces intact output (`max_abs_diff <= 1e-5`).
+3. **Gate 3 (`check_control_solvability`)**: Every compared baseline/control must solve clean tasks (`>= 0.95`) without artificial handicaps (`Exp 105B, 110`).
+4. **Gate 4 (`check_perturbation_symmetry`)**: Equal task-necessary observations and shared physical perturbation state across all compared models (`Exp 100B, 102A, 106, 111`).
+5. **Gate 5 (`PlacedPriorLedger`, `check_storage_prior_symmetry`)**: Symmetric per-task cartridge storage & Task-ID rules, exact quantized header+payload bytes, and explicit placed-prior vs. inductive-bias disclosure (always write `0 B placed coordinate prior (with geometric steric-repulsion inductive bias)` — never bare `0 B prior`). Pair multi-seed benchmarks with `evaluate_preregistered_criterion`.
 
-### Do NOT use spatial coordinates / TNN mechanisms when (Negative Constraints):
-- **Global observations or fixed-index discrete ports (Exp 44, 55A, 62A, 86A)**: Coordinate-free `SetAttn` / `MLP` / symmetric deficit rebalancing match or lead on mean accuracy.
-- **Periodic wide-area sensor blackouts (Exp 86B `METR-LA`)**: Benchmark training-set `DoW x ToD` historical means first via `sanity.check_input_blind_margin(..., group_ids=...)`; V7 blackout claims were retracted in V8.
-- **Fixed-layer abstract LLM routing or single-anchor latent relay (Exp 73, 75, 78)**: `MLP` routers and linear `Procrustes` maps match or slightly lead 3D coordinates.
-- **Ungated multi-domain general chat baking (Exp 80)**: Always-on `BFP16LinearLedger` baking shifts out-of-domain general-prose PPL (`+16.16` across 10 patches); use `rescue.ExactDeltaHook` with calibrated `HGv4DomainGate` instead.
-- **Primary modularity evidence from Moran's I (Exp 82)**: Moran's I yields ~40% false positives on shared-input negative controls; rely on `DDI` and `voronoi_pathway_ablation`.
-- **Unseen-fault rescue claims for `HGv4` (Exp 86C)**: `LiquidRepairGuard` provides Do-No-Harm parity with `D0`/`Ranger` on intact and unseen faults; its verified gain over `Ranger` is strictly on in-range `Stealth50`.
+### Verified Negative Constraints (When NOT to Use Spatial Coordinates / Frozen-Weight Geometry)
+- **Unstructured Non-Spatial Random Truth Tables (`Exp 100A Regime III`)**: `WLCart (0.916)` crushes `GeoPosCart (0.339, p = 0.001953)`.
+- **High Shared Physical Coordinate Noise Without Redundant Wires (`Exp 100B, 106`)**: `Body-Dense (0.930–1.000)` leads `Embodied-GeoNet (0.390–0.639)` under `sigma_noise = 0.50` (`NoiseAUC` vs. `SwapEdit` `rho = -0.854`).
+- **Tabula-Rasa Multi-Task Soup Modularity (`Exp 105B`)**: Under Gate-3 solvability (`10/10`), `BIMT-3D (0.640)`, spectral `Dense-L1 (0.616)`, and `LowRank-SoftCone (0.574)` exceed `GeoNet-C2F (0.423)`.
+- **Small Specialist Sheets (`M <= 4`) With Unconstrained Free Coordinates (`Exp 110B`)**: On `M=4`, `RouteLoRA_r1_Int4 (16 B)` beats free-coord `GeoLoRA6/12_Int4 (19/28 B)` — use rigid `SE3Int8Cartridge (10 B)` or `M >= 16` (`10 B` vs. `32 B`).
+- **Linear-Only Raw-Embedding Erasure Without Adapter Training (`Exp 107`)**: Closed-form `LEACE` (`0.203–0.314`) leads raw linear probes; use `SpatialBottleneckEraser` (`Exp 112`) for **nonlinear 2L/3L-MLP re-probe resistance** and `0-backward()` excision.
+- **High-Dim Recurrent Velocity MLPs Under Gradient-Only Switchboard Training (`Exp 109A`) & Bridge Zero-Label Phase Ambiguity (`Exp 111A`)**: Closed-loop velocity MLPs fail pre-registered C2F criteria (`0.590, 3/10`, whereas compact `WP48p` passes `0.921–0.942`); unstructured `Bridge48` deletion hits phase permutation ambiguity (`0.246–0.527`) without labeled probes.
+- **Global Inputs, Fixed-Index Ports, Periodic Wide-Area Blackouts, & Single-Anchor Latent Relay (`Exp 44, 55A, 62A, 73, 75, 78, 86A–B`)**: Prefer `SetAttn`, `MLP`, `Procrustes`, or `DoW x ToD` historical means.
 
 ---
 
 ## 4. Detailed Specs & Repository Navigation
 
-- **Detailed Package API Specification (Tier 2)**:
+- **Unified Monograph Version 10**: [`papers/Translate_Neural_Network_v10.pdf`](papers/Translate_Neural_Network_v10.pdf) (`papers/Translate_Neural_Network_v10.tex`, 22 Parts, 112 Experiments)
+- **Detailed Package API Specification (Tier 2, `v0.9.0`)**:
   - [`packages/tnn_toolkit/AGENTS.md`](packages/tnn_toolkit/AGENTS.md)
   - [`packages/tnn_toolkit/llms.txt`](packages/tnn_toolkit/llms.txt)
   - [`packages/tnn_toolkit/README.md`](packages/tnn_toolkit/README.md)
-- **Runnable CPU Quickstart Demos**:
-  - [`packages/tnn_toolkit/examples/01_geonet_whitebox_demo.py`](packages/tnn_toolkit/examples/01_geonet_whitebox_demo.py)
-  - [`packages/tnn_toolkit/examples/02_reversible_bfp16_ledger_demo.py`](packages/tnn_toolkit/examples/02_reversible_bfp16_ledger_demo.py)
-  - [`packages/tnn_toolkit/examples/03_type2_self_rescue_and_shield_demo.py`](packages/tnn_toolkit/examples/03_type2_self_rescue_and_shield_demo.py)
-- **Research Codebase & Audited Logs (91 Experiments)**:
-  - `experiments/`: Parts I–XIX + Exp 86 reproducible experiment scripts (`exp01`–`exp86`)
-  - `sonnet_geonet/`: Part XX (`TNN-XX`, `Exp 87–91`) deterministic CPU modular grafting, `Socket-5D`, cortical sheet/grid, and `SwitchConfined` hard-plug switchboard scripts & `fsync` JSON/JSONL summaries (not yet bundled into PyPI `tnn-toolkit` `v0.8.1`)
-  - `src/`: Per-part research implementations (`core/`, `tnn/` through `tnn_v19_v8_settlement/`)
-  - `results/`: Audited multi-seed JSON logs and statistical master audits
-  - `figures/`: Multi-panel figures (`exp01`–`exp86`, `fig_v9_*`) and offline 3D GeoNet HTML viewers
+- **Runnable CPU Quickstart Demos & Tests (27 offline tests)**:
+  - [`packages/tnn_toolkit/examples/`](packages/tnn_toolkit/examples/) (`01..03_*.py`)
+  - [`packages/tnn_toolkit/tests/`](packages/tnn_toolkit/tests/) (`pytest packages/tnn_toolkit/tests -q`)
+- **Research Codebase & 5-Gate Audits (112 Experiments)**:
+  - `experiments/`: Parts I–XIX + `Exp 86` reproducible scripts (`exp01`–`exp86`)
+  - `sonnet_geonet/`: Part XX (`Exp 87–91`) & Parts XXI–XXII Definitive 5-Gate Suite (`results_v10_suite/`, `Exp 92–112`, `summary_v10_definitive_112.{json,md}`, `audit_v10_paper.py`)
+  - `src/`, `results/`, `figures/` (`exp01`–`exp86`, `fig_v9_*`, all 15 `fig_v10_*`)

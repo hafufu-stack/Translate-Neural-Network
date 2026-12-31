@@ -1,45 +1,28 @@
-# tnn-toolkit (v0.8.1)
+# tnn-toolkit (v0.9.0)
 
-> Self-contained PyTorch toolkit (`torch>=2.1`, `numpy>=1.24`) implementing the verified white-box morphological circuits, SHA-256 reversible BFP16 weight ledgers, frozen-model Exact-Delta rescue/depth probes, and hardware fault shields from TNN Monograph Version 8 (DOI: 10.5281/zenodo.25128516).
+> Self-contained PyTorch toolkit (`torch>=2.1`, `numpy>=1.24`) implementing the 5-gate empirical sanity suite, white-box morphological GeoNet circuits, 10B `O(1)` rigid `SE(3)` cartridges, blueprint-free zero-`backward()` CMA-ES self-healing, 3D spatial-bottleneck nonlinear concept erasure, SHA-256 reversible BFP16 weight ledgers, frozen-model Exact-Delta rescue/depth probes, and hardware fault shields from TNN Unified Monograph Version 10 (22 Parts, 112 controlled experiments; DOI: 10.5281/zenodo.25128516).
 
 ## Discovery Command
 - Python: `import tnn_toolkit; spec = tnn_toolkit.manifest()`
 - CLI: `python -m tnn_toolkit info --json`
 
-## Applicability Decision Tree (Three-Boundary Law)
-- USE `tnn_toolkit.sanity` on EVERY benchmark (Gate 1 input-blind & periodic historical mean margin + unsolved seed isolation; Gate 2 zero-intervention identity `atol<=1e-5`; Gate 3 control solvability).
-- USE `tnn_toolkit.geonet` for white-box mechanistic interpretability, Voronoi pathway ablation, and counterfactual 3D trajectory patching where content attention (`q^T k`) is banned. Prefer `boundary="sphere"` or `"periodic"` to test wall-free interior separation. Do NOT use for raw accuracy/throughput over static models.
-- USE `tnn_toolkit.ledger.BFP16LinearLedger` for zero-hook GEMM patch baking with 0.0000% arbitrary-order un-bake SHA-256 rollback. Do NOT use ungated always-on baking if general-domain prose PPL must stay near 0 (use `rescue.ExactDeltaHook` with `HGv4DomainGate`).
-- USE `tnn_toolkit.rescue` to diagnose Type-1..4 layer deficits, run donor-free Type-2 self-rescue (`ExactDeltaHook`), or gradient-search continuous layer/wormhole depths `z in [0, L-1]` (`ContinuousDepthProbe`). On fixed-layer single-anchor latent relay, linear Procrustes matches or slightly leads 3D maps.
-- USE `tnn_toolkit.shield.LiquidRepairGuard` for clean-calibrated Do-No-Harm protection against in-range `Stealth50` activation corruption (enforces Exp 86C history-shift ordering invariant; Do-No-Harm parity on intact/unseen faults). USE `BFP16MemoryShield(..., mode="bfp16_tmr_msb4")` for `+3.71%` SRAM SEU + spatial `MCU-2`/`MCU-4` burst resilience with 0 NaN/Inf.
-- DO NOT add artificial 2D/3D spatial coordinates on global inputs, discrete fixed-index ports, periodic wide-area blackouts (where training `DoW x ToD` mean leads), or fixed-layer LLM routing.
+## Applicability Decision Tree & Negative Constraints (Monograph V10, Exp 01–112)
+- ENFORCE GATES 1–5 (`tnn_toolkit.sanity`) on EVERY benchmark: Gate 1 (`check_input_blind_margin`), Gate 2 (`check_zero_intervention_identity`, `atol<=1e-5`), Gate 3 (`check_control_solvability`), Gate 4 (`check_perturbation_symmetry`, shared physical perturbation state), Gate 5 (`PlacedPriorLedger` & `check_storage_prior_symmetry`, forbidding bare `"0 B prior"` — always write `"0 B placed coordinate prior (with geometric steric-repulsion inductive bias)"`), plus `evaluate_preregistered_criterion` (`>= k/n` locked pass rules).
+- USE `tnn_toolkit.geonet` for 4%-probe circuit decompilation, `CoarseToFineSchedule` gradient annealing (`Exp 96B, 109B`), `SE3Int8Cartridge` (`10 B/task` `O(1)` continual docking, `0.0000%` weight drift, `Exp 110`), `BlueprintFreeCMAESHealer` (`0 backward()`, `0` springs, `50/50` recovery after permanent node deletion, `Exp 111`), and `SpatialBottleneckEraser` (`symmetric_rbf_nhsic` + `0 backward()` 3D excision defeating 2L/3L-MLP attackers on `gpt2`, `Qwen2.5-0.5B`, and `UCI-HAR`, `Exp 112`).
+- NEGATIVE CONSTRAINTS (Do NOT use `GeoNet` / 3D coordinates when): (1) synthesizing unstructured non-spatial random lookup tables (`Exp 100A-III`: `Weight-LoRA 0.916` beats `GeoPos 0.339`); (2) operating under high shared physical coordinate noise without redundant wires (`Exp 106` Pareto trade-off `rho = -0.854`: zero-grad editability trades off against noise immunity); (3) training end-to-end tabula-rasa multi-task soup purely for DDI (`Exp 105B`: `BIMT-3D 0.640` & spectral `Dense-L1 0.616` beat `GeoNet-C2F 0.423`); (4) using unconstrained free-coord cartridges on tiny `M <= 4` sheets (`RouteLoRA 16 B` < `GeoLoRA6/12 19/28 B`, though rigid `SE3Int8 10 B` leads on both `M=4` & `M=16`); (5) global inputs, periodic blackouts (`DoW x ToD` mean leads, `Exp 86B`), fixed-layer LLM routing (`SetAttn`/`MLP`/`Procrustes`), or linear-only raw-embedding erasure without training an adapter (`LEACE` leads linear re-probes).
+- USE `tnn_toolkit.ledger.BFP16LinearLedger` for zero-hook GEMM patch baking with `0.0000%` arbitrary-order un-bake SHA-256 rollback (single-domain; use `rescue.ExactDeltaHook` with `HGv4DomainGate` for multi-domain prose fluency).
+- USE `tnn_toolkit.rescue` for Type-1..4 deficit diagnosis, donor-free Type-2 self-rescue (`ExactDeltaHook`), and continuous layer/wormhole migration `z in [0, L-1]` (`ContinuousDepthProbe`, `4.24x` faster).
+- USE `tnn_toolkit.shield` for Do-No-Harm `LiquidRepairGuard (HGv4)` on in-range `Stealth50` faults (`Exp 86C` history-order guard) and `+3.71%` `BFP16MemoryShield` (`bfp16_tmr_msb4`) against SRAM `SEU` + `MCU-2/4` bursts (`0` NaN/Inf).
 
 ## Modules & Primary APIs
-- `tnn_toolkit.sanity`:
-  - `check_input_blind_margin(preds, targets, train_targets=None, min_acc=0.95, task_type="classification"|"regression", group_ids=None, train_group_ids=None) -> InputBlindReport`
-  - `check_zero_intervention_identity(fn_intact, fn_intervened_null, atol=1e-5, raise_on_fail=False) -> ZeroInterventionReport`
-  - `check_control_solvability(control_acc, min_acc=0.95) -> ControlSolvabilityReport`
-- `tnn_toolkit.geonet`:
-  - `GeoNet(n_elements=32, d_hidden=16, t_steps=5, n_inputs=4, n_outputs=2, vocab_size=5, boundary="box"|"sphere"|"periodic", frozen_geometry=False)`
-  - `DynamicGeoNet(mode="pure_geometric"|"dual_mobile"|"static_control", ..., boundary="box"|"sphere"|"periodic")`
-  - `evaluate_dissociation(model, x, y, k=2, n_perm=200, min_acc=0.95) -> DissociationReport` (Moran's I separated as reference-only)
-  - `voronoi_pathway_ablation(model, x, y) -> VoronoiAblationReport`
-  - `patch_trajectory(model, x, source_trajectory, context=None, target_y_orig=None, target_y_patched=None) -> TrajectoryPatchReport`
-  - `interchange_intervention(model, x_base, x_source, element_indices, step="all") -> InterchangeReport`
-  - `export_3d_html(model_or_trajectories, out_path, title=..., cluster_labels=None) -> Path` (zero external URLs)
-- `tnn_toolkit.ledger`:
-  - `BFP16LinearLedger(linear_layer, block_size=256, headroom_factor=2.0, strict_headroom=True)`: `.bake_patch(patch_id, delta_w, nullspace_basis=None)`, `.unbake_patch(patch_id)`, `.verify_rollback_sha256() -> LedgerRollbackReport`
-  - `measure_naive_fp16_merge_drift(base_weight, deltas, unbake_order=None) -> dict`
-- `tnn_toolkit.rescue`:
-  - `diagnose_layer_deficits(layers, model_forward_fn, x_train, y_train, x_eval, y_eval, anchor_index=-1) -> LayerDeficitReport`
-  - `ExactDeltaHook(d_source, d_target, rank=16, target_layer=-1, source_layer=None, use_domain_gate=True)`
-  - `ContinuousDepthProbe(d_model, n_layers, mode="single_depth"|"dual_wormhole", n_tiles=1, rank=16)`
-- `tnn_toolkit.shield`:
-  - `LiquidRepairGuard(n_units, residual_sigma_mult=3.5, history_len=4)`: `.fit(clean_traces)`, `.repair(x_seq)`, `.step(h_t)`, `.step_with_history(h_t, history, step_idx=0)`
-  - `BFP16MemoryShield.from_module(model, block_size=256, mode="bfp16_tmr_msb4")`: `.inject_bit_flips(hazard="seu"|"mcu2"|"mcu4", rate=1e-4)`, `.verify_deterministic_single_bit_recovery()`, `.restore()`
+- `tnn_toolkit.sanity`: `check_input_blind_margin`, `check_zero_intervention_identity`, `check_control_solvability`, `check_perturbation_symmetry`, `PlacedPriorLedger`, `check_storage_prior_symmetry`, `evaluate_preregistered_criterion`
+- `tnn_toolkit.geonet`: `GeoNet`, `DynamicGeoNet`, `CoarseToFineSchedule`, `SE3Int8Cartridge` (`10 B`), `Int4CoordCartridge` (`19 B` / `28 B`), `BlueprintFreeCMAESHealer`, `SpatialBottleneckEraser`, `symmetric_rbf_nhsic`, `evaluate_dissociation`, `voronoi_pathway_ablation`, `patch_trajectory`, `interchange_intervention`, `export_3d_html`, `rodrigues_so3`, `compute_neural_weight_sha256`
+- `tnn_toolkit.ledger`: `BFP16LinearLedger`, `measure_naive_fp16_merge_drift`
+- `tnn_toolkit.rescue`: `diagnose_layer_deficits`, `build_orthonormal_basis`, `ExactDeltaHook`, `ContinuousDepthProbe`
+- `tnn_toolkit.shield`: `LiquidRepairGuard`, `BFP16MemoryShield`
 
 ## Docs & Source Layout
 - Full guide: `README.md`
 - Detailed agent spec: `AGENTS.md`
 - Examples: `examples/01_geonet_whitebox_demo.py`, `examples/02_reversible_bfp16_ledger_demo.py`, `examples/03_type2_self_rescue_and_shield_demo.py`
-- Offline CPU test suite: `tests/` (`pytest packages/tnn_toolkit/tests`)
+- Offline CPU test suite (27 tests): `tests/` (`pytest packages/tnn_toolkit/tests -q`)

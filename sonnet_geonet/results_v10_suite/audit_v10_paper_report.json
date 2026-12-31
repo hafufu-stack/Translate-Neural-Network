@@ -1,0 +1,139 @@
+{
+  "overall_pass": true,
+  "monograph_version": "Version 10 (January 1, 2027)",
+  "parts_count": 22,
+  "experiments_count": 112,
+  "tex_path": "papers/Translate_Neural_Network_v10.tex",
+  "pdf_path": "papers/Translate_Neural_Network_v10.pdf",
+  "tex_lines": 6357,
+  "tex_bytes": 992334,
+  "pdf_pages": 233,
+  "pdf_bytes": 25528590,
+  "total_figures": 104,
+  "new_v10_figures_embedded": 15,
+  "total_tables": 126,
+  "total_bibitems": 62,
+  "toolkit_version": "0.9.0",
+  "numeric_assertions_checked": 116,
+  "numeric_discrepancies": 0,
+  "bare_0B_prior_violations": 0,
+  "companion_short_paper_dead_links": 0,
+  "latex_errors": 0,
+  "undefined_refs_or_cites": 0,
+  "pdf_qq_pages": 0,
+  "pdf_blank_pages": 0,
+  "protected_readonly_files_checked": 22,
+  "protected_readonly_all_match": true,
+  "protected_sha256": {
+    "papers/Translate_Neural_Network_v8.tex": {
+      "expected": "274c675599e3fb0ce4aa05afa67c5ee09935d049b1608cd0a9a285f35d18ccce",
+      "actual": "274c675599e3fb0ce4aa05afa67c5ee09935d049b1608cd0a9a285f35d18ccce",
+      "match": true
+    },
+    "papers/Translate_Neural_Network_v8.pdf": {
+      "expected": "e3963b043216eb1bbebb6c519649ab058c419e9f125dfa21b6f81e95c7d99960",
+      "actual": "e3963b043216eb1bbebb6c519649ab058c419e9f125dfa21b6f81e95c7d99960",
+      "match": true
+    },
+    "papers/Translate_Neural_Network_v9.tex": {
+      "expected": "d16e20744cd172f0f9b2ce5479da20fd47b69fb4d508584738c553c6012ed978",
+      "actual": "d16e20744cd172f0f9b2ce5479da20fd47b69fb4d508584738c553c6012ed978",
+      "match": true
+    },
+    "papers/Translate_Neural_Network_v9.pdf": {
+      "expected": "19d76172367ceee4a1433b123d0c8d4efd669b727edd9c3802e2d3bc32703c75",
+      "actual": "19d76172367ceee4a1433b123d0c8d4efd669b727edd9c3802e2d3bc32703c75",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp92_morphological_decompiler.json": {
+      "expected": "c9f3ae5e63b370ab50e5f9919706c1fd59b3e276c24fabd92c9920684fe0b24c",
+      "actual": "c9f3ae5e63b370ab50e5f9919706c1fd59b3e276c24fabd92c9920684fe0b24c",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp93_relu_lowrank_continual_and_critical_window.json": {
+      "expected": "e7857aaf22758b02cc75d9d307bfda335f23f61540778a304ad538d8873ba04b",
+      "actual": "e7857aaf22758b02cc75d9d307bfda335f23f61540778a304ad538d8873ba04b",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp94_softbody_embodied_geonet.json": {
+      "expected": "5bebea41fdfd9667ed0d68a0bd8cd54549eaf43907d30de946da90bdc48823a0",
+      "actual": "5bebea41fdfd9667ed0d68a0bd8cd54549eaf43907d30de946da90bdc48823a0",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp95_switchboard_m8_ior_and_phasediagram.json": {
+      "expected": "71bda1732df39c9f1ccc71cdf0f73e390fdb57499bc783ece83c3d2b61f0d2e3",
+      "actual": "71bda1732df39c9f1ccc71cdf0f73e390fdb57499bc783ece83c3d2b61f0d2e3",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp96_priorityA_settlement.json": {
+      "expected": "22ba9d1539a8670baf6f69ad9d342d359d117da59676cb41c6997d178379c342",
+      "actual": "22ba9d1539a8670baf6f69ad9d342d359d117da59676cb41c6997d178379c342",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp97_roundtrip_decompile_edit_recompile.json": {
+      "expected": "8b61c2432fafbcd87f966a08f42c12c1f3e8322b7c6dcb8b5afb1d7a5b0f3ff1",
+      "actual": "8b61c2432fafbcd87f966a08f42c12c1f3e8322b7c6dcb8b5afb1d7a5b0f3ff1",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp98_geometric_lora_vs_weight_lora.json": {
+      "expected": "aa1e686dd2e54ccfc498bc69db8c515aa690146862b8ec3b983b730c06137606",
+      "actual": "aa1e686dd2e54ccfc498bc69db8c515aa690146862b8ec3b983b730c06137606",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp100_gate45_fair_rejudgment.json": {
+      "expected": "20c365f015668850cb641183b380118315ab839b08f5e1c6736d733c751f0b99",
+      "actual": "20c365f015668850cb641183b380118315ab839b08f5e1c6736d733c751f0b99",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp101_self_emergent_separation.json": {
+      "expected": "49b472137d412a044b3ba03542ce2a5634da3b0b5f860157eb94a83d749a7f2e",
+      "actual": "49b472137d412a044b3ba03542ce2a5634da3b0b5f860157eb94a83d749a7f2e",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp102_imperfect_reattachment_and_active_healing.json": {
+      "expected": "b34eedd40e9b8a1ab79b760835d3ca60b6d9e4326b0f7ef8c6b94826ce48b1be",
+      "actual": "b34eedd40e9b8a1ab79b760835d3ca60b6d9e4326b0f7ef8c6b94826ce48b1be",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp103_switchboard_m8_bc_and_gpu_es.json": {
+      "expected": "e95abd7e4b00e5f9fe17f81e0a035c0191dad6edbe520cf6f084bd3cf008f634",
+      "actual": "e95abd7e4b00e5f9fe17f81e0a035c0191dad6edbe520cf6f084bd3cf008f634",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp105_switchboard_2x2_and_soup_gate3.json": {
+      "expected": "39c8b5b43d056ee80f1e261f8425ba038f638bafc8d9814dc518d9f76682e9e0",
+      "actual": "39c8b5b43d056ee80f1e261f8425ba038f638bafc8d9814dc518d9f76682e9e0",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp106_editability_vs_noise_tradeoff.json": {
+      "expected": "2c95773bd59dac22f5f1cd3f33ef64b92f39f0e5fd1bc1b9ba1c9c7ed2a624c3",
+      "actual": "2c95773bd59dac22f5f1cd3f33ef64b92f39f0e5fd1bc1b9ba1c9c7ed2a624c3",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp107_real_llm_and_sensor_concept_erasure.json": {
+      "expected": "f515b845a81bfa488e3b75793ea3d56fe1aa19f563d643d65374c50bd8c38971",
+      "actual": "f515b845a81bfa488e3b75793ea3d56fe1aa19f563d643d65374c50bd8c38971",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp109_switchboard_c2f_gradient_rescue.json": {
+      "expected": "62ae08927cd1ea444cf2ee0b02873fc770cd3747f10a4ede310af6e5c277a257",
+      "actual": "62ae08927cd1ea444cf2ee0b02873fc770cd3747f10a4ede310af6e5c277a257",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp110_fair_geolora_byte_accuracy_curve.json": {
+      "expected": "6f987208eb820909106760d9483c95c10600302d24b3d4209749909d918d4ec9",
+      "actual": "6f987208eb820909106760d9483c95c10600302d24b3d4209749909d918d4ec9",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp111_blueprint_free_cmaes_self_healing.json": {
+      "expected": "768f175eabd37d0f4bb63785a51c4743db6cd1e33648a9fe09f015c879ba3f71",
+      "actual": "768f175eabd37d0f4bb63785a51c4743db6cd1e33648a9fe09f015c879ba3f71",
+      "match": true
+    },
+    "sonnet_geonet/results_v10_suite/exp112_spatial_bottleneck_nonlinear_erasure.json": {
+      "expected": "af3b3ff863aae6ab003da843e156f3948cc6f22b1223e6eb58d782119dbbd280",
+      "actual": "af3b3ff863aae6ab003da843e156f3948cc6f22b1223e6eb58d782119dbbd280",
+      "match": true
+    }
+  }
+}

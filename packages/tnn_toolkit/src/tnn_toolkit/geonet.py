@@ -1332,3 +1332,47 @@ selectScene(0); resize();
 """
     out.write_text(html, encoding="utf-8")
     return out
+
+
+from ._geonet_v9 import (  # noqa: E402
+    BlueprintFreeCMAESHealer,
+    CMAESHealingReport,
+    CoarseToFineSchedule,
+    DEFAULT_COORD_PARAM_NAMES,
+    Int4CoordCartridge,
+    SE3Int8Cartridge,
+    SpatialBottleneckEraser,
+    SpatialErasureReport,
+    compute_neural_weight_sha256,
+    rodrigues_so3,
+    symmetric_rbf_nhsic,
+)
+
+__all__ = [
+    "BoundaryMode",
+    "DynamicMode",
+    "project_coordinates",
+    "pairwise_sqdist",
+    "GeoNet",
+    "DynamicGeoNet",
+    "DissociationReport",
+    "VoronoiAblationReport",
+    "TrajectoryPatchReport",
+    "InterchangeReport",
+    "evaluate_dissociation",
+    "voronoi_pathway_ablation",
+    "patch_trajectory",
+    "interchange_intervention",
+    "export_3d_html",
+    "DEFAULT_COORD_PARAM_NAMES",
+    "compute_neural_weight_sha256",
+    "rodrigues_so3",
+    "CoarseToFineSchedule",
+    "SE3Int8Cartridge",
+    "Int4CoordCartridge",
+    "CMAESHealingReport",
+    "BlueprintFreeCMAESHealer",
+    "symmetric_rbf_nhsic",
+    "SpatialErasureReport",
+    "SpatialBottleneckEraser",
+]

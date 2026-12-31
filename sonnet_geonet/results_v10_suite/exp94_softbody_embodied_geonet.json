@@ -1,0 +1,3502 @@
+{
+  "metadata": {
+    "experiment": "Exp 94: Embodied Soft-Body Mass-Spring GeoNet",
+    "smoke": false,
+    "device": "cuda",
+    "peak_vram_gb": 0.0596,
+    "elapsed_sec": 3336.05
+  },
+  "exp94a_posture_geom": {
+    "dA_p0": 1.743,
+    "dB_p0": 6.269,
+    "dA_p1": 6.269,
+    "dB_p1": 1.743
+  },
+  "exp94a_summaries": {
+    "embodied_geonet": {
+      "n_solved": 10,
+      "acc_mean": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "posture_swap_flip_rate": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "unlinked_dense": {
+      "n_solved": 0,
+      "acc_mean": {
+        "n": 10,
+        "mean": 0.6,
+        "sd": 0.0,
+        "median": 0.6,
+        "min": 0.6,
+        "max": 0.6
+      },
+      "posture_swap_flip_rate": {
+        "n": 10,
+        "mean": 0.6,
+        "sd": 0.0,
+        "median": 0.6,
+        "min": 0.6,
+        "max": 0.6
+      }
+    },
+    "unlinked_lowrank_relu": {
+      "n_solved": 0,
+      "acc_mean": {
+        "n": 10,
+        "mean": 0.6,
+        "sd": 0.0,
+        "median": 0.6,
+        "min": 0.6,
+        "max": 0.6
+      },
+      "posture_swap_flip_rate": {
+        "n": 10,
+        "mean": 0.6,
+        "sd": 0.0,
+        "median": 0.6,
+        "min": 0.6,
+        "max": 0.6
+      }
+    }
+  },
+  "exp94a_wilcoxon": {
+    "embodied_vs_unlinked_dense": {
+      "acc_mean": {
+        "n": 10,
+        "delta_mean": 0.4,
+        "delta_median": 0.4,
+        "cohen_dz": 0.0,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      },
+      "posture_swap_flip_rate": {
+        "n": 10,
+        "delta_mean": 0.4,
+        "delta_median": 0.4,
+        "cohen_dz": 0.0,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      }
+    },
+    "embodied_vs_unlinked_lowrank_relu": {
+      "acc_mean": {
+        "n": 10,
+        "delta_mean": 0.4,
+        "delta_median": 0.4,
+        "cohen_dz": 0.0,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      },
+      "posture_swap_flip_rate": {
+        "n": 10,
+        "delta_mean": 0.4,
+        "delta_median": 0.4,
+        "cohen_dz": 0.0,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      }
+    }
+  },
+  "exp94b_physics_gaps": {
+    "intact": 0.9,
+    "bisected": 16.5722,
+    "reattached": 0.9009
+  },
+  "exp94b_cuts_meta": [
+    {
+      "name": "L_outer_tip",
+      "zone": "Left",
+      "s_geom_ABC": [
+        0.8381,
+        6e-05,
+        0.83811
+      ]
+    },
+    {
+      "name": "L_upper_flank",
+      "zone": "Left",
+      "s_geom_ABC": [
+        0.87453,
+        0.00036,
+        0.87457
+      ]
+    },
+    {
+      "name": "L_mid_band",
+      "zone": "Left",
+      "s_geom_ABC": [
+        0.90118,
+        0.00019,
+        0.9012
+      ]
+    },
+    {
+      "name": "L_inner_root",
+      "zone": "Left",
+      "s_geom_ABC": [
+        0.87308,
+        0.00062,
+        0.87504
+      ]
+    },
+    {
+      "name": "C_left_neck",
+      "zone": "Torso",
+      "s_geom_ABC": [
+        0.15645,
+        0.0315,
+        0.79372
+      ]
+    },
+    {
+      "name": "C_core_center",
+      "zone": "Torso",
+      "s_geom_ABC": [
+        0.07018,
+        0.07018,
+        0.6125
+      ]
+    },
+    {
+      "name": "C_right_neck",
+      "zone": "Torso",
+      "s_geom_ABC": [
+        0.0315,
+        0.15645,
+        0.79372
+      ]
+    },
+    {
+      "name": "C_full_bridge",
+      "zone": "Torso",
+      "s_geom_ABC": [
+        0.15836,
+        0.07151,
+        0.83796
+      ]
+    },
+    {
+      "name": "R_inner_root",
+      "zone": "Right",
+      "s_geom_ABC": [
+        0.00062,
+        0.87308,
+        0.87504
+      ]
+    },
+    {
+      "name": "R_mid_band",
+      "zone": "Right",
+      "s_geom_ABC": [
+        0.00019,
+        0.90118,
+        0.9012
+      ]
+    },
+    {
+      "name": "R_upper_flank",
+      "zone": "Right",
+      "s_geom_ABC": [
+        0.00036,
+        0.87453,
+        0.87457
+      ]
+    },
+    {
+      "name": "R_outer_tip",
+      "zone": "Right",
+      "s_geom_ABC": [
+        6e-05,
+        0.8381,
+        0.83811
+      ]
+    }
+  ],
+  "exp94b_summaries": {
+    "embodied_geonet": {
+      "n_solved": 10,
+      "min_intact_acc": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "top1_lesion_pred_acc": {
+        "n": 10,
+        "mean": 0.97348,
+        "sd": 0.06053,
+        "median": 1.0,
+        "min": 0.81818,
+        "max": 1.0
+      },
+      "limb_ab_localization_acc": {
+        "n": 10,
+        "mean": 0.875,
+        "sd": 0.10206,
+        "median": 0.875,
+        "min": 0.75,
+        "max": 1.0
+      },
+      "regional_profile_match_acc": {
+        "n": 10,
+        "mean": 0.91667,
+        "sd": 0.06804,
+        "median": 0.91667,
+        "min": 0.83333,
+        "max": 1.0
+      },
+      "spearman_rho": {
+        "n": 10,
+        "mean": 0.75708,
+        "sd": 0.01399,
+        "median": 0.76106,
+        "min": 0.73018,
+        "max": 0.77132
+      },
+      "damage_roc_auc": {
+        "n": 10,
+        "mean": 0.79755,
+        "sd": 0.05991,
+        "median": 0.81538,
+        "min": 0.71182,
+        "max": 0.88889
+      },
+      "damage_roc_auc_10": {
+        "n": 10,
+        "mean": 0.87654,
+        "sd": 0.03205,
+        "median": 0.88889,
+        "min": 0.81538,
+        "max": 0.925
+      },
+      "damage_roc_auc_rel": {
+        "n": 10,
+        "mean": 0.82806,
+        "sd": 0.04156,
+        "median": 0.83405,
+        "min": 0.74107,
+        "max": 0.88889
+      },
+      "bisected_accC": {
+        "n": 10,
+        "mean": 0.2,
+        "sd": 0.0,
+        "median": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "reattached_accC": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "healing_recovery_gain_C": {
+        "n": 10,
+        "mean": 0.8,
+        "sd": 0.0,
+        "median": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      }
+    },
+    "unlinked_dense": {
+      "n_solved": 10,
+      "min_intact_acc": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "top1_lesion_pred_acc": {
+        "n": 10,
+        "mean": 0.2,
+        "sd": 0.42164,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "limb_ab_localization_acc": {
+        "n": 10,
+        "mean": 0.0,
+        "sd": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "regional_profile_match_acc": {
+        "n": 10,
+        "mean": 0.025,
+        "sd": 0.05625,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.16667
+      },
+      "spearman_rho": {
+        "n": 10,
+        "mean": 0.19151,
+        "sd": 0.10732,
+        "median": 0.17072,
+        "min": 0.0,
+        "max": 0.35015
+      },
+      "damage_roc_auc": {
+        "n": 0,
+        "mean": null,
+        "sd": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "damage_roc_auc_10": {
+        "n": 2,
+        "mean": 0.51103,
+        "sd": 0.0156,
+        "median": 0.51103,
+        "min": 0.5,
+        "max": 0.52206
+      },
+      "damage_roc_auc_rel": {
+        "n": 10,
+        "mean": 0.62131,
+        "sd": 0.12838,
+        "median": 0.61922,
+        "min": 0.5,
+        "max": 0.87143
+      },
+      "bisected_accC": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "reattached_accC": {
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "healing_recovery_gain_C": {
+        "n": 10,
+        "mean": 0.0,
+        "sd": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "unlinked_lowrank_relu": {
+      "n_solved": 5,
+      "min_intact_acc": {
+        "n": 10,
+        "mean": 0.6,
+        "sd": 0.42164,
+        "median": 0.6,
+        "min": 0.2,
+        "max": 1.0
+      },
+      "top1_lesion_pred_acc": {
+        "n": 10,
+        "mean": 0.43393,
+        "sd": 0.47351,
+        "median": 0.3125,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "limb_ab_localization_acc": {
+        "n": 10,
+        "mean": 0.0625,
+        "sd": 0.13502,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.375
+      },
+      "regional_profile_match_acc": {
+        "n": 10,
+        "mean": 0.075,
+        "sd": 0.09171,
+        "median": 0.04167,
+        "min": 0.0,
+        "max": 0.25
+      },
+      "spearman_rho": {
+        "n": 10,
+        "mean": 0.02201,
+        "sd": 0.23363,
+        "median": 0.04045,
+        "min": -0.35057,
+        "max": 0.35695
+      },
+      "damage_roc_auc": {
+        "n": 7,
+        "mean": 0.55215,
+        "sd": 0.24734,
+        "median": 0.57422,
+        "min": 0.05882,
+        "max": 0.8125
+      },
+      "damage_roc_auc_10": {
+        "n": 8,
+        "mean": 0.47394,
+        "sd": 0.27213,
+        "median": 0.57159,
+        "min": 0.05882,
+        "max": 0.8125
+      },
+      "damage_roc_auc_rel": {
+        "n": 10,
+        "mean": 0.48691,
+        "sd": 0.25217,
+        "median": 0.53448,
+        "min": 0.05882,
+        "max": 0.8125
+      },
+      "bisected_accC": {
+        "n": 10,
+        "mean": 0.6,
+        "sd": 0.42164,
+        "median": 0.6,
+        "min": 0.2,
+        "max": 1.0
+      },
+      "reattached_accC": {
+        "n": 10,
+        "mean": 0.6,
+        "sd": 0.42164,
+        "median": 0.6,
+        "min": 0.2,
+        "max": 1.0
+      },
+      "healing_recovery_gain_C": {
+        "n": 10,
+        "mean": 0.0,
+        "sd": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    }
+  },
+  "exp94b_wilcoxon": {
+    "embodied_vs_unlinked_dense": {
+      "top1_lesion_pred_acc": {
+        "n": 10,
+        "delta_mean": 0.77348,
+        "delta_median": 1.0,
+        "cohen_dz": 1.8779,
+        "n_wins": 8,
+        "n_ties": 2,
+        "n_losses": 0,
+        "p_value": 0.007812
+      },
+      "limb_ab_localization_acc": {
+        "n": 10,
+        "delta_mean": 0.875,
+        "delta_median": 0.875,
+        "cohen_dz": 8.5732,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      },
+      "regional_profile_match_acc": {
+        "n": 10,
+        "delta_mean": 0.89167,
+        "delta_median": 0.91667,
+        "cohen_dz": 11.2786,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      },
+      "spearman_rho": {
+        "n": 10,
+        "delta_mean": 0.56557,
+        "delta_median": 0.59434,
+        "cohen_dz": 5.588,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      },
+      "damage_roc_auc": {
+        "n": 10,
+        "delta_mean": 0.29755,
+        "delta_median": 0.31538,
+        "cohen_dz": 4.9664,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      },
+      "damage_roc_auc_rel": {
+        "n": 10,
+        "delta_mean": 0.20676,
+        "delta_median": 0.22547,
+        "cohen_dz": 1.5527,
+        "n_wins": 9,
+        "n_ties": 0,
+        "n_losses": 1,
+        "p_value": 0.003906
+      },
+      "healing_recovery_gain_C": {
+        "n": 10,
+        "delta_mean": 0.8,
+        "delta_median": 0.8,
+        "cohen_dz": 0.0,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      }
+    },
+    "embodied_vs_unlinked_lowrank_relu": {
+      "top1_lesion_pred_acc": {
+        "n": 10,
+        "delta_mean": 0.53956,
+        "delta_median": 0.64583,
+        "cohen_dz": 1.0951,
+        "n_wins": 7,
+        "n_ties": 3,
+        "n_losses": 0,
+        "p_value": 0.015625
+      },
+      "limb_ab_localization_acc": {
+        "n": 10,
+        "delta_mean": 0.8125,
+        "delta_median": 0.8125,
+        "cohen_dz": 4.8006,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      },
+      "regional_profile_match_acc": {
+        "n": 10,
+        "delta_mean": 0.84167,
+        "delta_median": 0.83333,
+        "cohen_dz": 10.1565,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      },
+      "spearman_rho": {
+        "n": 10,
+        "delta_mean": 0.73507,
+        "delta_median": 0.71417,
+        "cohen_dz": 3.0481,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      },
+      "damage_roc_auc": {
+        "n": 10,
+        "delta_mean": 0.26104,
+        "delta_median": 0.24107,
+        "cohen_dz": 1.1631,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      },
+      "damage_roc_auc_rel": {
+        "n": 10,
+        "delta_mean": 0.34115,
+        "delta_median": 0.31765,
+        "cohen_dz": 1.3289,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      },
+      "healing_recovery_gain_C": {
+        "n": 10,
+        "delta_mean": 0.8,
+        "delta_median": 0.8,
+        "cohen_dz": 0.0,
+        "n_wins": 10,
+        "n_ties": 0,
+        "n_losses": 0,
+        "p_value": 0.001953
+      }
+    },
+    "embodied_reattached_vs_bisected_accC": {
+      "n": 10,
+      "delta_mean": 0.8,
+      "delta_median": 0.8,
+      "cohen_dz": 0.0,
+      "n_wins": 10,
+      "n_ties": 0,
+      "n_losses": 0,
+      "p_value": 0.001953
+    }
+  },
+  "exp94a_per_seed": {
+    "embodied_geonet": [
+      {
+        "seed": 100,
+        "acc_p0": 1.0,
+        "acc_p1": 1.0,
+        "acc_mean": 1.0,
+        "solved": true,
+        "posture_swap_flip_rate": 1.0,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 101,
+        "acc_p0": 1.0,
+        "acc_p1": 1.0,
+        "acc_mean": 1.0,
+        "solved": true,
+        "posture_swap_flip_rate": 1.0,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 102,
+        "acc_p0": 1.0,
+        "acc_p1": 1.0,
+        "acc_mean": 1.0,
+        "solved": true,
+        "posture_swap_flip_rate": 1.0,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 103,
+        "acc_p0": 1.0,
+        "acc_p1": 1.0,
+        "acc_mean": 1.0,
+        "solved": true,
+        "posture_swap_flip_rate": 1.0,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 104,
+        "acc_p0": 1.0,
+        "acc_p1": 1.0,
+        "acc_mean": 1.0,
+        "solved": true,
+        "posture_swap_flip_rate": 1.0,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 105,
+        "acc_p0": 1.0,
+        "acc_p1": 1.0,
+        "acc_mean": 1.0,
+        "solved": true,
+        "posture_swap_flip_rate": 1.0,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 106,
+        "acc_p0": 1.0,
+        "acc_p1": 1.0,
+        "acc_mean": 1.0,
+        "solved": true,
+        "posture_swap_flip_rate": 1.0,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 107,
+        "acc_p0": 1.0,
+        "acc_p1": 1.0,
+        "acc_mean": 1.0,
+        "solved": true,
+        "posture_swap_flip_rate": 1.0,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 108,
+        "acc_p0": 1.0,
+        "acc_p1": 1.0,
+        "acc_mean": 1.0,
+        "solved": true,
+        "posture_swap_flip_rate": 1.0,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 109,
+        "acc_p0": 1.0,
+        "acc_p1": 1.0,
+        "acc_mean": 1.0,
+        "solved": true,
+        "posture_swap_flip_rate": 1.0,
+        "gate2_diff": 0.0
+      }
+    ],
+    "unlinked_dense": [
+      {
+        "seed": 100,
+        "acc_p0": 0.6096,
+        "acc_p1": 0.5904,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 101,
+        "acc_p0": 0.6496,
+        "acc_p1": 0.5504,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 102,
+        "acc_p0": 0.6144,
+        "acc_p1": 0.5856,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 103,
+        "acc_p0": 0.5984,
+        "acc_p1": 0.6016,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 104,
+        "acc_p0": 0.6256,
+        "acc_p1": 0.5744,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 105,
+        "acc_p0": 0.5712,
+        "acc_p1": 0.6288,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 106,
+        "acc_p0": 0.576,
+        "acc_p1": 0.624,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 107,
+        "acc_p0": 0.6112,
+        "acc_p1": 0.5888,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 108,
+        "acc_p0": 0.6256,
+        "acc_p1": 0.5744,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 109,
+        "acc_p0": 0.5456,
+        "acc_p1": 0.6544,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      }
+    ],
+    "unlinked_lowrank_relu": [
+      {
+        "seed": 100,
+        "acc_p0": 0.5744,
+        "acc_p1": 0.6256,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 101,
+        "acc_p0": 0.6112,
+        "acc_p1": 0.5888,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 102,
+        "acc_p0": 0.64,
+        "acc_p1": 0.56,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 103,
+        "acc_p0": 0.5312,
+        "acc_p1": 0.6688,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 104,
+        "acc_p0": 0.6816,
+        "acc_p1": 0.5184,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 105,
+        "acc_p0": 0.5536,
+        "acc_p1": 0.6464,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 106,
+        "acc_p0": 0.5552,
+        "acc_p1": 0.6448,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 107,
+        "acc_p0": 0.7984,
+        "acc_p1": 0.4016,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 108,
+        "acc_p0": 0.5808,
+        "acc_p1": 0.6192,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      },
+      {
+        "seed": 109,
+        "acc_p0": 0.5136,
+        "acc_p1": 0.6864,
+        "acc_mean": 0.6,
+        "solved": false,
+        "posture_swap_flip_rate": 0.6,
+        "gate2_diff": 0.0
+      }
+    ]
+  },
+  "exp94b_per_seed": {
+    "embodied_geonet": [
+      {
+        "seed": 100,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 1.0,
+        "limb_ab_localization_acc": 0.875,
+        "regional_profile_match_acc": 0.91667,
+        "spearman_rho": 0.76538,
+        "spearman_p": 0.0,
+        "damage_roc_auc": 0.81538,
+        "damage_roc_auc_10": 0.88889,
+        "damage_roc_auc_rel": 0.85273,
+        "n_cuts_drop_gt25": 10,
+        "bisected_accC": 0.2,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.8,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0096,
+            0.0,
+            0.0544
+          ],
+          [
+            0.0192,
+            0.0,
+            0.2976
+          ],
+          [
+            0.1376,
+            0.0,
+            0.3392
+          ],
+          [
+            0.0512,
+            0.0,
+            0.632
+          ],
+          [
+            0.0,
+            0.0,
+            0.72
+          ],
+          [
+            0.0,
+            0.0,
+            0.6016
+          ],
+          [
+            0.0,
+            0.0,
+            0.7136
+          ],
+          [
+            0.0,
+            0.0,
+            0.7872
+          ],
+          [
+            0.0,
+            0.0592,
+            0.6096
+          ],
+          [
+            0.0,
+            0.248,
+            0.408
+          ],
+          [
+            0.0,
+            0.056,
+            0.352
+          ],
+          [
+            0.0,
+            0.0864,
+            0.0928
+          ]
+        ]
+      },
+      {
+        "seed": 101,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 0.91667,
+        "limb_ab_localization_acc": 1.0,
+        "regional_profile_match_acc": 1.0,
+        "spearman_rho": 0.76808,
+        "spearman_p": 0.0,
+        "damage_roc_auc": 0.85273,
+        "damage_roc_auc_10": 0.925,
+        "damage_roc_auc_rel": 0.85273,
+        "n_cuts_drop_gt25": 11,
+        "bisected_accC": 0.2,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.8,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.1312,
+            0.0,
+            0.0512
+          ],
+          [
+            0.136,
+            0.0,
+            0.2576
+          ],
+          [
+            0.2976,
+            0.0,
+            0.2896
+          ],
+          [
+            0.112,
+            0.0,
+            0.6112
+          ],
+          [
+            0.0,
+            0.0,
+            0.7392
+          ],
+          [
+            0.0,
+            0.0,
+            0.5888
+          ],
+          [
+            0.0,
+            0.0,
+            0.7504
+          ],
+          [
+            0.0,
+            0.0,
+            0.8304
+          ],
+          [
+            0.0,
+            0.0608,
+            0.6144
+          ],
+          [
+            0.0,
+            0.1904,
+            0.424
+          ],
+          [
+            0.0,
+            0.0992,
+            0.4256
+          ],
+          [
+            0.0,
+            0.0768,
+            0.1104
+          ]
+        ]
+      },
+      {
+        "seed": 102,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 1.0,
+        "limb_ab_localization_acc": 0.75,
+        "regional_profile_match_acc": 0.83333,
+        "spearman_rho": 0.77024,
+        "spearman_p": 0.0,
+        "damage_roc_auc": 0.81538,
+        "damage_roc_auc_10": 0.88889,
+        "damage_roc_auc_rel": 0.81538,
+        "n_cuts_drop_gt25": 10,
+        "bisected_accC": 0.2,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.8,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0048,
+            0.0,
+            0.0352
+          ],
+          [
+            0.0128,
+            0.0,
+            0.2816
+          ],
+          [
+            0.1296,
+            0.0,
+            0.2624
+          ],
+          [
+            0.0224,
+            0.0,
+            0.5968
+          ],
+          [
+            0.0,
+            0.0,
+            0.7168
+          ],
+          [
+            0.0,
+            0.0,
+            0.552
+          ],
+          [
+            0.0,
+            0.0,
+            0.7296
+          ],
+          [
+            0.0,
+            0.0,
+            0.8016
+          ],
+          [
+            0.0,
+            0.0432,
+            0.6864
+          ],
+          [
+            0.0,
+            0.104,
+            0.312
+          ],
+          [
+            0.0,
+            0.064,
+            0.3184
+          ],
+          [
+            0.0,
+            0.0096,
+            0.0256
+          ]
+        ]
+      },
+      {
+        "seed": 103,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 1.0,
+        "limb_ab_localization_acc": 0.875,
+        "regional_profile_match_acc": 0.91667,
+        "spearman_rho": 0.74778,
+        "spearman_p": 0.0,
+        "damage_roc_auc": 0.74107,
+        "damage_roc_auc_10": 0.85273,
+        "damage_roc_auc_rel": 0.81538,
+        "n_cuts_drop_gt25": 8,
+        "bisected_accC": 0.2,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.8,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0144
+          ],
+          [
+            0.0224,
+            0.0,
+            0.2256
+          ],
+          [
+            0.0672,
+            0.0,
+            0.2368
+          ],
+          [
+            0.0752,
+            0.0,
+            0.584
+          ],
+          [
+            0.0,
+            0.0,
+            0.76
+          ],
+          [
+            0.0,
+            0.0,
+            0.5808
+          ],
+          [
+            0.0,
+            0.0,
+            0.7248
+          ],
+          [
+            0.0,
+            0.0,
+            0.7776
+          ],
+          [
+            0.0,
+            0.0352,
+            0.6544
+          ],
+          [
+            0.0,
+            0.1088,
+            0.264
+          ],
+          [
+            0.0,
+            0.032,
+            0.2656
+          ],
+          [
+            0.0,
+            0.016,
+            0.0368
+          ]
+        ]
+      },
+      {
+        "seed": 104,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 0.81818,
+        "limb_ab_localization_acc": 1.0,
+        "regional_profile_match_acc": 1.0,
+        "spearman_rho": 0.7574,
+        "spearman_p": 0.0,
+        "damage_roc_auc": 0.88889,
+        "damage_roc_auc_10": 0.9026,
+        "damage_roc_auc_rel": 0.88889,
+        "n_cuts_drop_gt25": 12,
+        "bisected_accC": 0.2,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.8,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.1248,
+            0.0,
+            0.0672
+          ],
+          [
+            0.1008,
+            0.0,
+            0.2512
+          ],
+          [
+            0.3408,
+            0.0,
+            0.2656
+          ],
+          [
+            0.0896,
+            0.0,
+            0.6
+          ],
+          [
+            0.0,
+            0.0,
+            0.72
+          ],
+          [
+            0.0,
+            0.0,
+            0.6688
+          ],
+          [
+            0.0,
+            0.0,
+            0.7296
+          ],
+          [
+            0.0,
+            0.0,
+            0.7856
+          ],
+          [
+            0.0,
+            0.0896,
+            0.552
+          ],
+          [
+            0.0,
+            0.2656,
+            0.3024
+          ],
+          [
+            0.0,
+            0.0624,
+            0.2736
+          ],
+          [
+            0.0,
+            0.0976,
+            0.0816
+          ]
+        ]
+      },
+      {
+        "seed": 105,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 1.0,
+        "limb_ab_localization_acc": 1.0,
+        "regional_profile_match_acc": 1.0,
+        "spearman_rho": 0.76147,
+        "spearman_p": 0.0,
+        "damage_roc_auc": 0.74107,
+        "damage_roc_auc_10": 0.88889,
+        "damage_roc_auc_rel": 0.85273,
+        "n_cuts_drop_gt25": 8,
+        "bisected_accC": 0.2,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.8,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0544,
+            0.0,
+            0.0224
+          ],
+          [
+            0.064,
+            0.0,
+            0.224
+          ],
+          [
+            0.2176,
+            0.0,
+            0.1968
+          ],
+          [
+            0.0576,
+            0.0,
+            0.5696
+          ],
+          [
+            0.0,
+            0.0,
+            0.7056
+          ],
+          [
+            0.0,
+            0.0,
+            0.592
+          ],
+          [
+            0.0,
+            0.0,
+            0.7136
+          ],
+          [
+            0.0,
+            0.0,
+            0.7728
+          ],
+          [
+            0.0,
+            0.0432,
+            0.6288
+          ],
+          [
+            0.0,
+            0.1664,
+            0.3376
+          ],
+          [
+            0.0,
+            0.0112,
+            0.3136
+          ],
+          [
+            0.0,
+            0.016,
+            0.072
+          ]
+        ]
+      },
+      {
+        "seed": 106,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 1.0,
+        "limb_ab_localization_acc": 0.75,
+        "regional_profile_match_acc": 0.83333,
+        "spearman_rho": 0.73018,
+        "spearman_p": 0.0,
+        "damage_roc_auc": 0.81538,
+        "damage_roc_auc_10": 0.85417,
+        "damage_roc_auc_rel": 0.81538,
+        "n_cuts_drop_gt25": 10,
+        "bisected_accC": 0.2,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.8,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0144,
+            0.0,
+            0.1264
+          ],
+          [
+            0.0048,
+            0.0,
+            0.272
+          ],
+          [
+            0.0624,
+            0.0,
+            0.3264
+          ],
+          [
+            0.0,
+            0.0,
+            0.6304
+          ],
+          [
+            0.0,
+            0.0,
+            0.7488
+          ],
+          [
+            0.0,
+            0.0,
+            0.5984
+          ],
+          [
+            0.0,
+            0.0,
+            0.736
+          ],
+          [
+            0.0,
+            0.0,
+            0.7968
+          ],
+          [
+            0.0,
+            0.0144,
+            0.7104
+          ],
+          [
+            0.0,
+            0.1504,
+            0.3568
+          ],
+          [
+            0.0,
+            0.0256,
+            0.3072
+          ],
+          [
+            0.0,
+            0.0352,
+            0.0624
+          ]
+        ]
+      },
+      {
+        "seed": 107,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 1.0,
+        "limb_ab_localization_acc": 0.875,
+        "regional_profile_match_acc": 0.91667,
+        "spearman_rho": 0.7383,
+        "spearman_p": 0.0,
+        "damage_roc_auc": 0.71182,
+        "damage_roc_auc_10": 0.85273,
+        "damage_roc_auc_rel": 0.74107,
+        "n_cuts_drop_gt25": 7,
+        "bisected_accC": 0.2,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.8,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0736,
+            0.0,
+            0.0336
+          ],
+          [
+            0.0816,
+            0.0,
+            0.2352
+          ],
+          [
+            0.168,
+            0.0,
+            0.28
+          ],
+          [
+            0.0656,
+            0.0,
+            0.608
+          ],
+          [
+            0.0,
+            0.0,
+            0.7856
+          ],
+          [
+            0.0,
+            0.0,
+            0.6864
+          ],
+          [
+            0.0,
+            0.0,
+            0.7744
+          ],
+          [
+            0.0,
+            0.0,
+            0.7904
+          ],
+          [
+            0.0,
+            0.0224,
+            0.568
+          ],
+          [
+            0.0,
+            0.0736,
+            0.1856
+          ],
+          [
+            0.0,
+            0.0112,
+            0.1648
+          ],
+          [
+            0.0,
+            0.0,
+            0.0144
+          ]
+        ]
+      },
+      {
+        "seed": 108,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 1.0,
+        "limb_ab_localization_acc": 0.875,
+        "regional_profile_match_acc": 0.91667,
+        "spearman_rho": 0.76066,
+        "spearman_p": 0.0,
+        "damage_roc_auc": 0.85273,
+        "damage_roc_auc_10": 0.8961,
+        "damage_roc_auc_rel": 0.85417,
+        "n_cuts_drop_gt25": 11,
+        "bisected_accC": 0.2,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.8,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0832,
+            0.0,
+            0.2016
+          ],
+          [
+            0.0672,
+            0.0,
+            0.3296
+          ],
+          [
+            0.2688,
+            0.0,
+            0.3664
+          ],
+          [
+            0.0064,
+            0.0,
+            0.6864
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.4848
+          ],
+          [
+            0.0,
+            0.0,
+            0.776
+          ],
+          [
+            0.0,
+            0.0,
+            0.7952
+          ],
+          [
+            0.0,
+            0.0176,
+            0.6048
+          ],
+          [
+            0.0,
+            0.1296,
+            0.3376
+          ],
+          [
+            0.0,
+            0.0432,
+            0.2816
+          ],
+          [
+            0.0,
+            0.0496,
+            0.104
+          ]
+        ]
+      },
+      {
+        "seed": 109,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 1.0,
+        "limb_ab_localization_acc": 0.75,
+        "regional_profile_match_acc": 0.83333,
+        "spearman_rho": 0.77132,
+        "spearman_p": 0.0,
+        "damage_roc_auc": 0.74107,
+        "damage_roc_auc_10": 0.81538,
+        "damage_roc_auc_rel": 0.79218,
+        "n_cuts_drop_gt25": 8,
+        "bisected_accC": 0.2,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.8,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0144,
+            0.0,
+            0.0608
+          ],
+          [
+            0.0304,
+            0.0,
+            0.2512
+          ],
+          [
+            0.0752,
+            0.0,
+            0.2752
+          ],
+          [
+            0.0096,
+            0.0,
+            0.4896
+          ],
+          [
+            0.0,
+            0.0,
+            0.6352
+          ],
+          [
+            0.0,
+            0.0,
+            0.4032
+          ],
+          [
+            0.0,
+            0.0,
+            0.7136
+          ],
+          [
+            0.0,
+            0.0,
+            0.7456
+          ],
+          [
+            0.0,
+            0.0448,
+            0.584
+          ],
+          [
+            0.0,
+            0.0896,
+            0.1952
+          ],
+          [
+            0.0,
+            0.0256,
+            0.1408
+          ],
+          [
+            0.0,
+            0.0032,
+            0.0128
+          ]
+        ]
+      }
+    ],
+    "unlinked_dense": [
+      {
+        "seed": 100,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 0.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.0,
+        "spearman_rho": 0.14324,
+        "spearman_p": 0.40461,
+        "damage_roc_auc": null,
+        "damage_roc_auc_10": null,
+        "damage_roc_auc_rel": 0.59559,
+        "n_cuts_drop_gt25": 0,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0032
+          ],
+          [
+            0.0,
+            0.0,
+            0.0016
+          ],
+          [
+            0.0,
+            0.0,
+            0.0016
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0416
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0128
+          ]
+        ]
+      },
+      {
+        "seed": 101,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 0.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.0,
+        "spearman_rho": 0.17198,
+        "spearman_p": 0.315872,
+        "damage_roc_auc": null,
+        "damage_roc_auc_10": null,
+        "damage_roc_auc_rel": 0.64286,
+        "n_cuts_drop_gt25": 0,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0048
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0016
+          ],
+          [
+            0.0,
+            0.0,
+            0.0032
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.016
+          ]
+        ]
+      },
+      {
+        "seed": 102,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 0.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.0,
+        "spearman_rho": 0.17709,
+        "spearman_p": 0.301482,
+        "damage_roc_auc": null,
+        "damage_roc_auc_10": null,
+        "damage_roc_auc_rel": 0.65161,
+        "n_cuts_drop_gt25": 0,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0144
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.016
+          ],
+          [
+            0.0,
+            0.0,
+            0.008
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0096
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.008
+          ]
+        ]
+      },
+      {
+        "seed": 103,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 0.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.0,
+        "spearman_rho": 0.11501,
+        "spearman_p": 0.504175,
+        "damage_roc_auc": null,
+        "damage_roc_auc_10": null,
+        "damage_roc_auc_rel": 0.5,
+        "n_cuts_drop_gt25": 0,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0032
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0208
+          ],
+          [
+            0.0,
+            0.0,
+            0.0048
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "seed": 104,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 0.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.0,
+        "spearman_rho": 0.16188,
+        "spearman_p": 0.345554,
+        "damage_roc_auc": null,
+        "damage_roc_auc_10": null,
+        "damage_roc_auc_rel": 0.5,
+        "n_cuts_drop_gt25": 0,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0128
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0016
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0016
+          ],
+          [
+            0.0,
+            0.0,
+            0.0752
+          ],
+          [
+            0.0,
+            0.0,
+            0.0064
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "seed": 105,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 1.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.16667,
+        "spearman_rho": 0.35015,
+        "spearman_p": 0.036301,
+        "damage_roc_auc": null,
+        "damage_roc_auc_10": 0.52206,
+        "damage_roc_auc_rel": 0.68687,
+        "n_cuts_drop_gt25": 0,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0112
+          ],
+          [
+            0.0,
+            0.0,
+            0.0464
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.1456
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.1312
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0016
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0032
+          ]
+        ]
+      },
+      {
+        "seed": 106,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 1.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.08333,
+        "spearman_rho": 0.16946,
+        "spearman_p": 0.323137,
+        "damage_roc_auc": null,
+        "damage_roc_auc_10": 0.5,
+        "damage_roc_auc_rel": 0.5,
+        "n_cuts_drop_gt25": 0,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0096
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0192
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0496
+          ],
+          [
+            0.0,
+            0.0,
+            0.1536
+          ],
+          [
+            0.0,
+            0.0,
+            0.048
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "seed": 107,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 0.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.0,
+        "spearman_rho": 0.0,
+        "spearman_p": 1.0,
+        "damage_roc_auc": null,
+        "damage_roc_auc_10": null,
+        "damage_roc_auc_rel": 0.5,
+        "n_cuts_drop_gt25": 0,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "seed": 108,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 0.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.0,
+        "spearman_rho": 0.34534,
+        "spearman_p": 0.039125,
+        "damage_roc_auc": null,
+        "damage_roc_auc_10": null,
+        "damage_roc_auc_rel": 0.76471,
+        "n_cuts_drop_gt25": 0,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0384
+          ],
+          [
+            0.0,
+            0.0,
+            0.0064
+          ],
+          [
+            0.0,
+            0.0,
+            0.0032
+          ],
+          [
+            0.0,
+            0.0,
+            0.0368
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.008
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "seed": 109,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 0.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.0,
+        "spearman_rho": 0.28099,
+        "spearman_p": 0.096902,
+        "damage_roc_auc": null,
+        "damage_roc_auc_10": null,
+        "damage_roc_auc_rel": 0.87143,
+        "n_cuts_drop_gt25": 0,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0048
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0176
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "unlinked_lowrank_relu": [
+      {
+        "seed": 100,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 1.0,
+        "limb_ab_localization_acc": 0.375,
+        "regional_profile_match_acc": 0.16667,
+        "spearman_rho": 0.35695,
+        "spearman_p": 0.032591,
+        "damage_roc_auc": 0.76042,
+        "damage_roc_auc_10": 0.60836,
+        "damage_roc_auc_rel": 0.74026,
+        "n_cuts_drop_gt25": 12,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.2128,
+            0.0,
+            0.6064
+          ],
+          [
+            0.1552,
+            0.168,
+            0.4928
+          ],
+          [
+            0.0,
+            0.3392,
+            0.5584
+          ],
+          [
+            0.1552,
+            0.168,
+            0.4928
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.3568,
+            0.6576
+          ],
+          [
+            0.0,
+            0.3568,
+            0.6576
+          ],
+          [
+            0.104,
+            0.2352,
+            0.5152
+          ]
+        ]
+      },
+      {
+        "seed": 101,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 0.625,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.25,
+        "spearman_rho": -0.06055,
+        "spearman_p": 0.72572,
+        "damage_roc_auc": 0.46875,
+        "damage_roc_auc_10": 0.48846,
+        "damage_roc_auc_rel": 0.43416,
+        "n_cuts_drop_gt25": 8,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.8,
+            0.6544
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.568
+          ],
+          [
+            0.208,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.104
+          ],
+          [
+            0.0,
+            0.0,
+            0.3856
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.6368,
+            0.0,
+            0.5424
+          ]
+        ]
+      },
+      {
+        "seed": 102,
+        "intact_acc": [
+          1.0,
+          1.0,
+          0.2
+        ],
+        "min_intact_acc": 0.2,
+        "solved": false,
+        "top1_lesion_pred_acc": 0.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.0,
+        "spearman_rho": 0.0,
+        "spearman_p": 1.0,
+        "damage_roc_auc": null,
+        "damage_roc_auc_10": null,
+        "damage_roc_auc_rel": 0.5,
+        "n_cuts_drop_gt25": 0,
+        "bisected_accC": 0.2,
+        "reattached_accC": 0.2,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "seed": 103,
+        "intact_acc": [
+          1.0,
+          1.0,
+          0.2
+        ],
+        "min_intact_acc": 0.2,
+        "solved": false,
+        "top1_lesion_pred_acc": 0.0,
+        "limb_ab_localization_acc": 0.25,
+        "regional_profile_match_acc": 0.16667,
+        "spearman_rho": 0.08091,
+        "spearman_p": 0.638985,
+        "damage_roc_auc": 0.57422,
+        "damage_roc_auc_10": 0.57422,
+        "damage_roc_auc_rel": 0.57422,
+        "n_cuts_drop_gt25": 4,
+        "bisected_accC": 0.2,
+        "reattached_accC": 0.2,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.8,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "seed": 104,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 0.71429,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.08333,
+        "spearman_rho": 0.09704,
+        "spearman_p": 0.57343,
+        "damage_roc_auc": 0.56897,
+        "damage_roc_auc_10": 0.56897,
+        "damage_roc_auc_rel": 0.56897,
+        "n_cuts_drop_gt25": 7,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.8,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.7968
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ]
+        ]
+      },
+      {
+        "seed": 105,
+        "intact_acc": [
+          1.0,
+          1.0,
+          0.2
+        ],
+        "min_intact_acc": 0.2,
+        "solved": false,
+        "top1_lesion_pred_acc": 0.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.0,
+        "spearman_rho": 0.0,
+        "spearman_p": 1.0,
+        "damage_roc_auc": null,
+        "damage_roc_auc_10": null,
+        "damage_roc_auc_rel": 0.5,
+        "n_cuts_drop_gt25": 0,
+        "bisected_accC": 0.2,
+        "reattached_accC": 0.2,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "seed": 106,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 1.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.0,
+        "spearman_rho": 0.26453,
+        "spearman_p": 0.118983,
+        "damage_roc_auc": 0.8125,
+        "damage_roc_auc_10": 0.8125,
+        "damage_roc_auc_rel": 0.8125,
+        "n_cuts_drop_gt25": 4,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.5776
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0016,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0016,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ]
+        ]
+      },
+      {
+        "seed": 107,
+        "intact_acc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min_intact_acc": 1.0,
+        "solved": true,
+        "top1_lesion_pred_acc": 1.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.08333,
+        "spearman_rho": 0.18236,
+        "spearman_p": 0.287109,
+        "damage_roc_auc": 0.6214,
+        "damage_roc_auc_10": 0.6214,
+        "damage_roc_auc_rel": 0.6214,
+        "n_cuts_drop_gt25": 9,
+        "bisected_accC": 1.0,
+        "reattached_accC": 1.0,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ]
+        ]
+      },
+      {
+        "seed": 108,
+        "intact_acc": [
+          1.0,
+          1.0,
+          0.2
+        ],
+        "min_intact_acc": 0.2,
+        "solved": false,
+        "top1_lesion_pred_acc": 0.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.0,
+        "spearman_rho": -0.35057,
+        "spearman_p": 0.036064,
+        "damage_roc_auc": 0.05882,
+        "damage_roc_auc_10": 0.05882,
+        "damage_roc_auc_rel": 0.05882,
+        "n_cuts_drop_gt25": 2,
+        "bisected_accC": 0.2,
+        "reattached_accC": 0.2,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.8,
+            0.0
+          ],
+          [
+            0.0,
+            0.8,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "seed": 109,
+        "intact_acc": [
+          1.0,
+          1.0,
+          0.2
+        ],
+        "min_intact_acc": 0.2,
+        "solved": false,
+        "top1_lesion_pred_acc": 0.0,
+        "limb_ab_localization_acc": 0.0,
+        "regional_profile_match_acc": 0.0,
+        "spearman_rho": -0.35057,
+        "spearman_p": 0.036064,
+        "damage_roc_auc": null,
+        "damage_roc_auc_10": 0.05882,
+        "damage_roc_auc_rel": 0.05882,
+        "n_cuts_drop_gt25": 0,
+        "bisected_accC": 0.2,
+        "reattached_accC": 0.2,
+        "healing_recovery_gain_C": 0.0,
+        "bisected_accAB": 1.0,
+        "per_cut_drops": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.12,
+            0.0,
+            0.0
+          ],
+          [
+            0.12,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ]
+  }
+}

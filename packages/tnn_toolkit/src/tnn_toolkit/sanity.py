@@ -1,6 +1,7 @@
-"""Automatic 3-Gate Empirical Sanity Checks (TNN Monograph v8, Part XIX & Exp 86).
+"""Automatic 5-Gate Empirical Sanity Checks & Pre-Registration Evaluators (TNN Monograph v10).
 
-Implements the three mandatory sanity gates enforced in TNN Monograph Version 8:
+Implements the five mandatory empirical sanity gates enforced in TNN Monograph Version 10
+(Parts XIX-XXII, Experiments 82-112):
   1. Gate 1 (``check_input_blind_margin``): Verifies that predictions beat input-blind
      trivial baselines (uniform chance, majority class, training mean, or periodic
      bucketed historical mean such as Day-of-Week x Time-of-Day) and explicitly
@@ -10,6 +11,15 @@ Implements the three mandatory sanity gates enforced in TNN Monograph Version 8:
      reproduce the unmodified intact forward pass within ``atol``.
   3. Gate 3 (``check_control_solvability``): Verifies that negative or static controls
      solve the task without artificial handicaps before attributing gains to morphology.
+  4. Gate 4 (``check_perturbation_symmetry``): Verifies that all compared architectures
+     receive symmetric task-necessary observations and that faults/perturbations act on a
+     shared physical state rather than an asymmetric auxiliary bus (Exp 100B, 102A, 106, 111).
+  5. Gate 5 (``PlacedPriorLedger``, ``check_storage_prior_symmetry``): Verifies symmetric
+     per-task cartridge storage & Task-ID rules, exact quantized/FP16/FP32 byte accounting,
+     and explicit disclosure of human-placed 3D coordinate priors vs. geometric steric-repulsion
+     inductive bias (forbidding bare ``"0 B prior"``; Exp 100A, 101, 105B, 110, 112).
+  6. Pre-Registration (``evaluate_preregistered_criterion``): Evaluates locked ``>= k/n``
+     seed threshold criteria without post-hoc threshold adjustment (Exp 109-112).
 """
 from __future__ import annotations
 
@@ -393,3 +403,334 @@ def check_control_solvability(
         per_seed_acc=[round(float(v), 6) for v in arr.tolist()],
         per_seed_solved=[bool(v) for v in solved_mask.tolist()],
     )
+
+
+DEFAULT_ZERO_PRIOR_DISCLOSURE: str = (
+    "0 B placed coordinate prior (with geometric steric-repulsion inductive bias)"
+)
+
+
+@dataclass
+class PerturbationSymmetryReport(SerializableReport):
+    """Structured report returned by ``check_perturbation_symmetry`` (Gate 4)."""
+
+    passed: bool
+    require_equal_info: bool
+    require_shared_perturbation: bool
+    models_spec: dict[str, dict[str, Any]]
+    violations: list[str]
+
+
+def check_perturbation_symmetry(
+    models_spec: dict[str, dict[str, Any]],
+    require_equal_info: bool = True,
+    require_shared_perturbation: bool = True,
+    raise_on_fail: bool = False,
+) -> PerturbationSymmetryReport:
+    """Verify Gate 4: information and perturbation symmetry across compared models.
+
+    Prevents asymmetric evaluation traps such as denying task-necessary body posture
+    observations to a coordinate-free control or injecting faults only into an auxiliary
+    bus present in one model (Monograph v10, Part XXI-XXII: Exp 100B, 102A, 106, 111).
+
+    Each entry ``models_spec[model_name]`` should specify:
+      - ``has_task_observation`` (bool): whether the model receives the task-required state.
+      - ``perturbed_target`` (str): ``"shared_physical_state"`` or ``"none"`` (auxiliary-only
+        targets such as ``"auxiliary_bus"`` fail Gate 4 when ``require_shared_perturbation=True``).
+
+    Args:
+        models_spec: Mapping from model name to observation/perturbation metadata dictionary.
+        require_equal_info: If ``True``, require every compared model to have ``has_task_observation=True``.
+        require_shared_perturbation: If ``True``, require all models to share an identical perturbation
+            target in ``{"shared_physical_state", "none"}``.
+        raise_on_fail: If ``True``, raise ``AssertionError`` when any Gate 4 violation is detected.
+
+    Returns:
+        ``PerturbationSymmetryReport`` with pass status and explicit violation list.
+    """
+    if not models_spec:
+        raise ValueError("models_spec must contain at least one model entry.")
+
+    normalized: dict[str, dict[str, Any]] = {str(k): dict(v) for k, v in models_spec.items()}
+    violations: list[str] = []
+
+    if require_equal_info:
+        obs_flags = {k: bool(v.get("has_task_observation", False)) for k, v in normalized.items()}
+        if not all(obs_flags.values()):
+            violations.append(f"Asymmetric task observation access: {obs_flags}")
+
+    if require_shared_perturbation:
+        pert_targets = {k: str(v.get("perturbed_target", "unspecified")) for k, v in normalized.items()}
+        non_shared = {
+            k: t for k, t in pert_targets.items() if t not in ("shared_physical_state", "none")
+        }
+        if non_shared:
+            violations.append(f"Non-shared / auxiliary-only perturbation target: {non_shared}")
+        if len(set(pert_targets.values())) > 1:
+            violations.append(f"Mismatched perturbation targets across models: {pert_targets}")
+
+    passed = len(violations) == 0
+    if raise_on_fail and not passed:
+        raise AssertionError(f"Gate 4 perturbation symmetry failed: {violations}")
+
+    return PerturbationSymmetryReport(
+        passed=passed,
+        require_equal_info=bool(require_equal_info),
+        require_shared_perturbation=bool(require_shared_perturbation),
+        models_spec=normalized,
+        violations=violations,
+    )
+
+
+@dataclass
+class PlacedPriorLedger(SerializableReport):
+    """Explicit byte-accounting ledger for per-task cartridges and human-placed coordinate priors (Gate 5).
+
+    Enforces Monograph v10 terminological discipline: zero human-placed coordinates must be
+    disclosed with their geometric inductive bias (e.g.
+    ``"0 B placed coordinate prior (with geometric steric-repulsion inductive bias)"``),
+    never as a bare ``"0 B prior"``.
+    """
+
+    method_name: str
+    allows_per_task_cartridge: bool = True
+    task_id_mode: str = "task_id_known"
+    bytes_per_task_quantized: int | None = None
+    bytes_per_task_fp16: int = 0
+    bytes_per_task_fp32: int = 0
+    placed_prior_bytes: int = 0
+    inductive_bias: str = DEFAULT_ZERO_PRIOR_DISCLOSURE
+    reference_only: bool = False
+
+    def __post_init__(self) -> None:
+        if self.inductive_bias.strip().lower() == "0 b prior":
+            raise ValueError(
+                "Bare '0 B prior' is prohibited by Gate 5; use "
+                f"{DEFAULT_ZERO_PRIOR_DISCLOSURE!r} or specify the exact inductive bias."
+            )
+
+    @classmethod
+    def from_counts(
+        cls,
+        method_name: str,
+        n_cartridge_floats: int,
+        quantized_bytes: int | None = None,
+        n_placed_coords_3d: int = 0,
+        inductive_bias: str | None = None,
+        allows_per_task_cartridge: bool = True,
+        task_id_mode: str = "task_id_known",
+        reference_only: bool = False,
+    ) -> PlacedPriorLedger:
+        """Construct a Gate-5 ledger entry from parameter and placed-3D-coordinate counts.
+
+        Args:
+            method_name: Identifier for the compared adaptation/continual method.
+            n_cartridge_floats: Number of per-task scalar parameters before quantization.
+            quantized_bytes: Optional exact serialized byte count (including scale/min headers).
+            n_placed_coords_3d: Count of human-placed 3D coordinates (each ``3 * 4 = 12`` FP32 bytes).
+            inductive_bias: Explicit inductive bias / placed-prior disclosure string.
+            allows_per_task_cartridge: Whether separate per-task state is retained rather than overwritten.
+            task_id_mode: Task-ID regime (e.g., ``"task_id_known"`` or ``"task_id_free"``).
+            reference_only: If ``True``, marks an upper/lower reference bound exempt from primary parity.
+
+        Returns:
+            ``PlacedPriorLedger`` instance ready for ``check_storage_prior_symmetry``.
+        """
+        n_f = int(n_cartridge_floats)
+        placed_b = 12 * int(n_placed_coords_3d)
+        if inductive_bias is None:
+            bias_str = (
+                DEFAULT_ZERO_PRIOR_DISCLOSURE
+                if placed_b == 0
+                else f"{placed_b} B human-placed 3D coordinate prior ({int(n_placed_coords_3d)} x 3 FP32)"
+            )
+        else:
+            bias_str = str(inductive_bias)
+        return cls(
+            method_name=str(method_name),
+            allows_per_task_cartridge=bool(allows_per_task_cartridge),
+            task_id_mode=str(task_id_mode),
+            bytes_per_task_quantized=int(quantized_bytes) if quantized_bytes is not None else None,
+            bytes_per_task_fp16=2 * n_f,
+            bytes_per_task_fp32=4 * n_f,
+            placed_prior_bytes=placed_b,
+            inductive_bias=bias_str,
+            reference_only=bool(reference_only),
+        )
+
+
+@dataclass
+class StoragePriorSymmetryReport(SerializableReport):
+    """Structured report returned by ``check_storage_prior_symmetry`` (Gate 5)."""
+
+    passed: bool
+    require_symmetric_cartridge_storage: bool
+    require_placed_prior_disclosed: bool
+    methods_spec: dict[str, dict[str, Any]]
+    violations: list[str]
+
+
+def check_storage_prior_symmetry(
+    methods_spec: dict[str, PlacedPriorLedger | dict[str, Any]],
+    require_symmetric_cartridge_storage: bool = True,
+    require_placed_prior_disclosed: bool = True,
+    raise_on_fail: bool = False,
+) -> StoragePriorSymmetryReport:
+    """Verify Gate 5: storage, Task-ID, and structural-prior accounting symmetry.
+
+    Ensures fair continual/modular comparisons (Monograph v10, Exp 100A, 101, 105B, 110, 112):
+      1. Primary methods share symmetric ``allows_per_task_cartridge`` and ``task_id_mode`` rules
+         (preventing overwrite-only baselines against per-task cartridges) and log exact
+         ``bytes_per_task_fp16`` and ``bytes_per_task_fp32``.
+      2. Every method discloses ``placed_prior_bytes`` (or ``placed_structural_prior_bytes``)
+         and never uses an undisclosed bare ``"0 B prior"`` label.
+
+    Args:
+        methods_spec: Mapping from method name to a ``PlacedPriorLedger`` or metadata dict.
+        require_symmetric_cartridge_storage: Enforce symmetric per-task storage & Task-ID rules.
+        require_placed_prior_disclosed: Enforce explicit human-placed coordinate byte disclosure.
+        raise_on_fail: If ``True``, raise ``AssertionError`` when any Gate 5 violation is found.
+
+    Returns:
+        ``StoragePriorSymmetryReport`` with normalized ledger specs and violations.
+    """
+    if not methods_spec:
+        raise ValueError("methods_spec must contain at least one method entry.")
+
+    normalized: dict[str, dict[str, Any]] = {}
+    for k, v in methods_spec.items():
+        if isinstance(v, PlacedPriorLedger):
+            d = v.to_dict()
+        else:
+            d = dict(v)
+        normalized[str(k)] = d
+
+    violations: list[str] = []
+    if require_symmetric_cartridge_storage:
+        primary = {k: v for k, v in normalized.items() if not bool(v.get("reference_only", False))}
+        store_flags = {k: bool(v.get("allows_per_task_cartridge", False)) for k, v in primary.items()}
+        tid_modes = {k: str(v.get("task_id_mode", "unspecified")) for k, v in primary.items()}
+        if len(set(store_flags.values())) > 1:
+            violations.append(f"Asymmetric per-task cartridge storage among primary methods: {store_flags}")
+        if len(set(tid_modes.values())) > 1:
+            violations.append(f"Asymmetric Task-ID availability among primary methods: {tid_modes}")
+        for k, v in primary.items():
+            if "bytes_per_task_fp16" not in v or "bytes_per_task_fp32" not in v:
+                violations.append(f"Missing FP16/FP32 bytes_per_task accounting for {k}")
+
+    if require_placed_prior_disclosed:
+        for k, v in normalized.items():
+            has_prior_key = ("placed_prior_bytes" in v) or ("placed_structural_prior_bytes" in v)
+            if not has_prior_key:
+                violations.append(f"Missing placed_prior_bytes disclosure for {k}")
+            bias_txt = str(v.get("inductive_bias", "")).strip().lower()
+            if bias_txt == "0 b prior":
+                violations.append(
+                    f"Method {k} uses bare '0 B prior'; disclose full inductive bias "
+                    f"({DEFAULT_ZERO_PRIOR_DISCLOSURE!r})."
+                )
+
+    passed = len(violations) == 0
+    if raise_on_fail and not passed:
+        raise AssertionError(f"Gate 5 storage/prior symmetry failed: {violations}")
+
+    return StoragePriorSymmetryReport(
+        passed=passed,
+        require_symmetric_cartridge_storage=bool(require_symmetric_cartridge_storage),
+        require_placed_prior_disclosed=bool(require_placed_prior_disclosed),
+        methods_spec=normalized,
+        violations=violations,
+    )
+
+
+@dataclass
+class PreRegisteredCriterionReport(SerializableReport):
+    """Structured report returned by ``evaluate_preregistered_criterion`` (Exp 109-112)."""
+
+    passed: bool
+    criterion_name: str
+    threshold: float
+    higher_is_better: bool
+    min_pass_count: int
+    n_seeds: int
+    n_passed: int
+    pass_fraction: float
+    mean_score: float
+    sd_score: float
+    per_seed_scores: list[float]
+    per_seed_passed: list[bool]
+
+
+def evaluate_preregistered_criterion(
+    seed_scores: Sequence[float] | torch.Tensor | np.ndarray,
+    threshold: float,
+    min_pass_count: int = 8,
+    higher_is_better: bool = True,
+    criterion_name: str = "",
+    raise_on_fail: bool = False,
+) -> PreRegisteredCriterionReport:
+    """Evaluate a locked pre-registered multi-seed pass criterion (e.g. ``>= 8/10`` seeds ``>= 0.95``).
+
+    Args:
+        seed_scores: Per-seed metric values.
+        threshold: Locked target threshold determined before running the experiment.
+        min_pass_count: Minimum number of seeds required to satisfy ``threshold`` (e.g., ``8`` of ``10``).
+        higher_is_better: If ``True``, a seed passes iff ``score >= threshold``; otherwise ``score <= threshold``.
+        criterion_name: Human-readable label for the pre-registered criterion.
+        raise_on_fail: If ``True``, raise ``AssertionError`` when ``n_passed < min_pass_count``.
+
+    Returns:
+        ``PreRegisteredCriterionReport`` with exact ``k/n`` pass counts and summary statistics.
+    """
+    arr = _to_numpy(seed_scores).astype(np.float64).reshape(-1)
+    if arr.size == 0:
+        raise ValueError("seed_scores must contain at least one seed score.")
+    if min_pass_count < 1 or min_pass_count > int(arr.size):
+        raise ValueError(f"min_pass_count={min_pass_count} must be in [1, {int(arr.size)}].")
+
+    thr = float(threshold)
+    seed_ok = (arr >= thr) if higher_is_better else (arr <= thr)
+    n_seeds = int(arr.size)
+    n_passed = int(seed_ok.sum())
+    pass_frac = n_passed / float(n_seeds)
+    mean_v = float(arr.mean())
+    sd_v = float(arr.std(ddof=1)) if n_seeds >= 2 else 0.0
+    passed = bool(n_passed >= int(min_pass_count))
+
+    if raise_on_fail and not passed:
+        raise AssertionError(
+            f"Pre-registered criterion {criterion_name!r} failed: {n_passed}/{n_seeds} < {min_pass_count}"
+        )
+
+    return PreRegisteredCriterionReport(
+        passed=passed,
+        criterion_name=str(criterion_name),
+        threshold=round(thr, 6),
+        higher_is_better=bool(higher_is_better),
+        min_pass_count=int(min_pass_count),
+        n_seeds=n_seeds,
+        n_passed=n_passed,
+        pass_fraction=round(pass_frac, 6),
+        mean_score=round(mean_v, 6),
+        sd_score=round(sd_v, 6),
+        per_seed_scores=[round(float(v), 6) for v in arr.tolist()],
+        per_seed_passed=[bool(v) for v in seed_ok.tolist()],
+    )
+
+
+__all__ = [
+    "DEFAULT_ZERO_PRIOR_DISCLOSURE",
+    "InputBlindReport",
+    "ZeroInterventionReport",
+    "ControlSolvabilityReport",
+    "PerturbationSymmetryReport",
+    "PlacedPriorLedger",
+    "StoragePriorSymmetryReport",
+    "PreRegisteredCriterionReport",
+    "check_input_blind_margin",
+    "check_zero_intervention_identity",
+    "check_control_solvability",
+    "check_perturbation_symmetry",
+    "check_storage_prior_symmetry",
+    "evaluate_preregistered_criterion",
+]

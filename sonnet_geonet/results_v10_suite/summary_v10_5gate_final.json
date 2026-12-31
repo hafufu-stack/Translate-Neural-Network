@@ -1,0 +1,234 @@
+{
+  "metadata": {
+    "suite": "TNN Version 10 Final 5-Gate Master Suite (Part XXI: Experiments 92-104 -- 100-Experiment Milestone)",
+    "offline": true,
+    "zero_nonfinite_verified": true,
+    "five_gate_sanity_verified": true,
+    "decompilation_accurate_definition": "3D geometry identifies circuit topology and input routing so querying only ~4% of the input domain (50/1,250 or 25+25+25 probes) recovers exact full-domain input-output behavior and counterfactual interventions."
+  },
+  "protected_assets_sha256": {
+    "all_match": true,
+    "files": {
+      "papers/Translate_Neural_Network_v8.tex": {
+        "expected": "274c675599e3fb0ce4aa05afa67c5ee09935d049b1608cd0a9a285f35d18ccce",
+        "actual": "274c675599e3fb0ce4aa05afa67c5ee09935d049b1608cd0a9a285f35d18ccce",
+        "match": true
+      },
+      "papers/Translate_Neural_Network_v8.pdf": {
+        "expected": "e3963b043216eb1bbebb6c519649ab058c419e9f125dfa21b6f81e95c7d99960",
+        "actual": "e3963b043216eb1bbebb6c519649ab058c419e9f125dfa21b6f81e95c7d99960",
+        "match": true
+      },
+      "papers/Translate_Neural_Network_v9.tex": {
+        "expected": "d16e20744cd172f0f9b2ce5479da20fd47b69fb4d508584738c553c6012ed978",
+        "actual": "d16e20744cd172f0f9b2ce5479da20fd47b69fb4d508584738c553c6012ed978",
+        "match": true
+      },
+      "papers/Translate_Neural_Network_v9.pdf": {
+        "expected": "19d76172367ceee4a1433b123d0c8d4efd669b727edd9c3802e2d3bc32703c75",
+        "actual": "19d76172367ceee4a1433b123d0c8d4efd669b727edd9c3802e2d3bc32703c75",
+        "match": true
+      },
+      "packages/tnn_toolkit/pyproject.toml": {
+        "expected": "66aa543c0e406339e9b5298510260a3e86f8c2cbd4067327d3d4fe8c9072c400",
+        "actual": "66aa543c0e406339e9b5298510260a3e86f8c2cbd4067327d3d4fe8c9072c400",
+        "match": true
+      }
+    }
+  },
+  "figures": {
+    "fig_v10_morphological_decompiler": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_morphological_decompiler.png",
+      "repo_png": "figures/fig_v10_morphological_decompiler.png"
+    },
+    "fig_v10_relu_lowrank_continual_and_critwin": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_relu_lowrank_continual_and_critwin.png",
+      "repo_png": "figures/fig_v10_relu_lowrank_continual_and_critwin.png"
+    },
+    "fig_v10_softbody_embodied_geonet": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_softbody_embodied_geonet.png",
+      "repo_png": "figures/fig_v10_softbody_embodied_geonet.png"
+    },
+    "fig_v10_switchboard_m8_ior_phasediagram": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_switchboard_m8_ior_phasediagram.png",
+      "repo_png": "figures/fig_v10_switchboard_m8_ior_phasediagram.png"
+    },
+    "fig_v10_priorityA_settlement": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_priorityA_settlement.png",
+      "repo_png": "figures/fig_v10_priorityA_settlement.png"
+    },
+    "fig_v10_roundtrip_recompiler": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_roundtrip_recompiler.png",
+      "repo_png": "figures/fig_v10_roundtrip_recompiler.png"
+    },
+    "fig_v10_geometric_lora": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_geometric_lora.png",
+      "repo_png": "figures/fig_v10_geometric_lora.png"
+    },
+    "fig_v10_gate45_and_self_separation": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_gate45_and_self_separation.png",
+      "suite_pdf": "sonnet_geonet/results_v10_suite/figures/fig_v10_gate45_and_self_separation.pdf",
+      "repo_png": "figures/fig_v10_gate45_and_self_separation.png",
+      "repo_pdf": "figures/fig_v10_gate45_and_self_separation.pdf"
+    },
+    "fig_v10_t1000_imperfect_healing": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_t1000_imperfect_healing.png",
+      "suite_pdf": "sonnet_geonet/results_v10_suite/figures/fig_v10_t1000_imperfect_healing.pdf",
+      "repo_png": "figures/fig_v10_t1000_imperfect_healing.png",
+      "repo_pdf": "figures/fig_v10_t1000_imperfect_healing.pdf"
+    },
+    "fig_v10_m8_bc_and_gpu_es": {
+      "suite_png": "sonnet_geonet/results_v10_suite/figures/fig_v10_m8_bc_and_gpu_es.png",
+      "suite_pdf": "sonnet_geonet/results_v10_suite/figures/fig_v10_m8_bc_and_gpu_es.pdf",
+      "repo_png": "figures/fig_v10_m8_bc_and_gpu_es.png",
+      "repo_pdf": "figures/fig_v10_m8_bc_and_gpu_es.pdf"
+    }
+  },
+  "five_gate_audit_matrix": [
+    {
+      "exp": "Exp 92A/B",
+      "topic": "Morphological Decompilation (4% Probes -> Full Recovery)",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS (wording refined per Sonnet #2)",
+      "G5": "PASS",
+      "companion_short_paper": true,
+      "summary": "3D geometry identifies topology & input routing so querying 4% of domain (50/1,250 probes) recovers 1,250/1,250 exact outputs (M1=0.960 [9/10], M2=1.000 [10/10], p<=0.0039) and static isolated 625-exact (GeoNet 0.752 vs Frozen 0.113, p=0.00195)."
+    },
+    {
+      "exp": "Exp 93A/B",
+      "topic": "FixedBox & SE(3) vs Native LowRank-ReLU (M=2..16)",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PARTIAL -> Superseded/Augmented by Exp 101 (Placed Delta = 12M B disclosed)",
+      "companion_short_paper": true,
+      "summary": "FixedBox GeoNet (0.627) beats native ReLU-Bilin (0.226) & ReLU-Cone (0.237, r=16: 0.277, p=0.00195) without spatial expansion; Expand Delta=5.0 holds 1.000 (12M B prior)."
+    },
+    {
+      "exp": "Exp 94A/B & 96C",
+      "topic": "Embodied Soft-Body (Pre-Gate 4 Auxiliary Bus Fault & Intact Re-Weld)",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "RE-JUDGED -> Replaced by Exp 100B & Exp 102A/B (94B pure-geometry lesion 0.875/0.917/rho=0.757 retains PASS)",
+      "G5": "PASS",
+      "companion_short_paper": false,
+      "summary": "94A unlinked 0.600 & 96C bus-only fault 1.000 were asymmetric by construction; 94B zero-weight lesion prediction (LimbAB=0.875, Region12=0.917, rho=0.757) stands cleanly."
+    },
+    {
+      "exp": "Exp 95",
+      "topic": "M=8, N=8 Hard 1-Port Switchboard (Gumbel-ST Boundary)",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS (Honest Optimizer Boundary -> Resolved in Exp 103)",
+      "companion_short_paper": true,
+      "summary": "M=4 breaks 0.600 (0.801/0.869); M=8 under Gumbel-ST stays <=0.595 (IOR 0.241-0.484), establishing the exact discrete-gradient barrier solved by Exp 103."
+    },
+    {
+      "exp": "Exp 96A/B",
+      "topic": "Continuous Delta Sweep, BlockOrtho-r3M O(M) vs O(1), & C2F Growth Cone",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS (96B blind-origin C2F = 0 B bridge prior; 96A Delta prior disclosed)",
+      "companion_short_paper": true,
+      "summary": "96B task-agnostic Coarse-to-Fine Growth Cone breaks the M=16 outer-ring horizon from blind origin: 0.520 (outer 0/6) -> 1.000 (10/10, outer 6/6, p=0.015625)."
+    },
+    {
+      "exp": "Exp 97A/B/C",
+      "topic": "Bidirectional Zero-Grad Recompiler & Automated 3-Fault Repair",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS",
+      "companion_short_paper": true,
+      "summary": "Zero backward(): M1 invert=1.000 & lock=1.000 (10/10); Sheet reroute=0.926, swap=0.916; Tile HotSwap sub=0.926, mul=0.975; Auto-Repair diag=30/30 (1.000), pre=0.067->post=0.919 (p=0.000002)."
+    },
+    {
+      "exp": "Exp 98",
+      "topic": "Geometric LoRA (Pre-Gate 5 Overwrite Continual Comparison)",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "RE-JUDGED -> Continual replaced by Exp 100A (Regime I-b Spring 0.938 vs 0.588 & Regime III Boundary PASS)",
+      "companion_short_paper": false,
+      "summary": "Overwrite Seq-WL was asymmetric under Gate 5; single-task Regime I-b (0.938 vs 0.588) and Regime III boundary (0.264 vs 1.000) remain valid; continual re-judged in Exp 100A."
+    },
+    {
+      "exp": "Exp 100A",
+      "topic": "Gate 5 Fair Symmetric Cartridge Re-Judgment (Regime II & III + TID-Free)",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS (Full FP16/FP32 Bytes & Prior Disclosed)",
+      "companion_short_paper": true,
+      "summary": "Regime II Spatial Sheet (78B vs 100B FP16/task): GeoCart=0.907 STILL beats WLCart=0.438 (p=0.001953). Regime III Random Tables (162B vs 180B FP16): Gate 5 REVERSAL -- WLCart=0.916 crushes GeoPosCart=0.339 (p=0.001953); Geo+Head=1.000 ties WLLarge=1.000."
+    },
+    {
+      "exp": "Exp 100B",
+      "topic": "Gate 4 Shared Physical Coordinate Noise & Symmetric Node Dropout",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS (100% Symmetric Shared State)",
+      "G5": "PASS",
+      "companion_short_paper": true,
+      "summary": "Shared noise sig=0.50: Embodied-GeoNet (0.639) trails Body-Dense-XYZ (1.000) & Body-Dense-Strain (0.930) honestly. Symmetric node dropout k=6: GeoNet (0.915) achieves statistical parity with Body-ReLU-XYZ (0.917, p=0.695312 n.s.) & Body-Dense-Strain (0.910, p=0.921875 n.s.), trailing Body-Dense-XYZ (0.997)."
+    },
+    {
+      "exp": "Exp 101A/B",
+      "topic": "Self-Emergent Module Separation (Zero Placed Delta, 0 B Prior)",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS (0 B Placed Prior!)",
+      "companion_short_paper": true,
+      "summary": "101A (M=12, 0 B prior): Step0 overlap 0.268 -> unsupervised GeoNet-SelfSep Coex=0.978 (C2F Bridge AccC=0.280, IIA=0.285) vs LR-r3=0.237 (p=0.001953) & LR-r6=0.527 (p=0.001953). 101B Tabula Rasa 4-Task Soup: GeoNet solved=10/10, DDI4=0.203, Iso4=0.861 vs LR-r3 (0/10, DDI4=0.351) & LR-r6 (0/10, DDI4=0.062)."
+    },
+    {
+      "exp": "Exp 102A/B",
+      "topic": "True T-1000 Imperfect Re-Attachment & Active Spring Healing (Gate 4)",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS (WL >= Springs Params)",
+      "companion_short_paper": true,
+      "summary": "102A: Embodied-GeoNet holds twist180=1.000 vs Body-PhysWire-Dense=0.200 (p=0.001953), offset1.0=0.689 vs PhysWire=0.200 (virtual Dense holds 1.000). 102B Crater k=4 (0.0000% weight drift): Pre=0.323 -> Mode1 Zero-Label=0.806 (p=0.001953) -> Mode2 64fb GeoSpring (98p)=0.997 vs WL (105p)=0.531 (p=0.001953)."
+    },
+    {
+      "exp": "Exp 103A/B",
+      "topic": "M=8 Switchboard BC Capacity Proof & Zero-Oracle GPU-ES Breakthrough",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS (ES 192p Policy < 16.5Kp MLP Disclosed)",
+      "companion_short_paper": true,
+      "summary": "103A Capacity Proof (M8, T8/T10): AfterBC=1.000/1.000 (10/10); ZeroBC-FT-GumbelST holds 1.000/1.000. 103B Zero-Oracle Hybrid-GPU-ES: M4=1.000 (10/10), M8 T8=1.000 (10/10 > 0.60, vs static p=0.001953, vs Exp95 Gumbel p=0.007812), M8 T10=1.000 (10/10, vs Exp95 T12 p=0.003906); M12 probe (n=5): acc=0.713, cov=1.000 (3/5 > 0.60)."
+    }
+  ],
+  "source_json_paths": {
+    "exp92": "sonnet_geonet/results_v10_suite/exp92_morphological_decompiler.json",
+    "exp93": "sonnet_geonet/results_v10_suite/exp93_relu_lowrank_continual_and_critical_window.json",
+    "exp94": "sonnet_geonet/results_v10_suite/exp94_softbody_embodied_geonet.json",
+    "exp95": "sonnet_geonet/results_v10_suite/exp95_switchboard_m8_ior_and_phasediagram.json",
+    "exp96": "sonnet_geonet/results_v10_suite/exp96_priorityA_settlement.json",
+    "exp97": "sonnet_geonet/results_v10_suite/exp97_roundtrip_decompile_edit_recompile.json",
+    "exp98": "sonnet_geonet/results_v10_suite/exp98_geometric_lora_vs_weight_lora.json",
+    "exp100": "sonnet_geonet/results_v10_suite/exp100_gate45_fair_rejudgment.json",
+    "exp101": "sonnet_geonet/results_v10_suite/exp101_self_emergent_separation.json",
+    "exp102": "sonnet_geonet/results_v10_suite/exp102_imperfect_reattachment_and_active_healing.json",
+    "exp103": "sonnet_geonet/results_v10_suite/exp103_switchboard_m8_bc_and_gpu_es.json"
+  }
+}
