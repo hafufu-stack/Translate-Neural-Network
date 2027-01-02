@@ -2,12 +2,14 @@
 
 **Liquid-Metal Morphological Computing from Physical Particle Dynamics to Differentiable 3D Neural Architectures**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25128516.svg)](https://doi.org/10.5281/zenodo.25128516)
+[![DOI (Unified Monograph)](https://zenodo.org/badge/DOI/10.5281/zenodo.25128516.svg)](https://doi.org/10.5281/zenodo.25128516)
+[![DOI (White-Box Security)](https://zenodo.org/badge/DOI/10.5281/zenodo.25905993.svg)](https://doi.org/10.5281/zenodo.25905993)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--2517--0177-A6CE39.svg)](https://orcid.org/0009-0004-2517-0177)
 [![Sponsor](https://img.shields.io/badge/GitHub-Sponsors-ea4aaa.svg)](https://github.com/sponsors/hafufu-stack)
 
-- **Paper (Zenodo, latest version / Concept DOI):** [https://doi.org/10.5281/zenodo.25128516](https://doi.org/10.5281/zenodo.25128516) (`Translate_Neural_Network_v10.pdf`, Version 10 — Parts I–XXII + Post-Audit Settlement, 112 controlled multi-seed experiments, January 1, 2027)
+- **Unified Monograph (Zenodo, latest version / Concept DOI):** [https://doi.org/10.5281/zenodo.25128516](https://doi.org/10.5281/zenodo.25128516) (`Translate_Neural_Network_v10.pdf`, Version 10 — Parts I–XXII + Post-Audit Settlement, 112 controlled multi-seed experiments, January 1, 2027)
+- **Companion Standalone Paper — White-Box LLM & Agent Security Audit (Zenodo, latest version / Concept DOI):** [https://doi.org/10.5281/zenodo.25905993](https://doi.org/10.5281/zenodo.25905993) (*"Geometry, Entropy, or Architecture? A White-Box Adaptive Audit of Spatial-Phase Defenses for Open-Weight LLMs and Tool-Calling Agents"*, Version 1 — 10 Five-Gate adaptive audit tracks across `GPT-2`, `Qwen2.5-0.5B-Instruct`, and `Phi-3-mini-4k-instruct`, [`tnn_whitebox_security/`](tnn_whitebox_security/README.md), January 3, 2027)
 - **Reusable Python Toolkit (`tnn-toolkit`, v0.9.0):** [`packages/tnn_toolkit/`](packages/tnn_toolkit/README.md) — standalone PyTorch library & CLI (`pip install tnn-toolkit`, `torch>=2.1`, `numpy`; 27 offline CPU `pytest` tests)
 - **AI-Agent Specs (Two-Tier):** Root [`AGENTS.md`](AGENTS.md) / [`llms.txt`](llms.txt) + package-level [`packages/tnn_toolkit/AGENTS.md`](packages/tnn_toolkit/AGENTS.md) / [`llms.txt`](packages/tnn_toolkit/llms.txt)
 - **Author's Project Note (Japanese / note.com):** [新しいニューラルネットワーク（TNN：Translate Neural Network）を製作開始](https://note.com/cell_activation/n/n3cfcf73ffe71)
@@ -104,6 +106,25 @@ Across all **22 Parts and 112 controlled multi-seed experiments**, Version 10 co
      2. **Boundary B — Autonomous Continuous-Depth & Wormhole Migration Along an ANN's Intrinsic Layer Axis $z \in [0, L-1]$ (`Exp 79`)**: Differentiable migration across an ANN's authentic sequential depth dimension, reaching `91.2%`–`95.0%` of exhaustive all-layer Oracle accuracy $4.24\times$ faster ($p_{\mathrm{holm}}=0.0357$).
      3. **Boundary C — Distance-Only Morphological White-Box Circuits, $4\%$-Probe Decompilation & Zero-Gradient 3D Recompilation (`Parts XIX & XXI GeoNet, Exp 82–85, 92, 97`)**: When content-based attention ($q^\top k$) and per-element weights are removed so 3D proximity *is* the sole coupling graph, geometry drives self-organized 2/3-way task modules, pure-3D Voronoi confluence bridges, inference-time counterfactual trajectory steering, `4%`-probe circuit decompilation (`M2 = 1.000`), and zero-`backward()` surgical 3D editing and auto-repair (`30/30`, `0.067 -> 0.919`).
      4. **Boundary D — Mask-Free Sheet Coexistence, 10-Byte $O(1)$ Cartridges, Hard-Budget Pigeonhole Multiplexing, Blueprint-Free CMA-ES Self-Healing & Nonlinear Concept Erasure (`Parts XX–XXII, Exp 88–112`)**: Translation-invariant Euclidean locality sustains unmasked specialist sheet coexistence (`0.996` placed; `0.978` self-separated at $M=12$), compresses continual specialist docking to **`10 B/task` (`SE3Int8Cartridge`, `1.000` on $M=4, 16$)**, breaks static/open-loop pigeonhole switchboard ceilings (`1.000` `Active-ES`, `0.921`–`0.942` pure-gradient C2F `WP48p`), heals permanent element deletions **`50/50`** via zero-`backward()` Hansen CMA-ES (`Exp 111`), and enables `0-backward()` 3D spatial-bottleneck excision defeating 2L/3L-MLP attackers on frozen `gpt2`, `Qwen2.5-0.5B`, and `UCI-HAR` (`Exp 112`).
+
+---
+
+## Companion Standalone Study: White-Box Adaptive Audit of Spatial-Phase Defenses for Open-Weight LLMs & Tool-Calling Agents ([`tnn_whitebox_security/`](tnn_whitebox_security/README.md))
+
+[![DOI (White-Box Security)](https://zenodo.org/badge/DOI/10.5281/zenodo.25905993.svg)](https://doi.org/10.5281/zenodo.25905993)
+
+- **Zenodo Preprint (Concept DOI — always resolves to the latest version):** [https://doi.org/10.5281/zenodo.25905993](https://doi.org/10.5281/zenodo.25905993)
+- **Title:** *Geometry, Entropy, or Architecture? A White-Box Adaptive Audit of Spatial-Phase Defenses for Open-Weight LLMs and Tool-Calling Agents* (Version 1, January 3, 2027)
+- **Code, 5-Seed JSON Logs & Figures:** [`tnn_whitebox_security/`](tnn_whitebox_security/README.md)
+
+Building upon the Five-Gate falsification protocol, this standalone series subjects 3D spatial-phase security hypotheses (weight locking, selective capability revocation, multi-turn latent trajectory monitoring, fail-closed agent bottlenecks, and split-inference moving-target keys) to **symmetric non-geometric baselines, standard cryptographic primitives (`AES-256`, `Code-Offset ECC Fuzzy Extractors`, `SHA-256 CTR`), system-level privilege masks (`CaMeL`), and gradient-unmasked white-box adaptive attacks (7-config BPDA-PGD + 152K-vocab discrete GCG)** across `GPT-2` (`124M`, `WikiText-2`), `Qwen2.5-0.5B-Instruct`, and `Phi-3-mini-4k-instruct` (`3.8B`) ($N_{\mathrm{seeds}}=5$, `seeds = [2027..2031]`):
+
+| Audit Track | Evaluated Models & Threat | Falsified / Non-Geometric Parity Findings | Verified Spatial-Phase / Cryptographic Niche |
+| :--- | :--- | :--- | :--- |
+| **Audit I: Weight Locking & Phase Sensitivity** (`Track I-A..C`) | `GPT-2` L6–8 sandwich $\mathrm{SE}(3)$ lock; `2,048 B` Morpho-Key; physical key drift $\sigma \in [0, 0.25]$ | Inter-layer $\mathrm{SE}(3)$ sandwich locks fail Kerckhoffs's principle ($\mathrm{SO}(3)$ norm correlations leak **`100.0%` of 256-chunk permutations at $N_{\mathrm{cal}}=16$**). Non-geometric **`CryptoSignMask`** matches `TNN-3D` weight-leakage neutralization ($\mathrm{DSR}_{\mathrm{FT}} = 0.98\times$ vs.\ $1.03\times$) with stronger Adam resistance (`27.5%` vs.\ `35.2%`, $p_t = 2.9\times 10^{-4}$). | Under physical key drift, standard **`ECC-Fuzzy-Extractor + AES-256`** (`240 B` helper syndrome) strictly dominates continuous `TNN-Phase-Lock` (`99.0%` decoding up to $\sigma=0.03$, **`6.7%` chance vs.\ `24.8%` white-box inversion**, $p_t = 8.8\times 10^{-5}$). |
+| **Audit II: Unlearning, Selective Revocation & ID-Free Pareto** (`Track II-A..C`) | `GPT-2` & `Qwen2.5-0.5B-Instruct` $K$-shot LoRA / Abliteration, `3 KB` $0\text{ B}$-$\Delta W$ Multi-Key, $M=16$ ID-free excision | Including **`Never-Trained-Scratch`** shows `92%` of apparent LoRA revival on `Seen20` is ordinary few-shot learning (`Unseen32` AUC: `2.6%` 3D excision vs.\ `4.2%` `Scratch` & `6.2%` 1D routing). Under symmetric crosstalk penalties, **`Block-CryptoSignMask`** and **`1D-Channel-Mask`** match `TNN-3D-MultiKey` on $0\text{ B}$ weight-edit revocation ($p_t \ge 0.242$). | Genuine 3D superiority survives strictly in **topic-ID-free continuous radial excision** across $M=16$ hierarchical leaves (**`3D-Star-IDFree` AUPC `0.5724`** vs.\ `0.4849` `1D-Channel-IDFree`, $p_t=0.0024$, and `0.2781` `1D-Line-IDFree`, $p_t=7.9\times 10^{-4}$). |
+| **Audit III: Gradient Masking & Real JSON Agent Slow-Drift** (`Track III-A..B`) | `GPT-2` external latent guards; `1,080` real JSON trajectories on `Qwen2.5-0.5B` & `Phi-3-mini-3.8B` | Adaptive discrete GCG exposes **`+98.0 pp` gradient masking** on `Multi-1D` ensembles (`0.0%` PGD/BPDA vs.\ `98.0%` GCG; all external guards `90.3%`–`100.0%` worst ASR). Six-factor ablation yields **`NON_3D_DOMINATES`** (`Phi-3` `HighD-Step1-Anchor` TPR@5% `99.1%` vs.\ `Pure-3D` `0.2%`), before collapsing to **`2.4%`–`4.8%`** on unseen 24-step benign horizons (`72.3%`–`81.3%` FPR) and `L=16` diluted thin-film drift. | Use deterministic system-level privilege separation (**`CaMeL`**, `0.0%` ASR whenever privileged tools can be statically masked); bound passive `HighD-Step1-Anchor` monitors strictly to calibrated turn horizons paired with horizon-invariant `StepFinal-1D`. |
+| **Audit IV: Symmetric Fail-Closed Circuits & Phase-Gauge Keys** (`Track IV-A..B`) | `Qwen2.5-0.5B-Instruct` no-bypass $K=16$ bottlenecks (Gate 3 `100.0%` auth canary); split-inference link keys | Residual cosine gates (`63.3%`–`90.6%` ASR) and unit-sphere `Bottlenecked-Bilinear` (`100.0%` BPDA-PGD, `30.0%`–`40.0%` GCG even with symmetric contrastive margins) fail; smooth **`Bottlenecked-3D-RBF (w=0)`** blocks 4-token discrete GCG (`0.0%`) via compact radial confinement yet remains **`100.0%` vulnerable** to continuous BPDA-PGD. | Multi-frequency **`TNN-Intent-Phase` ($\omega_k \in [4,12]$)** drives **both 7-config continuous BPDA-PGD and 152K discrete GCG to `0.0 ± 0.0%`** ($5/5$ seeds, $p_t < 10^{-6}$, `98.9%` benign utility). In split inference, 2D-paired **`SO(2)` `Phase-Gauge`** cuts invariant eavesdropping `100.0% -> 15.1%` (trailing `SHA-256 CTR` `7.0%`) while holding **`99.9%` accuracy at $\Delta t=0.03$ clock jitter** (vs.\ `SHA-256 CTR` `6.3%`). |
 
 ---
 
@@ -264,6 +285,15 @@ Translate-Neural-Network/
 │   ├── results_dev_grafting_and_switch/          # Exp 88 & 89: Unidirectional Rules 1–3 + SE(3) port alignment & Socket-5D Few-Shot OOD bottleneck
 │   ├── results_v9_final_gate/                    # Exp 90, 91 & V9 Audit: Online stochastic distractors (unmasked sheet + 2D grids), SwitchConfined & audit_v9_paper.py
 │   └── results_v10_suite/                        # Exp 92–112 & V10 5-Gate Audit: 18 production JSONs, summary_v10_definitive_112.json & audit_v10_paper.py
+├── tnn_whitebox_security/                        # Companion White-Box LLM & Agent Security Suite (Zenodo Concept DOI: 10.5281/zenodo.25905993; 5-seed GPT-2 / Qwen2.5 / Phi-3 audits)
+│   ├── README.md                                 # Standalone overview, 4-Audit results summary & reproduction guide
+│   ├── tnn_security_core.py                      # 16-byte spatial-phase security primitives, paired stats & fsync helpers
+│   ├── suite_a_v31_honesty_and_fuzzy_controls.py # Symmetric Z2 revocation, ECC Fuzzy Extractor vs. Phase-Lock, ID-free Pareto & GCG masking
+│   ├── suite_b_real_agent_slowdrift_ablation.py  # Real autoregressive JSON tool trajectories (Qwen2.5-0.5B & Phi-3-3.8B), 6-factor ablation, OOD-24 & L=16 drift
+│   ├── suite_c_failclosed_and_moving_target.py   # No-bypass Intent-Phase circuit vs. CaMeL & SO(2) Phase-Gauge vs. SHA-256 CTR
+│   ├── patch_c1_symmetric_contrastive.py         # 100% symmetric 4-condition bottleneck ablation (Bilinear / +Margin / 3D-RBF w=0 / Intent-Phase)
+│   ├── run_all_security_v4.py                    # Master 5-seed v4 runner (+ v1..v3 progression scripts, JSON logs, reports & 300-DPI figures)
+│   └── figures_paper_v1/                         # Publication English Figures 1–4 & figure generator script
 ├── scripts/
 │   ├── workflows/                                # Offline checkpoint-resumable batch orchestrators (v5, v10–v18)
 │   ├── audit_v7_manuscript.py                    # Automated PyMuPDF layout, lexical & JSON numerical integrity verifier for Version 7
@@ -454,22 +484,39 @@ python sonnet_geonet/results_v10_suite/exp110_fair_geolora_byte_accuracy_curve.p
 python sonnet_geonet/results_v10_suite/exp111_blueprint_free_cmaes_self_healing.py
 python sonnet_geonet/results_v10_suite/exp112_spatial_bottleneck_nonlinear_erasure.py
 python sonnet_geonet/results_v10_suite/audit_v10_paper.py
+
+# Companion White-Box LLM & Agent Security Audit Suite (Zenodo Concept DOI: 10.5281/zenodo.25905993; offline 5-seed GPT-2, Qwen2.5-0.5B-Instruct & Phi-3-mini-4k-instruct)
+python tnn_whitebox_security/run_all_security_pillars.py
+python tnn_whitebox_security/run_all_security_v2.py
+python tnn_whitebox_security/run_all_security_v3.py
+python tnn_whitebox_security/run_all_security_v4.py
+python tnn_whitebox_security/patch_c1_symmetric_contrastive.py
+python tnn_whitebox_security/generate_paper_v1_figures.py
 ```
 
 ---
 
 ## Citation
 
-If you build upon this code or monograph, please cite the Concept DOI (always resolves to the latest version):
+If you build upon this codebase, Unified Monograph, or White-Box Security Audit, please cite the corresponding Zenodo Concept DOI (each Concept DOI always resolves to the latest version):
 
 ```bibtex
 @misc{funasaki2027tnn,
   author       = {Funasaki, Hiroto},
-  title        = {Spatiotemporal Elements (SET) and Translate Neural Networks (TNN): Liquid-Metal Morphological Computing from Physical Particle Dynamics to Differentiable 3D Neural Architectures (Version 10)},
-  year         = {2027},
+  title        = {Spatiotemporal Elements (SET) and Translate Neural Networks (TNN): Liquid-Metal Morphological Computing from Physical Particle Dynamics to Differentiable 3D Neural Architectures},
+  year         = {2026--2027},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25128516},
   url          = {https://doi.org/10.5281/zenodo.25128516}
+}
+
+@misc{funasaki2027whitebox_security,
+  author       = {Funasaki, Hiroto},
+  title        = {Geometry, Entropy, or Architecture? A White-Box Adaptive Audit of Spatial-Phase Defenses for Open-Weight LLMs and Tool-Calling Agents},
+  year         = {2027},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25905993},
+  url          = {https://doi.org/10.5281/zenodo.25905993}
 }
 ```
 

@@ -1,9 +1,10 @@
 # Translate Neural Network (TNN) & `tnn-toolkit` — Repository Agent Guide
 
 Root-level navigation and constraint specification for AI coding agents inspecting
-`https://github.com/hafufu-stack/Translate-Neural-Network` (**TNN Unified Monograph Version 10**,
-January 1, 2027 — **22 Parts, 112 controlled multi-seed experiments**, Zenodo Concept DOI:
-`https://doi.org/10.5281/zenodo.25128516`, PyPI package `tnn-toolkit` **`v0.9.0`**).
+`https://github.com/hafufu-stack/Translate-Neural-Network`:
+- **TNN Unified Monograph Version 10** (January 1, 2027 — **22 Parts, 112 controlled multi-seed experiments**, Zenodo Concept DOI: `https://doi.org/10.5281/zenodo.25128516`)
+- **Companion White-Box LLM & Agent Security Audit** (January 3, 2027 — *Geometry, Entropy, or Architecture?*, 10 Five-Gate adaptive tracks across `GPT-2`, `Qwen2.5-0.5B-Instruct`, and `Phi-3-mini-4k-instruct`, `tnn_whitebox_security/`, Zenodo Concept DOI: `https://doi.org/10.5281/zenodo.25905993`)
+- **PyPI Package**: `tnn-toolkit` **`v0.9.0`** (`pip install tnn-toolkit`)
 
 ---
 
@@ -60,12 +61,14 @@ spec = tnn_toolkit.manifest()
 - **Linear-Only Raw-Embedding Erasure Without Adapter Training (`Exp 107`)**: Closed-form `LEACE` (`0.203–0.314`) leads raw linear probes; use `SpatialBottleneckEraser` (`Exp 112`) for **nonlinear 2L/3L-MLP re-probe resistance** and `0-backward()` excision.
 - **High-Dim Recurrent Velocity MLPs Under Gradient-Only Switchboard Training (`Exp 109A`) & Bridge Zero-Label Phase Ambiguity (`Exp 111A`)**: Closed-loop velocity MLPs fail pre-registered C2F criteria (`0.590, 3/10`, whereas compact `WP48p` passes `0.921–0.942`); unstructured `Bridge48` deletion hits phase permutation ambiguity (`0.246–0.527`) without labeled probes.
 - **Global Inputs, Fixed-Index Ports, Periodic Wide-Area Blackouts, & Single-Anchor Latent Relay (`Exp 44, 55A, 62A, 73, 75, 78, 86A–B`)**: Prefer `SetAttn`, `MLP`, `Procrustes`, or `DoW x ToD` historical means.
+- **White-Box Security & Agent Guardrail Boundaries (`tnn_whitebox_security/`, Zenodo `10.5281/zenodo.25905993`)**: Do NOT use inter-layer `SE(3)` sandwich locks (100% norm-correlation permutation leak at `N_cal=16`), continuous analog phase locks where `ECC-Fuzzy-Extractor + AES-256` applies (`6.7%` vs. `24.8%` inversion), 3D keys for discrete known-ID revocation (`Block-CryptoSignMask` / `1D-Channel-Mask` match at `0 B` weight edit), external 1D/3D latent probes against white-box adaptive injection (`+98.0 pp` GCG gradient masking; `90.3–100%` worst ASR -> use `CaMeL` privilege masks or symmetric no-bypass `K=16` `TNN-Intent-Phase` circuits at `0.0%` BPDA-PGD & GCG), or pure-3D kinematics for multi-turn JSON Slow-Drift (`HighD-Step1-Anchor` dominates in-horizon `99.1%` vs. `0.2%`, and cumulative anchors must be turn-bounded against OOD benign horizon drift).
 
 ---
 
 ## 4. Detailed Specs & Repository Navigation
 
-- **Unified Monograph Version 10**: [`papers/Translate_Neural_Network_v10.pdf`](papers/Translate_Neural_Network_v10.pdf) (`papers/Translate_Neural_Network_v10.tex`, 22 Parts, 112 Experiments)
+- **Unified Monograph Version 10 (Zenodo Concept DOI: `10.5281/zenodo.25128516`)**: `papers/Translate_Neural_Network_v10.pdf` (22 Parts, 112 Experiments)
+- **Companion White-Box Security Paper (Zenodo Concept DOI: `10.5281/zenodo.25905993`)**: [`tnn_whitebox_security/README.md`](tnn_whitebox_security/README.md) (`tnn_whitebox_security/`, 5-seed `GPT-2` / `Qwen2.5-0.5B-Instruct` / `Phi-3-mini-4k-instruct` audits)
 - **Detailed Package API Specification (Tier 2, `v0.9.0`)**:
   - [`packages/tnn_toolkit/AGENTS.md`](packages/tnn_toolkit/AGENTS.md)
   - [`packages/tnn_toolkit/llms.txt`](packages/tnn_toolkit/llms.txt)
